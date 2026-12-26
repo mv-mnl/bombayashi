@@ -123,6 +123,7 @@ PanelWindow {
                 { icon: "󰕮", name: "Barra e isla" },
                 { icon: "󰖲", name: "Ventanas" },
                 { icon: "󰋗", name: "Ayuda" },
+                { icon: "󰖕", name: "Escena pixel" },
             ]
 
             // Indicador que se desliza entre pestañas
@@ -601,6 +602,95 @@ PanelWindow {
                     onToggled: Settings.opts.animations = !Settings.opts.animations
                 }
                 Button { text: "󰑓  Restablecer"; onClicked: Settings.resetWindows() }
+            }
+
+            // ===== ESCENA PIXEL ART ===== (índice 5: SUPER + F1 abre Ayuda por número)
+            Page {
+                index: 5
+
+                Section { text: "ESCENA PIXEL ART" }
+                Toggle {
+                    label: "Mostrar en el escritorio"
+                    hint: "Sobre el fondo y debajo de las ventanas; cambia con la hora, el clima y la temperatura"
+                    checked: Settings.opts.scene
+                    onToggled: Settings.opts.scene = !Settings.opts.scene
+                }
+                Toggle {
+                    label: "Ciudad y estado del tiempo"
+                    hint: "Texto debajo de la escena"
+                    checked: Settings.opts.sceneCaption
+                    onToggled: Settings.opts.sceneCaption = !Settings.opts.sceneCaption
+                }
+                Slider {
+                    label: "Tamaño del píxel"
+                    from: 2; to: 10; suffix: " px"
+                    value: Settings.opts.scenePx
+                    onMoved: v => Settings.opts.scenePx = v
+                }
+
+                Section { text: "POSICIÓN" }
+                Flow {
+                    width: parent.width
+                    spacing: 8
+                    Repeater {
+                        model: [["tl", "Arriba izq."], ["tr", "Arriba der."], ["center", "Centro"], ["bl", "Abajo izq."], ["br", "Abajo der."]]
+                        Button {
+                            required property var modelData
+                            text: modelData[1]
+                            primary: Settings.opts.scenePos === modelData[0]
+                            onClicked: Settings.opts.scenePos = modelData[0]
+                        }
+                    }
+                }
+
+                Section { text: "UBICACIÓN" }
+                Row {
+                    spacing: 8
+                    Rectangle {
+                        width: 220; height: 36; radius: 18
+                        color: Theme.bgAlt
+                        border.width: cityInput.activeFocus ? 1 : 0
+                        border.color: Theme.accent
+                        TextInput {
+                            id: cityInput
+                            anchors.fill: parent
+                            anchors.leftMargin: 16
+                            anchors.rightMargin: 16
+                            verticalAlignment: TextInput.AlignVCenter
+                            clip: true
+                            color: Theme.fg
+                            selectionColor: Theme.accent
+                            font.family: Theme.font
+                            font.pixelSize: 13
+                            text: Settings.opts.sceneCity
+                            onAccepted: Weather.here(text)
+                            Label {
+                                anchors.verticalCenter: parent.verticalCenter
+                                text: "¿Dónde estás? Ej: Perquín"
+                                color: Theme.fgDim
+                                visible: cityInput.text.length === 0
+                            }
+                        }
+                    }
+                    Button { text: "󰍎  Mapa (SUPER+U)"; onClicked: { Settings.open = false; Weather.mapOpen = true; } }
+                    Button { primary: true; text: "Estoy aquí"; onClicked: Weather.here(cityInput.text) }
+                    Button { text: "Dejar fija"; onClicked: Settings.opts.sceneCity = cityInput.text.trim() }
+                    Button { text: "Automática"; onClicked: { cityInput.text = ""; Settings.opts.sceneCity = ""; } }
+                }
+                Label {
+                    width: parent.width
+                    color: Weather.error ? Theme.urgent : Theme.fgDim
+                    font.pixelSize: 11
+                    text: Weather.error ? "No se pudo actualizar: " + Weather.error
+                        : Weather.ready ? `Ahora: ${Weather.city} · ${Math.round(Weather.realTemp)}°C · ` + (Settings.opts.sceneCity ? "fija" : Weather.approx ? "aproximada por IP" : "automática") : "Cargando…"
+                }
+                Label {
+                    width: parent.width
+                    color: Theme.fgDim
+                    font.pixelSize: 11
+                    wrapMode: Text.WordWrap
+                    text: "«Estoy aquí» recuerda el lugar por las redes wifi cercanas y lo reconoce cuando vuelvas. En sitios nuevos se consulta BeaconDB (solo identificadores de redes) y, si no, la IP (≈). También vale «Ciudad, País» o «Nombre 13.69,-88.10»."
+                }
             }
 
             // ===== AYUDA =====

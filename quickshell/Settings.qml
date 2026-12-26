@@ -313,6 +313,13 @@ tab_bar_background      ${h(Theme.base)}
             property bool visualizer: true
             property bool dnd: false
 
+            // Escena pixel art del escritorio
+            property bool scene: true
+            property string sceneCity: ""          // vacío = ubicación por IP
+            property string scenePos: "br"         // tl tr bl br center
+            property int scenePx: 4
+            property bool sceneCaption: true
+
             // Ventanas (Hyprland)
             property int gapsIn: 5
             property int gapsOut: 0

@@ -10,9 +10,16 @@ ShellRoot {
     SettingsWindow {}
     PowerMenu {}
     WallpaperPicker {}
+    MapWindow {}
 
     Variants {
         model: Quickshell.screens
         Bar {}
+    }
+
+    // Escena pixel art sobre el fondo, debajo de las ventanas
+    Variants {
+        model: Quickshell.screens
+        DesktopScene {}
     }
 }
