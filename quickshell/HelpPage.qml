@@ -16,6 +16,7 @@ Column {
             intro: "Tu escritorio es Hyprland (el gestor de ventanas) más una capa visual hecha con quickshell: la barra de arriba, la isla dinámica del centro, los paneles que salen de ella, el menú de apagado, el carrusel de fondos y esta pantalla de ajustes. Rofi se usa para el lanzador de apps y algunos menús; kitty es la terminal. Todo comparte la misma paleta de colores, que eliges aquí en Colores.",
             items: [
                 ["SUPER", "La tecla de Windows. Casi todos los atajos empiezan con ella."],
+                ["SUPER + T", "Agrega un pendiente a la lista del escritorio desde cualquier ventana."],
                 ["SUPER + U", "Mapa: marca con un punto dónde estás, para el clima de la escena pixel art."],
                 ["SUPER + S", "Abre esta pantalla de ajustes (colores, fondo, barra, ventanas y esta ayuda)."],
                 ["SUPER + F1", "Abre directamente esta ayuda."],
@@ -200,7 +201,7 @@ Column {
             items: [
                 ["qs ipc call panel toggle <nombre>", "wifi · bluetooth · audio · brightness · clipboard · system · notifications · power."],
                 ["qs ipc call island toggle", "Expandir/contraer la isla."],
-                ["qs ipc call settings toggle | open <n> | close", "Ajustes (n = pestaña: 0 Colores, 1 Fondo, 2 Barra, 3 Ventanas, 4 Ayuda, 5 Escena pixel)."],
+                ["qs ipc call settings toggle | open <n> | close", "Ajustes (n = pestaña: 0 Colores, 1 Fondo, 2 Barra, 3 Ventanas, 4 Ayuda, 5 Escritorio)."],
                 ["qs ipc call weather here <lugar>", "Recordar dónde estás: lo reconoce por el wifi cuando vuelvas."],
                 ["qs ipc call weather demo <clima> <hora> <temp> <latitud>", "Probar la escena pixel art (clima: clear partly cloudy fog drizzle rain snow storm). Volver: qs ipc call weather real."],
                 ["qs ipc call settings preset <nombre>", "Aplicar una paleta (ej: Dracula)."],

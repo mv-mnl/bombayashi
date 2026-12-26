@@ -98,6 +98,14 @@ Singleton {
         matugen.running = true;
     }
 
+    // Mueve un widget del escritorio; si la esquina está ocupada, se intercambian
+    function placeWidget(key, pos) {
+        const old = opts[key];
+        for (const k of ["scenePos", "statsPos", "notesPos"])
+            if (k !== key && opts[k] === pos) opts[k] = old;
+        opts[key] = pos;
+    }
+
     function resetWindows() {
         opts.gapsIn = 5; opts.gapsOut = 0; opts.border = 2; opts.rounding = 10;
         opts.blur = true; opts.blurSize = 8; opts.shadow = true; opts.animations = true;
@@ -319,6 +327,12 @@ tab_bar_background      ${h(Theme.base)}
             property string scenePos: "br"         // tl tr bl br center
             property int scenePx: 4
             property bool sceneCaption: true
+
+            // Otros widgets del escritorio
+            property bool statsWidget: true
+            property string statsPos: "bl"
+            property bool notesWidget: true
+            property string notesPos: "tl"
 
             // Ventanas (Hyprland)
             property int gapsIn: 5

@@ -53,9 +53,6 @@ PanelWindow {
         font.letterSpacing: 1.5
     }
 
-
-
-
     // Página con scroll + animación de entrada al cambiar de pestaña
     component Page: Flickable {
         id: page
@@ -123,7 +120,7 @@ PanelWindow {
                 { icon: "󰕮", name: "Barra e isla" },
                 { icon: "󰖲", name: "Ventanas" },
                 { icon: "󰋗", name: "Ayuda" },
-                { icon: "󰖕", name: "Escena pixel" },
+                { icon: "󰖕", name: "Escritorio" },
             ]
 
             // Indicador que se desliza entre pestañas
@@ -604,7 +601,7 @@ PanelWindow {
                 Button { text: "󰑓  Restablecer"; onClicked: Settings.resetWindows() }
             }
 
-            // ===== ESCENA PIXEL ART ===== (índice 5: SUPER + F1 abre Ayuda por número)
+            // ===== ESCRITORIO ===== (índice 5: SUPER + F1 abre Ayuda por número)
             Page {
                 index: 5
 
@@ -628,23 +625,11 @@ PanelWindow {
                     onMoved: v => Settings.opts.scenePx = v
                 }
 
-                Section { text: "POSICIÓN" }
-                Flow {
-                    width: parent.width
-                    spacing: 8
-                    Repeater {
-                        model: [["tl", "Arriba izq."], ["tr", "Arriba der."], ["center", "Centro"], ["bl", "Abajo izq."], ["br", "Abajo der."]]
-                        Button {
-                            required property var modelData
-                            text: modelData[1]
-                            primary: Settings.opts.scenePos === modelData[0]
-                            onClicked: Settings.opts.scenePos = modelData[0]
-                        }
-                    }
-                }
+                PosRow { key: "scenePos" }
 
                 Section { text: "UBICACIÓN" }
-                Row {
+                Flow {
+                    width: parent.width
                     spacing: 8
                     Rectangle {
                         width: 220; height: 36; radius: 18
@@ -691,6 +676,24 @@ PanelWindow {
                     wrapMode: Text.WordWrap
                     text: "«Estoy aquí» recuerda el lugar por las redes wifi cercanas y lo reconoce cuando vuelvas. En sitios nuevos se consulta BeaconDB (solo identificadores de redes) y, si no, la IP (≈). También vale «Ciudad, País» o «Nombre 13.69,-88.10»."
                 }
+
+                Section { text: "SISTEMA" }
+                Toggle {
+                    label: "Barras de sistema"
+                    hint: "CPU, RAM, GPU, temperatura y disco como barras de vida"
+                    checked: Settings.opts.statsWidget
+                    onToggled: Settings.opts.statsWidget = !Settings.opts.statsWidget
+                }
+                PosRow { key: "statsPos" }
+
+                Section { text: "PENDIENTES" }
+                Toggle {
+                    label: "Lista de pendientes"
+                    hint: "Clic marca, ✕ borra. SUPER + T agrega desde cualquier ventana"
+                    checked: Settings.opts.notesWidget
+                    onToggled: Settings.opts.notesWidget = !Settings.opts.notesWidget
+                }
+                PosRow { key: "notesPos" }
             }
 
             // ===== AYUDA =====

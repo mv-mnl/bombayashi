@@ -17,9 +17,17 @@ ShellRoot {
         Bar {}
     }
 
-    // Escena pixel art sobre el fondo, debajo de las ventanas
+    // Widgets sobre el fondo, debajo de las ventanas
     Variants {
         model: Quickshell.screens
         DesktopScene {}
+    }
+    Variants {
+        model: Quickshell.screens
+        DesktopStats {}
+    }
+    Variants {
+        model: Quickshell.screens
+        DesktopNotes {}
     }
 }
