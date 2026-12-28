@@ -24,8 +24,18 @@ if [ -f "$STATE" ]; then
 fi
 
 if ! pgrep -x hyprpaper >/dev/null; then
-    hyprpaper &
-    sleep 0.5
+    hyprpaper >/dev/null 2>&1 &
 fi
 
-hyprctl hyprpaper wallpaper ",$IMG"
+# Al iniciar sesión hyprpaper puede tardar en aceptar órdenes: reintentar hasta
+# que confirme que el fondo está puesto (máx. ~20 s)
+for _ in $(seq 80); do
+    timeout 3 hyprctl hyprpaper wallpaper ",$IMG" >/dev/null 2>&1 || true
+    ACTIVE=$(timeout 3 hyprctl hyprpaper listactive 2>/dev/null || true)
+    [[ "$ACTIVE" == *"$IMG"* ]] && exit 0
+    sleep 0.25
+done
+
+notify-send "Wallpaper" "hyprpaper no respondió; no se pudo poner el fondo" 2>/dev/null || true
+echo "hyprpaper no respondió" >&2
+exit 1
