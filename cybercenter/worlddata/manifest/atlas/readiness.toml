@@ -1,0 +1,370 @@
+# Global Data Atlas family readiness ledger: Wave 3 (Horizons), Wave 4 (Planetary Pulse),
+# and queued R1/R2 candidate families. Validated by tools/validate_catalog.py.
+
+# --- Wave 4: Planetary Pulse (Implemented) ---
+
+[[families]]
+id = "pulse_temp_benchmarks"
+title = "Global & Hemispheric Surface Temperature Benchmarks (HadCRUT5, GlobalTemp v6.1, GISTEMP v4)"
+channel = "temp_benchmarks"
+provider = "hadobs_metoffice"
+domain = "earth"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["hadobs:hadcrut5", "ncei:globaltemp_v6", "giss:gistemp_v4"]
+notes = "Native agency baselines preserved without rebasing (1961-1990, 1901-2000, 1951-1980); incomplete 2026 excluded"
+
+[[families]]
+id = "pulse_ghg_forcing"
+title = "NOAA Annual Greenhouse Gas Index & Radiative Forcing (AGGI)"
+channel = "ghg_forcing"
+provider = "noaa_gml"
+domain = "earth"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["noaa_gml:aggi"]
+notes = "1979-2025 forcing relative to 1750 (W/m2) with summary CO2-eq and 1990=1 index on separate scales"
+
+[[families]]
+id = "pulse_sea_ice_index"
+title = "NSIDC Sea Ice Index v4.0 Monthly Extent & Area (G02135)"
+channel = "sea_ice_index"
+provider = "nsidc"
+domain = "earth"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["nsidc:g02135"]
+notes = "Arctic and Antarctic monthly extent and area (1979-01 to 2025-12); missing satellite months preserved as gaps"
+
+[[families]]
+id = "pulse_ocean_chemistry"
+title = "Station ALOHA Surface Seawater Carbonate Chemistry & pH (HOT)"
+channel = "ocean_chemistry"
+provider = "hot_aloha_bats"
+domain = "earth"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["hot:aloha_surface_co2"]
+notes = "Bottle-sampled 1988-2024 pH, pCO2, aragonite saturation, DIC, TA, temperature and salinity (CC BY 4.0)"
+
+[[families]]
+id = "pulse_renewable_shares"
+title = "Eurostat Renewable Energy Shares by Sector (nrg_ind_ren)"
+channel = "renewable_shares"
+provider = "eurostat"
+domain = "economy"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:nrg_ind_ren"]
+notes = "2004-2024 completed years under RED accounting; sector denominators are non-additive"
+
+[[families]]
+id = "pulse_municipal_waste"
+title = "Eurostat Municipal Waste Generation & Treatment (env_wasmun)"
+channel = "municipal_waste"
+provider = "eurostat"
+domain = "economy"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:env_wasmun"]
+notes = "1995-2024 kg/capita; treatment operations need not sum to generated waste"
+
+[[families]]
+id = "pulse_rd_intensity"
+title = "Eurostat Intramural R&D Intensity by Performing Sector (rd_e_gerdtot)"
+channel = "rd_intensity"
+provider = "eurostat"
+domain = "economy"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:rd_e_gerdtot"]
+notes = "1995-2024 GERD as % of GDP; TOTAL includes private non-profit alongside BES, HES and GOV"
+
+[[families]]
+id = "pulse_business_dynamics"
+title = "US Census Bureau Business Dynamics Statistics (BDS 2023)"
+channel = "business_dynamics"
+provider = "us_census_bea_bts"
+domain = "economy"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["census:bds2023"]
+notes = "1978-2023 economy-wide firm/establishment counts and turnover/job reallocation rates"
+
+[[families]]
+id = "pulse_health_spending"
+title = "WHO / World Bank WDI Health Expenditure & Financing Shares"
+channel = "health_spending"
+provider = "world_bank_wdi"
+domain = "economy"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["wdi:SH.XPD.CHEX.PC.CD", "wdi:SH.XPD.CHEX.PP.CD", "wdi:SH.XPD.GHED.CH.ZS", "wdi:SH.XPD.OOPC.CH.ZS", "wdi:SH.XPD.PVTD.CH.ZS"]
+notes = "1990-2025 WDI bulk edition (CC BY 4.0); current USD and PPP scales are nominal and non-interchangeable"
+
+[[families]]
+id = "pulse_age_dependency"
+title = "UN WPP / World Bank WDI Demographic Transition & Dependency"
+channel = "age_dependency"
+provider = "world_bank_wdi"
+domain = "economy"
+wave = "pulse"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["wdi:SP.POP.DPND.YG", "wdi:SP.POP.DPND.OL", "wdi:SP.DYN.TO65.FE.ZS", "wdi:SP.DYN.TO65.MA.ZS", "wdi:SP.ADO.TFRT"]
+notes = "1990-2025 WDI bulk edition (CC BY 4.0); dependency ratios per 100 working-age (15-64)"
+
+# --- Wave 3: Atlas Horizons (Implemented) ---
+
+[[families]]
+id = "horizon_ocean_heat"
+title = "NOAA NCEI Global Ocean Heat & Salt Content"
+channel = "ocean_heat"
+provider = "noaa_ncei"
+domain = "earth"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["ncei:woa_ohc"]
+notes = "Annual 0-700 m (1955-2025) and 0-2000 m / salinity (2005-2025) basin tables"
+
+[[families]]
+id = "horizon_glacier_regions"
+title = "WGMS Annual Global & Regional Glacier Mass-Change Estimates (AMCE)"
+channel = "glacier_regions"
+provider = "wgms"
+domain = "earth"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["wgms:amce_2026"]
+notes = "1976-2025 Gt and m w.e. across Global + 20 RGI regions; ice sheets excluded"
+
+[[families]]
+id = "horizon_snow_cover"
+title = "NOAA NCEI Northern Hemisphere Snow Cover Extent CDR v01r01"
+channel = "snow_cover"
+provider = "noaa_ncei"
+domain = "earth"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["ncei:nhsce_c00756"]
+notes = "1967-2025 monthly snow-covered land area including Greenland"
+
+[[families]]
+id = "horizon_common_era"
+title = "NOAA WDS Paleoclimatology PAGES2k Common Era Temperature Reconstructions"
+channel = "common_era"
+provider = "noaa_ncei"
+domain = "earth"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["ncei:pages2k_neukom2019"]
+notes = "1-2000 CE annual reconstructions relative to 1961-1990 without instrumental splice"
+
+[[families]]
+id = "horizon_deep_time_oceans"
+title = "PANGAEA Cenozoic Proxy Sea Level & Benthic d18O Stacks"
+channel = "deep_time_oceans"
+provider = "pangaea_paleo"
+domain = "earth"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["pangaea:923139", "pangaea:891137"]
+notes = "Proxy-only Miller et al. 2020 and Stern & Lisiecki 2018 records in ka BP"
+
+[[families]]
+id = "horizon_consumer_prices"
+title = "Eurostat Monthly HICP Annual Inflation (prc_hicp_manr)"
+channel = "consumer_prices"
+provider = "eurostat"
+domain = "economy"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:prc_hicp_manr"]
+notes = "1997-2025 legacy ECOICOP v1 monthly YoY rates across 5 baskets"
+
+[[families]]
+id = "horizon_housing_space"
+title = "Eurostat EU-SILC Housing Overcrowding Rates (ilc_lvho05a)"
+channel = "housing_space"
+provider = "eurostat"
+domain = "economy"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:ilc_lvho05a"]
+notes = "Overcrowding % of persons in private households split at 60% median equivalised income"
+
+[[families]]
+id = "horizon_green_economy"
+title = "Eurostat EGSS Employment & COFOG GF05 Environmental Spending"
+channel = "green_economy"
+provider = "eurostat"
+domain = "economy"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:env_ac_egss1", "eurostat:gov_10a_exp"]
+notes = "Legacy CEPA/CReMA FTE employment and S13 COFOG GF05 % GDP on separate scales"
+
+[[families]]
+id = "horizon_cultural_work"
+title = "Eurostat EU-LFS Cultural Employment Headcounts & Shares (cult_emp_sex)"
+channel = "cultural_work"
+provider = "eurostat"
+domain = "economy"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:cult_emp_sex"]
+notes = "Main-job headcounts and shares of total, female and male employment"
+
+[[families]]
+id = "horizon_price_levels"
+title = "World Bank WDI PPP Price Level Indices, Real PPP Income & GDP Deflator"
+channel = "price_levels"
+provider = "world_bank_wdi"
+domain = "economy"
+wave = "horizon"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["wdi:PA.NUS.GDP.PLI", "wdi:PA.NUS.PRVT.PLI", "wdi:NY.GDP.PCAP.PP.KD", "wdi:NY.GNP.PCAP.PP.KD", "wdi:NY.GDP.DEFL.KD.ZG"]
+notes = "1990-2025 WDI bulk edition (CC BY 4.0) with constant 2021 international dollars"
+
+# --- Wave 5: Currents (Implemented) ---
+
+[[families]]
+id = "queue_eurostat_energy_prices"
+title = "Eurostat Household & Non-Household Electricity and Gas Prices (nrg_pc_204, nrg_pc_202, nrg_pc_205)"
+channel = "energy_prices"
+provider = "eurostat"
+domain = "economy"
+wave = "currents"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:nrg_pc_204", "eurostat:nrg_pc_202", "eurostat:nrg_pc_205"]
+notes = "Half-yearly taxes-included vs ex-tax tariffs in nominal EUR/kWh; consumption bands remain separate"
+
+[[families]]
+id = "queue_eurostat_air_transport"
+title = "Eurostat Air Passenger Transport by Reporting Country (avia_paoc)"
+channel = "air_transport"
+provider = "eurostat"
+domain = "economy"
+wave = "currents"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["eurostat:avia_paoc"]
+notes = "Quarterly passenger carriage in thousands across total, scheduled and non-scheduled services"
+
+[[families]]
+id = "queue_wdi_gender_labor"
+title = "World Bank WDI Gender Labor Participation, Schooling & Parliamentary Parity"
+channel = "gender_parity"
+provider = "world_bank_wdi"
+domain = "economy"
+wave = "currents"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["wdi:SL.TLF.CACT.FE.ZS", "wdi:SL.TLF.CACT.MA.ZS", "wdi:SL.TLF.CACT.FM.ZS", "wdi:SE.ENR.PRSC.FM.ZS", "wdi:SG.GEN.PARL.ZS"]
+notes = "Pinned WDI bulk ZIP under CC BY 4.0; modeled ILO labor estimates remain distinct from UIS schooling GPI and IPU parliament seats"
+
+[[families]]
+id = "queue_noaa_gml_ch4_n2o_global"
+title = "NOAA GML Global Mean Methane & Nitrous Oxide Mole Fractions"
+channel = "methane_nitrous"
+provider = "noaa_gml"
+domain = "earth"
+wave = "currents"
+status = "implemented"
+grade = "R1"
+commercial_ok = true
+atlas_ids = ["noaa_gml:ch4_mm_gl", "noaa_gml:n2o_mm_gl"]
+notes = "Public Domain global marine boundary layer monthly means via primary gml.noaa.gov HTTPS mirrors"
+
+# --- Queued Candidate Families (R2) ---
+
+[[families]]
+id = "queue_unhcr_displacement"
+title = "UNHCR Refugee & Forcibly Displaced Population Time Series"
+provider = "scientific_archives"
+domain = "economy"
+wave = "wave5_candidate"
+status = "queued"
+grade = "R2"
+commercial_ok = true
+atlas_ids = ["unhcr:population_annual"]
+notes = "CC BY 4.0 annual displacement counts; requires schema check on asylum-seeker vs refugee stock definitions"
+
+[[families]]
+id = "queue_oecd_cli_monthly"
+title = "OECD Composite Leading Indicators (CLI) Monthly Amplitude-Adjusted"
+provider = "scientific_archives"
+domain = "economy"
+wave = "wave5_candidate"
+status = "queued"
+grade = "R2"
+commercial_ok = false
+atlas_ids = ["oecd:meicli"]
+notes = "Pending SDMX v2 bulk pagination stability and explicit CC BY 4.0 commercial verification"
+
+[[families]]
+id = "queue_imf_weo_macro"
+title = "IMF World Economic Outlook Historical Macro Aggregates"
+provider = "scientific_archives"
+domain = "economy"
+wave = "wave5_candidate"
+status = "queued"
+grade = "R2"
+commercial_ok = false
+atlas_ids = ["imf:weo_historical"]
+notes = "IMF copyright terms require commercial redistribution review before bundling; keep forecast years separated from actuals"
+
+[[families]]
+id = "queue_copernicus_era5_monthly"
+title = "Copernicus C3S ERA5 Monthly Climate Reanalysis Indicators"
+provider = "scientific_archives"
+domain = "earth"
+wave = "wave5_candidate"
+status = "queued"
+grade = "R2"
+commercial_ok = true
+atlas_ids = ["c3s:era5_monthly"]
+notes = "Reanalysis model-data synthesis; requires Copernicus licence attribution and CDS bulk mirror pipeline"

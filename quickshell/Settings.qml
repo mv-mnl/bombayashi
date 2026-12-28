@@ -316,7 +316,7 @@ tab_bar_background      ${h(Theme.base)}
 
             // Barra / isla
             property bool showNet: true
-            property bool showStats: true
+            property bool showStats: false   // ya salen en el widget del escritorio
             property bool islandGlow: true
             property bool visualizer: true
             property bool dnd: false

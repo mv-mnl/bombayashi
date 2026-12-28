@@ -1,0 +1,313 @@
+# WorldData channels for domain: operations
+
+[[channels]]
+key = "globe"
+rust_ident = "Globe"
+title = "GLOBAL TRACKING"
+short = "TRACKING"
+domain = "operations"
+collections = ["orbit", "aviation"]
+source = "feed"
+tier = "flagship"
+rank = 10
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "multi_global"
+aliases = "globe world map earth tracking planet"
+description = "Orbital, air and network overlays"
+
+[[channels]]
+key = "weather_radar"
+rust_ident = "WeatherRadar"
+title = "WEATHER RADAR"
+short = "RADAR"
+domain = "operations"
+collections = ["forecast"]
+source = "feed"
+tier = "flagship"
+rank = 20
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "rainviewer_nhc"
+commercial_provider = "noaa_nexrad_iem"
+aliases = "doppler radar hurricane rain storm cyclone"
+description = "Live Doppler weather radar and tropical cyclone PIP tracker"
+
+[[channels]]
+key = "flights"
+rust_ident = "Flights"
+title = "AIR TRAFFIC"
+short = "FLIGHTS"
+domain = "operations"
+collections = ["aviation"]
+source = "feed"
+tier = "flagship"
+rank = 30
+cadence = "realtime"
+mapped = true
+requires_key = true
+provider = "adsb_opensky"
+aliases = "aviation planes jets adsb"
+description = "World airspace and flight details"
+
+[[channels]]
+key = "solar"
+rust_ident = "Solar"
+title = "SOLAR ACTIVITY"
+short = "SOLAR"
+domain = "operations"
+collections = ["sun", "space_weather"]
+source = "feed"
+tier = "flagship"
+rank = 40
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "noaa_swpc"
+aliases = "sun solar flares sunspots"
+description = "Solar disc and space weather"
+
+[[channels]]
+key = "stocks"
+rust_ident = "Stocks"
+title = "MARKET TAPE"
+short = "MARKETS"
+domain = "operations"
+collections = ["markets"]
+source = "feed"
+tier = "flagship"
+rank = 50
+cadence = "realtime"
+mapped = false
+requires_key = true
+provider = "yahoo_finnhub"
+aliases = "stocks tickers equities prices shares"
+description = "Quotes and price history"
+
+[[channels]]
+key = "seismology"
+rust_ident = "Seismology"
+title = "SEISMOLOGY"
+short = "QUAKES"
+domain = "operations"
+collections = ["seafloor", "geohazards"]
+source = "feed"
+tier = "flagship"
+rank = 60
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "usgs_smithsonian"
+aliases = "quake earthquakes seismic tectonic plate fault"
+description = "Earthquakes, active & subsea volcanoes, tectonic plate shifts"
+
+[[channels]]
+key = "global_threats"
+rust_ident = "GlobalThreats"
+title = "GLOBAL THREATS"
+short = "GLOBAL NET"
+domain = "operations"
+collections = ["threats"]
+source = "feed"
+tier = "flagship"
+rank = 70
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "netapi_sans"
+aliases = "cyber map world threats"
+description = "World threat grid, country map, IP stream"
+
+[[channels]]
+key = "satellites"
+rust_ident = "Satellites"
+title = "ORBITAL OBJECTS"
+short = "ORBITALS"
+domain = "operations"
+collections = ["orbit"]
+source = "feed"
+tier = "flagship"
+rank = 80
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "celestrak"
+aliases = "satellite iss norad orbital tle"
+description = "Earth and orbital paths"
+
+[[channels]]
+key = "whodis"
+rust_ident = "Whodis"
+title = "WHODIS DOMAIN INTEL"
+short = "WHODIS"
+domain = "operations"
+collections = ["domains"]
+source = "feed"
+tier = "flagship"
+rank = 90
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "rdap_dns_ct"
+aliases = "whois dns domain names"
+description = "Whodis v2 domain investigation: 3D attribution citadel, 6-axis diagnostics radar, DNS/stack & pivot graph"
+
+[[channels]]
+key = "weather"
+rust_ident = "Weather"
+title = "WEATHER"
+short = "WEATHER"
+domain = "operations"
+collections = ["forecast", "day_sky"]
+source = "feed"
+tier = "flagship"
+rank = 100
+cadence = "hourly"
+mapped = true
+requires_key = false
+provider = "open_meteo"
+commercial_provider = "met_norway"
+aliases = "hourly precipitation uv index gusts current temperature rain wind forecast"
+description = "Current conditions, 48 hourly forecasts and the seven-day outlook"
+
+[[channels]]
+key = "system"
+rust_ident = "System"
+title = "SYSTEM TELEMETRY"
+short = "SYSTEM"
+domain = "operations"
+collections = ["host"]
+source = "local"
+tier = "flagship"
+rank = 110
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "cpu ram memory disk io usage host processes"
+description = "CPU, memory, processes and I/O"
+
+[[channels]]
+key = "scope"
+rust_ident = "Scope"
+title = "AUDIO ANALYZER"
+short = "AUDIO"
+domain = "operations"
+collections = ["audio"]
+source = "local"
+tier = "flagship"
+rank = 120
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "scope oscilloscope microphone music fft waterfall vu"
+description = "Audio deck: wave, FFT, XY, waterfall, radial, VU, 3D"
+
+[[channels]]
+key = "threats"
+rust_ident = "Threats"
+title = "NETWORK THREATS"
+short = "THREATS"
+domain = "operations"
+collections = ["threats"]
+source = "feed"
+tier = "flagship"
+rank = 130
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "netapi_sans"
+aliases = "cyber network reports"
+description = "Source reports and NetAPI vectors"
+
+[[channels]]
+key = "auroral_oval"
+rust_ident = "AuroralOval"
+title = "AURORAL OVAL"
+short = "AURORA"
+domain = "operations"
+collections = ["space_weather"]
+source = "feed"
+tier = "flagship"
+rank = 140
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "noaa_swpc"
+aliases = "northern lights aurora borealis ovation"
+description = "NOAA OVATION aurora forecast: North & South polar maps + meridian profile"
+
+[[channels]]
+key = "yield_curve"
+rust_ident = "YieldCurve"
+title = "YIELD CURVE"
+short = "YIELD CURVE"
+domain = "operations"
+collections = ["markets"]
+source = "feed"
+tier = "flagship"
+rank = 150
+cadence = "daily"
+mapped = false
+requires_key = false
+provider = "us_treasury"
+aliases = "bonds interest rates treasury maturity"
+description = "U.S. Treasury daily par yields by maturity"
+
+[[channels]]
+key = "air_quality"
+rust_ident = "AirQuality"
+title = "AIR QUALITY"
+short = "AIR QUALITY"
+domain = "operations"
+collections = ["air_quality", "day_sky"]
+source = "feed"
+tier = "flagship"
+rank = 160
+cadence = "hourly"
+mapped = true
+requires_key = false
+provider = "open_meteo"
+aliases = "air quality smog aqi particles pm25"
+description = "Modeled air pollution: US AQI and particles"
+measurement_note = "CAMS ENSEMBLE modeled gridded particulate concentrations (PM2.5 and PM10 in ug/m3) and derived US AQI differ from local regulatory ground monitors; Open-Meteo hosted API is non-commercial."
+reference_period = "Hourly live model forecast"
+source_edition = "Open-Meteo / CAMS ENSEMBLE"
+atlas_ids = ["cams:air_quality_hourly"]
+
+[[channels]]
+key = "pulse_log"
+rust_ident = "PulseLog"
+title = "WORLD PULSE"
+short = "WORLD PULSE"
+domain = "operations"
+collections = ["probes"]
+source = "local"
+tier = "flagship"
+rank = 170
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "pulse log events alerts"
+description = "Cross-feed alerts and signal bus"
+
+[[channels]]
+key = "bgp_storm"
+rust_ident = "BgpStorm"
+title = "BGP STORM"
+short = "BGP STORM"
+domain = "operations"
+collections = ["internet"]
+source = "feed"
+tier = "flagship"
+rank = 180
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "ripe_ioda_ooni"
+aliases = "routes outages routing"
+description = "RIPEstat BGP/RPKI & IODA v2: 16x16 /8 Hilbert churn matrix & Jacquard AS-path loom"

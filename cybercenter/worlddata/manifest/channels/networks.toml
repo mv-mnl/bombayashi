@@ -1,0 +1,154 @@
+# WorldData channels for domain: networks
+
+[[channels]]
+key = "socket_matrix"
+rust_ident = "SocketMatrix"
+title = "SOCKET MATRIX"
+short = "SOCKETS"
+domain = "networks"
+collections = ["local_network"]
+source = "local"
+tier = "standard"
+rank = 210
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "ports connections pid tcp"
+description = "2.5D MDF socket patch-bay with NetAPI threat join, PID FD spine & radial port matrix"
+
+[[channels]]
+key = "path_prism"
+rust_ident = "PathPrism"
+title = "PATH PRISM"
+short = "PATH PRISM"
+domain = "networks"
+collections = ["internet", "domains"]
+source = "feed"
+tier = "standard"
+rank = 220
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "rdap_dns_ct"
+aliases = "latency ping jitter dns rdap tls"
+description = "Drag-orbit 3D path-jitter optical tunnel, split-horizon DNS prism & TLS/RDAP chamber"
+
+[[channels]]
+key = "lan_reef"
+rust_ident = "LanReef"
+title = "LAN REEF"
+short = "LAN REEF"
+domain = "networks"
+collections = ["local_network"]
+source = "local"
+tier = "standard"
+rank = 230
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "devices subnet arp"
+description = "Drag-orbit 3D hexagonal ARP/NDP subnet floor, OUI vendor ledger & new-MAC sonar"
+
+[[channels]]
+key = "patch_gravity"
+rust_ident = "PatchGravity"
+title = "PATCH GRAVITY"
+short = "PATCHES"
+domain = "networks"
+collections = ["threats"]
+source = "feed"
+tier = "standard"
+rank = 240
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "netapi_sans"
+aliases = "cisa vulnerabilities kev"
+description = "CISA KEV + FIRST EPSS: 3D stepped exploitation gravity well & munitions cartridge rack"
+
+[[channels]]
+key = "tor_mesh"
+rust_ident = "TorMesh"
+title = "TOR MESH"
+short = "TOR MESH"
+domain = "networks"
+collections = ["internet"]
+source = "feed"
+tier = "standard"
+rank = 250
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "ripe_ioda_ooni"
+aliases = "relays onion"
+description = "Tor Project Onionoo: 3D Guard/Middle/Exit torus, circuit chords & Nakamoto ASN gauge"
+
+[[channels]]
+key = "ct_frontier"
+rust_ident = "CtFrontier"
+title = "CT FRONTIER"
+short = "CT FRONTIER"
+domain = "networks"
+collections = ["domains"]
+source = "feed"
+tier = "standard"
+rank = 260
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "rdap_dns_ct"
+aliases = "certificates transparency"
+description = "Certificate Transparency RFC 6962: 3D binary Merkle pyramid, CA press & xn-- watch"
+
+[[channels]]
+key = "ooni_pressure"
+rust_ident = "OoniPressure"
+title = "OONI PRESSURE"
+short = "OONI PRESSURE"
+domain = "networks"
+collections = ["internet"]
+source = "feed"
+tier = "standard"
+rank = 270
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "ripe_ioda_ooni"
+aliases = "censorship connectivity"
+description = "OONI Explorer: 3D geological censorship fault-plane core samples & test matrix"
+
+[[channels]]
+key = "clock_orrery"
+rust_ident = "ClockOrrery"
+title = "CLOCK ORRERY"
+short = "CLOCKS"
+domain = "networks"
+collections = ["internet", "probes"]
+source = "feed"
+tier = "standard"
+rank = 280
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "rdap_dns_ct"
+aliases = "clock ntp time synchronization"
+description = "RFC 5905 UDP/123 SNTP chronometer escapement dial, Allan stability & 13-root hex"
+
+[[channels]]
+key = "transfers"
+rust_ident = "Transfers"
+title = "TRANSFERS"
+short = "TRANSFERS"
+domain = "networks"
+collections = ["local_network", "host"]
+source = "local"
+tier = "standard"
+rank = 290
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "throughput bandwidth io upload download"
+description = "Transfer meters"

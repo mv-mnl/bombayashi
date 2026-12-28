@@ -1,0 +1,106 @@
+# Canonical topics mapped to primary domains in editorial order.
+
+[[topics]]
+id = "weather"
+rust_ident = "Weather"
+label = "Weather & Climate"
+domain = "earth"
+order = 1
+
+[[topics]]
+id = "ocean"
+rust_ident = "Ocean"
+label = "Ocean"
+domain = "earth"
+order = 2
+
+[[topics]]
+id = "waterways"
+rust_ident = "Waterways"
+label = "Rivers, Lakes & Coasts"
+domain = "earth"
+order = 3
+
+[[topics]]
+id = "earth"
+rust_ident = "Earth"
+label = "Earth & Physics"
+domain = "earth"
+order = 4
+
+[[topics]]
+id = "space"
+rust_ident = "Space"
+label = "Space"
+domain = "space"
+order = 5
+
+[[topics]]
+id = "logistics"
+rust_ident = "Logistics"
+label = "Logistics"
+domain = "economy"
+order = 6
+
+[[topics]]
+id = "energy"
+rust_ident = "Energy"
+label = "Energy & Markets"
+domain = "economy"
+order = 7
+
+[[topics]]
+id = "society"
+rust_ident = "Society"
+label = "World & Society"
+domain = "economy"
+order = 8
+
+[[topics]]
+id = "daily"
+rust_ident = "Daily"
+label = "Cities & Daily Life"
+domain = "economy"
+order = 9
+
+[[topics]]
+id = "network"
+rust_ident = "Network"
+label = "Network & Security"
+domain = "networks"
+order = 10
+
+[[topics]]
+id = "systems"
+rust_ident = "Systems"
+label = "Systems & Ops"
+domain = "systems"
+order = 11
+
+[[topics]]
+id = "signals"
+rust_ident = "Signals"
+label = "Audio & Radio"
+domain = "systems"
+order = 12
+
+[[topics]]
+id = "visuals"
+rust_ident = "Visuals"
+label = "Visuals & Terminal"
+domain = "visuals"
+order = 13
+
+[[topics]]
+id = "planet"
+rust_ident = "Planet"
+label = "Planet Records"
+domain = "earth"
+order = 14
+
+[[topics]]
+id = "transition"
+rust_ident = "Transition"
+label = "Transition & People"
+domain = "economy"
+order = 15

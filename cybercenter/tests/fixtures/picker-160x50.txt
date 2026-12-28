@@ -1,0 +1,52 @@
+
+
+
+
+
+
+
+
+                        ┌ REPLACE ON HOME ───────────────────────────────────────────────────────────────────────────────── CHANNEL 01 ┐
+                        │                                                                                                              │
+                        │  / s▏                                                                                                        │
+                        │                                                                                                              │
+                        │   SOLAR ACTIVITY           [4]  ┌ PREVIEW ─────────────────────────────────────────────────── DEMO PREVIEW ┐ │
+                        │   MARKET TAPE              [5]  │ Earthquakes, active & subsea volcanoes, tectonic plate shifts            │ │
+                        │ ▸ SEISMOLOGY                    │                                                                          │ │
+                        │   ORBITAL OBJECTS               │  ALL   QUAKES   VOLCANO   SUBSEA   PLATES                  TSUNAMI ALERT │ │
+                        │   SYSTEM TELEMETRY         [2]  │ SEISMOLOGY · ALL · Alaska Peninsula        [TOUR] · 56.1N 158.4W · 1.00x │ │
+                        │   AUDIO ANALYZER           [6]  │                                                                          │ │
+                        │   RADIOSONDE                    │                                                         TSUNAMI!  TRACK  │ │
+                        │   STATUS DECK                   │                     ⢀⡀⠠⠴⠖⠒⢒⠒⣶⣶⣤⣤⣀⡀                             ⡀         │ │
+                        │   SOCKET MATRIX                 │                  ⡤⠒⠛⠛⠁⡠⠔⣄⠸⢏⠭⠋⠘⠊⠁ ⠈⠑⠤⣀                  ⠊⠉⠉⠉⠑⠉⠛⠙⠙⠒⠉⠓⠋⠋⠚⠋⠑ │ │
+                        │   SEAFLOOR CANYON ATLAS         │               ⢀⡴⠄  ⢀⠜⣀⣴⢾⡍⠉⢡⡀⢀⣀⠭⢇⣀⢞⠒⠉⠐⠓⢄                ⠤⠤⠤⠤⠤⠤⡤⠤⢆⡴⠤⠤⠤⠤⠤⠤⠤ │ │
+                        │   SNOWPACK REPLAY               │             ⡠⠤⡀⣀⣀⡤⢤⠧⠤⠈⢧⣄⡁⢀⠠⠐⢏⡀⢀⠤⠤⠝⠃ ⣀⣀⠈⠱⡄                 ⡀⣀ ⡀⣀⢠⢠⡀⡀⣀ ⡀⡀⢀ │ │
+                        │   GREAT LAKES ICE               │            ⢀⠳⠃⠃⠁⡀ ⡎ ⢀⣀⡞⠉⠊⠁⡿⡻⠘⠿⣧⣤⣪⠫⡫⠏⠉⢿⣆⢤⠘⡄             ⠉⠉⠉⠈ ⠉⠉⠘⠇⠋⠙⠉ ⠉⠈⠉⠉ │ │
+                        │   SOIL PULSE                    │            ⡼⠁ ⡴⠉⠈⠹⡀⡊⠉⠈⠣⡀⠁⣸⠁⢇⠈⢷⣝⢫⡏⠻⡋⢩⠧⠈⠘⡄⠘⠈⡆             Alaska Pe… M6.9  │ │
+                        │   SWOT WATER LEVELS             │           ⢸⠁⠣⡄⡀⠔⠁ ⣀⣀⡀⡇⠁⠣⢤⡀⢀⠤⠤⠜⠊⠉ ⡴⠉⠁⠣⢄ ⠈⢆⡇⠐             D:33km · NA/PA…  │ │
+                        │   SOLAR ECLIPSE                 │           ⡿⣀⣀⠏⣮⢤⣀⢤⡞⠁⡨⢿⠶⡤⠜⠝⡯ ⣀⢀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⡀TSUNAMI WARNIN…  │ │
+                        │   SOLAR BUTTERFLY               │           ⡇⡀⠂⠠⢧⡔⡀⣴⠄⡆⠋⠉⡀⢠⠋⠠⡎⠍⢢⠁⠉⠳⢤⢤⡄    ⢀⡇⢸⣠⡇                             │ │
+                        │   SATURN RINGS                  │           ⣷⡁ ⠈⢈⠑⠊⠈⠉⠁  ⠈⠓⠁⠒⠑⠒⠁⡄  ⠐⠐⣆⢆  ⡠⠃⣀⣀⠞⡇                             │ │
+                        │   SUBSURFACE LAB                │           ⢹⠁  ⣾⢨⠧⣀    ⢠⠇     ⡇   ⠈⠈⠈⠒⠷⡶⠢⠈⠂⠂⠁                             │ │
+                        │   SOLAR RADIO REPLAY            │           ⠈⢦⡳⣴⡻⠎ ⠈⠒⠢⢄⡀⡸      ⢱  ⣀⡠⠖⠉⠘⡄  ⠹⡀⡎                              │ │
+                        │   SUPERNOVA COLOR REPLAY        │            ⠘⣧⡀⡄      ⠈⡏⠑⠒⠒⠒⠒⠒⢺⠉⠉     ⢣ ⢀⢀⠎                               │ │
+                        │   SEA LEVEL RECORD              │             ⠈⢿⣤⡀⡀    ⢠⠃     ⠠ ⡇      ⣸⠔⢠⠎                                │ │
+                        │   STATION MOTION                │               ⠐⣏⠄⠆⠤⣀⡀⢸        ⡇  ⢀⡠⠔⠊⣀⠔⠁                                 │ │
+                        │   SMOKE SPECTRA                 │                 ⠁⠦⣀⡀⡀⢹⠒⠒⠢⠤⠤⠤⠤⠖⡗⠚⠉⠁⢀⠤⠒⠁                                   │ │
+                        │   SINKING PARTICLES             │                    ⠉⠑⠢⣎⠄⡇⣀⣀⣀⣀⣀⠤⠤⠒⠊⠁                                      │ │
+                        │   SNOW COVER                    │                       ⠉⠉                                                 │ │
+                        │   SEA ICE EXTENT INDEX          │                                                                          │ │
+                        │   STELLAR SPECTRA               └──────────────────────────────────────────────────────────────────────────┘ │
+                        │                                                                                                              │
+                        │ ↑↓ Select   Enter Replace   Esc Back                                                                         │
+                        └──────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+
+
+
+
+
+
+
+Styled buffer FNV: 40f86b3c81f2f016

@@ -1,0 +1,13 @@
+[package]
+name = "worlddata-assets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+homepage.workspace = true
+description = "Embedded geographic vectors, scientific/economic fixtures, and build-time zlib packs for WorldData"
+links = "worlddata_assets"
+
+[build-dependencies]
+flate2.workspace = true

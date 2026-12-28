@@ -1,0 +1,1139 @@
+# WorldData channels for domain: economy
+
+[[channels]]
+key = "grid_pulse"
+rust_ident = "GridPulse"
+title = "GRID PULSE"
+short = "GRID PULSE"
+domain = "economy"
+collections = ["power", "generation"]
+source = "feed"
+tier = "standard"
+rank = 210
+cadence = "hourly"
+mapped = true
+requires_key = false
+provider = "neso_eia_grid"
+aliases = "gb uk carbon emissions power electricity forecast england scotland wales neso denmark energinet"
+description = "Great Britain generation mix and regional carbon intensity forecasts in Britain and Denmark"
+
+[[channels]]
+key = "mempool_quarry"
+rust_ident = "MempoolQuarry"
+title = "MEMPOOL QUARRY"
+short = "MEMPOOL"
+domain = "economy"
+collections = ["markets"]
+source = "feed"
+tier = "standard"
+rank = 220
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "mempool_space"
+aliases = "bitcoin blockchain btc fees"
+description = "Mempool.space: 3D isometric hydraulic fee-strata block press & confirmation quarry"
+
+[[channels]]
+key = "grid_hum"
+rust_ident = "GridHum"
+title = "GRID HUM ENF"
+short = "GRID HUM"
+domain = "economy"
+collections = ["power", "audio"]
+source = "local"
+tier = "standard"
+rank = 230
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "mains frequency power hum"
+description = "Zero-network pure-Rust Goertzel 50/60 Hz ENF phasor synchroscope & deviation spiral"
+
+[[channels]]
+key = "rail_replay"
+rust_ident = "RailReplay"
+title = "PASSENGER RAIL REPLAY"
+short = "RAIL"
+domain = "economy"
+collections = ["land"]
+source = "archive"
+tier = "standard"
+rank = 240
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "fintraffic_kystverket"
+aliases = "trains train railway railroad finland ic 945 helsinki turku delay digitraffic gps stops"
+description = "Fintraffic GPS, speeds and scheduled vs recorded station times on ten passenger services"
+
+[[channels]]
+key = "border_replay"
+rust_ident = "BorderReplay"
+title = "BORDER CROSSINGS"
+short = "BORDERS"
+domain = "economy"
+collections = ["land", "supply"]
+source = "archive"
+tier = "standard"
+rank = 250
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "us_census_bea_bts"
+aliases = "us customs crossing traffic freight truck rail bts mexico canada border entry trade"
+description = "BTS inbound crossings at US ports of entry on both land borders in 2019, 2020 and 2025"
+
+[[channels]]
+key = "battery_clock"
+rust_ident = "BatteryClock"
+title = "REGIONAL BATTERY CLOCK"
+short = "BATTERIES"
+domain = "economy"
+collections = ["power", "generation"]
+source = "archive"
+tier = "standard"
+rank = 260
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "neso_eia_grid"
+aliases = "ercot texas batteries storage demand solar electricity charging discharge generation energy"
+description = "EIA hourly battery output, solar generation and demand for 12 US grid regions over two weeks in 2025"
+
+[[channels]]
+key = "ethanol_flow_stock"
+rust_ident = "EthanolFlowStock"
+title = "ETHANOL FLOW AND STOCK"
+short = "ETHANOL"
+domain = "economy"
+collections = ["output", "supply"]
+source = "archive"
+tier = "standard"
+rank = 270
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "neso_eia_grid"
+aliases = "eia fuel ethanol production inventory stocks padd energy barrels supply districts"
+description = "Weekly fuel ethanol output and ending stocks for the US and five supply districts, 2024 and 2025"
+
+[[channels]]
+key = "real_gdp_expenditure"
+rust_ident = "RealGdpExpenditure"
+title = "REAL GDP EXPENDITURE"
+short = "REAL GDP"
+domain = "economy"
+collections = ["output", "markets"]
+source = "archive"
+tier = "standard"
+rank = 280
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "us_census_bea_bts"
+aliases = "bea gross domestic product expenditure demand growth trade exports investment consumption imports government economy"
+description = "US real GDP growth and contributions from consumption, investment, trade and government over 16 quarters"
+
+[[channels]]
+key = "population_atlas"
+rust_ident = "PopulationAtlas"
+title = "POPULATION ATLAS"
+short = "POPULATION"
+domain = "economy"
+collections = ["people", "cities"]
+source = "archive"
+tier = "archive_deep"
+rank = 290
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi demography people urban growth population density age pyramid dependency fertility"
+description = "Compare population, density, urbanization, age groups and fertility across economies since 1990"
+measurement_note = "Midyear de facto resident population estimates from UN World Population Prospects; total fertility is a synthetic period rate (births per woman) and urbanization follows each country's national urban definition."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / UN WPP (Dec 2026)"
+atlas_ids = ["wdi:SP.POP.TOTL", "wdi:SP.URB.TOTL.IN.ZS", "wdi:SP.DYN.TFRT.IN"]
+
+[[channels]]
+key = "basic_services"
+rust_ident = "BasicServices"
+title = "BASIC SERVICES"
+short = "ACCESS"
+domain = "economy"
+collections = ["people", "homes"]
+source = "archive"
+tier = "archive_deep"
+rank = 300
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi mobile cellular subscriptions sanitation basic drinking water electricity cooking internet broadband access"
+description = "See how drinking water, sanitation, electricity, clean cooking and internet access have spread"
+measurement_note = "Basic water/sanitation follow WHO/UNICEF JMP service ladders (distinct from safely managed access); mobile subscriptions per 100 people can exceed 100 due to multi-SIM ownership and differ from unique users."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / JMP / ITU (Dec 2026)"
+atlas_ids = ["wdi:SH.H2O.BASW.ZS", "wdi:EG.ELC.ACCS.ZS", "wdi:IT.NET.USER.ZS"]
+
+[[channels]]
+key = "health_atlas"
+rust_ident = "HealthAtlas"
+title = "HEALTH ATLAS"
+short = "HEALTH"
+domain = "economy"
+collections = ["people", "food"]
+source = "archive"
+tier = "archive_deep"
+rank = 310
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi life expectancy health spending gdp infant child mortality doctors nurses midwives hospital beds immunization"
+description = "Track life expectancy at birth, infant and child mortality and health spending by economy"
+measurement_note = "Life expectancy at birth is a period life-table summary of current-year mortality rates, not a cohort forecast; infant and under-five mortality are expressed per 1,000 live births and workforce densities vary by reporting year."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / WHO / UN IGME (Dec 2026)"
+atlas_ids = ["wdi:SP.DYN.LE00.IN", "wdi:SH.DYN.MORT", "wdi:SH.XPD.CHEX.GD.ZS"]
+
+[[channels]]
+key = "national_accounts"
+rust_ident = "NationalAccounts"
+title = "NATIONAL ACCOUNTS"
+short = "ECONOMY"
+domain = "economy"
+collections = ["commerce", "output"]
+source = "archive"
+tier = "archive_deep"
+rank = 320
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi gdp inflation trade export import industry services agriculture economy growth"
+description = "Compare GDP growth, inflation, trade and the contributions of agriculture, industry and services"
+measurement_note = "Real GDP growth is annual % volume change in local constant prices, distinct from CPI inflation and trade (% GDP, which sums exports plus imports and can exceed 100%). Sector value-added shares exclude net taxes and need not sum to 100%."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI National Accounts (Dec 2026)"
+atlas_ids = ["wdi:NY.GDP.MKTP.KD.ZG", "wdi:FP.CPI.TOTL.ZG", "wdi:NE.TRD.GNFS.ZS"]
+
+[[channels]]
+key = "energy_mix"
+rust_ident = "EnergyMix"
+title = "ENERGY MIX"
+short = "ENERGY"
+domain = "economy"
+collections = ["resources", "power"]
+source = "archive"
+tier = "archive_deep"
+rank = 330
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi power coal renewables hydro nuclear electricity fossil production energy use intensity"
+description = "Compare renewable energy use, sources of electricity and consumption per person"
+
+[[channels]]
+key = "land_use"
+rust_ident = "LandUse"
+title = "LAND AND FOOD"
+short = "LAND USE"
+domain = "economy"
+collections = ["resources", "farming"]
+source = "archive"
+tier = "archive_deep"
+rank = 340
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi forest arable agriculture farm cereal crops yields food protected areas land use"
+description = "Follow forest cover, farmland, cereal yields, food and crop production and protected areas"
+
+[[channels]]
+key = "water_use"
+rust_ident = "WaterUse"
+title = "FRESHWATER USE"
+short = "WATER USE"
+domain = "economy"
+collections = ["resources", "hydrology"]
+source = "archive"
+tier = "archive_deep"
+rank = 350
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi water stress scarcity freshwater withdrawal irrigation productivity industry agriculture"
+description = "Examine water stress, internal freshwater, productivity and withdrawals by sector"
+measurement_note = "FAO AQUASTAT via WDI: sector series report agriculture, domestic and industry shares (% of gross freshwater drawn, including return flows rather than net consumption), internal freshwater is m3/person, water productivity uses constant 2015 USD/m3, and water stress can exceed 100%."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / FAO AQUASTAT (Dec 2026)"
+atlas_ids = ["wdi:ER.H2O.FWST.ZS", "wdi:ER.H2O.INTR.PC", "wdi:ER.H2O.FWAG.ZS", "wdi:ER.H2O.FWDM.ZS", "wdi:ER.H2O.FWIN.ZS", "wdi:ER.GDP.FWTL.M3.KD"]
+
+[[channels]]
+key = "transport_atlas"
+rust_ident = "TransportAtlas"
+title = "TRANSPORT ATLAS"
+short = "TRANSPORT"
+domain = "economy"
+collections = ["commerce", "aviation", "land", "supply", "ports", "journeys"]
+source = "archive"
+tier = "archive_deep"
+rank = 360
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi logistics rail freight passenger air port container teu carrier departures"
+description = "Compare air travel, port container volumes, rail networks and freight by economy"
+
+[[channels]]
+key = "employment"
+rust_ident = "Employment"
+title = "EMPLOYMENT"
+short = "JOBS"
+domain = "economy"
+collections = ["learning", "commerce", "livelihoods"]
+source = "archive"
+tier = "archive_deep"
+rank = 370
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi ilo labour labor workforce unemployment jobless youth jobs workers participation industry agriculture services"
+description = "Compare employment, labor participation and modeled unemployment across economies"
+
+[[channels]]
+key = "education"
+rust_ident = "Education"
+title = "EDUCATION"
+short = "SCHOOLS"
+domain = "economy"
+collections = ["learning", "people"]
+source = "archive"
+tier = "archive_deep"
+rank = 380
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi unesco literacy classroom enrollment enrolment school attainment completion tertiary primary secondary spending teachers"
+description = "Follow school completion, gross enrollment, pupil ratios and adult literacy"
+
+[[channels]]
+key = "research"
+rust_ident = "Research"
+title = "RESEARCH & INNOVATION"
+short = "RESEARCH"
+domain = "economy"
+collections = ["learning", "output"]
+source = "archive"
+tier = "archive_deep"
+rank = 390
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi science research and development spending innovation technology patent journals papers exports researchers"
+description = "Track R&D spending, researchers, articles, patents and high-tech exports"
+
+[[channels]]
+key = "emissions"
+rust_ident = "Emissions"
+title = "EMISSIONS ATLAS"
+short = "EMISSIONS"
+domain = "economy"
+collections = ["resources", "air_quality", "power"]
+source = "archive"
+tier = "archive_deep"
+rank = 400
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi climate emissions greenhouse gases carbon dioxide co2 methane ch4 nitrous oxide n2o pm2.5 exposure air pollution"
+description = "Greenhouse gas emissions excluding land use and forestry, plus annual PM2.5 exposure"
+measurement_note = "Territorial EDGAR greenhouse gas emissions exclude LULUCF (land-use change and forestry) and international aviation/bunker fuels; PM2.5 is population-weighted annual mean ambient concentration (ug/m3)."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / EDGAR / GBD (Dec 2026)"
+atlas_ids = ["wdi:EN.GHG.CO2.MT.CE.AR5", "wdi:EN.GHG.CH4.MT.CE.AR5", "wdi:EN.ATM.PM25.MC.M3"]
+
+[[channels]]
+key = "capital_flows"
+rust_ident = "CapitalFlows"
+title = "TRADE & INVESTMENT"
+short = "CAPITAL"
+domain = "economy"
+collections = ["commerce", "output"]
+source = "archive"
+tier = "archive_deep"
+rank = 410
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi economy trade investment balance current account fdi inflow export import deficit surplus consumption savings capital"
+description = "Compare international balances, direct investment, consumption and savings as shares of GDP"
+
+[[channels]]
+key = "border_calendar"
+rust_ident = "BorderCalendar"
+title = "BORDER CALENDAR"
+short = "ENTRY LOG"
+domain = "economy"
+collections = ["land", "trade"]
+source = "archive"
+tier = "archive_deep"
+rank = 420
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "us_census_bea_bts"
+aliases = "seasonal availability border port monthly entry bts trucks trains pedestrians crossing traffic canada mexico"
+description = "Check seven full years of monthly inbound traffic and reporting gaps by border port"
+
+[[channels]]
+key = "rail_recovery"
+rust_ident = "RailRecovery"
+title = "RAIL RECOVERY"
+short = "RECOVERY"
+domain = "economy"
+collections = ["land"]
+source = "archive"
+tier = "archive_deep"
+rank = 430
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "fintraffic_kystverket"
+aliases = "rail Finland train 106 arrivals departures transit railway recovery delay station digitraffic"
+description = "Check minutes lost and regained during each stop on seven runs of train 106"
+
+[[channels]]
+key = "state_output"
+rust_ident = "StateOutput"
+title = "STATE OUTPUT"
+short = "STATE GDP"
+domain = "economy"
+collections = ["output", "commerce"]
+source = "archive"
+tier = "archive_deep"
+rank = 440
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "us_census_bea_bts"
+aliases = "economic economy GDP by state regional US production BEA industry real manufacturing"
+description = "Compare real state GDP and five industry series across the US and DC"
+
+[[channels]]
+key = "grid_week"
+rust_ident = "GridWeek"
+title = "GRID WEEK"
+short = "GRID WEEK"
+domain = "economy"
+collections = ["generation"]
+source = "archive"
+tier = "archive_deep"
+rank = 450
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "neso_eia_grid"
+aliases = "energy grid electricity solar wind germany britain france regional storage battery carbon generation gas"
+description = "Trace the same week of output and storage in Britain, Germany and twelve French regions"
+
+[[channels]]
+key = "crop_harvest"
+rust_ident = "CropHarvest"
+title = "CROP HARVEST"
+short = "HARVEST"
+domain = "economy"
+collections = ["farming", "food"]
+source = "archive"
+tier = "archive_deep"
+rank = 460
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "faostat"
+aliases = "faostat fao grain cereals agriculture harvest crops production maize wheat sugar cane rice avocado coffee soybean potato yield food"
+description = "Compare yield, tonnes and harvested area for eight crops by reporting economy"
+measurement_note = "FAOSTAT QCL separates harvested area (ha), gross production (tonnes) and derived yield (kg/ha) per crop; flags distinguish official, estimated and imputed figures and harvested area counts multi-cropped land per harvest."
+reference_period = "1990-2024 annual"
+source_edition = "FAOSTAT Crops & Livestock Products (Dec 2025)"
+atlas_ids = ["faostat:qcl_crops"]
+
+[[channels]]
+key = "international_tourism"
+rust_ident = "InternationalTourism"
+title = "INTERNATIONAL TOURISM"
+short = "TOURISM"
+domain = "economy"
+collections = ["trade", "aviation", "journeys"]
+source = "archive"
+tier = "archive_deep"
+rank = 470
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi travel tourism visitors historical arrivals departures receipts traveler"
+description = "Compare historical UN Tourism visits and spending through 2020"
+
+[[channels]]
+key = "daylight"
+rust_ident = "Daylight"
+title = "DAYLIGHT"
+short = "DAYLIGHT"
+domain = "economy"
+collections = ["day_sky", "forecast", "sun"]
+source = "local"
+tier = "standard"
+rank = 480
+cadence = "local_live"
+mapped = true
+requires_key = false
+provider = "local_system"
+aliases = "sunrise sunset dusk dawn twilight golden hour nautical civil daylight night sky city local solar altitude sun path timezone"
+description = "See the Sun's path, daylight hours and twilight for your city and around the world"
+
+[[channels]]
+key = "commodity_prices"
+rust_ident = "CommodityPrices"
+title = "COMMODITY PRICES"
+short = "PRICES"
+domain = "economy"
+collections = ["markets", "materials", "farming"]
+source = "archive"
+tier = "archive_deep"
+rank = 490
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank pink sheet crude brent wti gas coffee gold sugar metal grain copper rice food fertilizer monthly price markets"
+description = "Compare monthly nominal prices in matching units across eleven international commodity markets"
+
+[[channels]]
+key = "guest_nights"
+rust_ident = "GuestNights"
+title = "GUEST NIGHTS"
+short = "STAYS"
+domain = "economy"
+collections = ["journeys", "trade"]
+source = "archive"
+tier = "archive_deep"
+rank = 500
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat travel stay tourism hotel camping nights resorts european region accommodation leisure visitor holiday resident"
+description = "Find seasonal peaks in reported overnight stays by country or region"
+
+[[channels]]
+key = "rail_volumes"
+rust_ident = "RailVolumes"
+title = "RAIL VOLUMES"
+short = "RIDERS"
+domain = "economy"
+collections = ["land", "journeys"]
+source = "archive"
+tier = "archive_deep"
+rank = 510
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat europe train rail passengers traffic ridership quarterly railway distance"
+description = "Compare railway passenger counts with passenger distance across European countries"
+
+[[channels]]
+key = "travel_modes"
+rust_ident = "TravelModes"
+title = "TRAVEL MODES"
+short = "MODES"
+domain = "economy"
+collections = ["journeys"]
+source = "archive"
+tier = "archive_deep"
+rank = 520
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat inland modal split passenger km road cars trains buses public transit mobility coach europe transportation"
+description = "See how much inland passenger distance is covered by car, rail and bus"
+
+[[channels]]
+key = "freight_modes"
+rust_ident = "FreightModes"
+title = "FREIGHT MODES"
+short = "FREIGHT"
+domain = "economy"
+collections = ["supply", "shipping"]
+source = "archive"
+tier = "archive_deep"
+rank = 530
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat freight ship shipping barge waterways inland tonne kilometre ton truck logistics rail cargo europe"
+description = "Compare the shares of inland freight distance moved by road, rail and water"
+
+[[channels]]
+key = "home_heating"
+rust_ident = "HomeHeating"
+title = "HOME HEATING"
+short = "HEATING"
+domain = "economy"
+collections = ["homes"]
+source = "archive"
+tier = "archive_deep"
+rank = 540
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat warmth energy poverty household european affordability income winter heating survey adequate warm"
+description = "Compare the shares of people unable to heat their homes adequately by income group"
+
+[[channels]]
+key = "material_cycles"
+rust_ident = "MaterialCycles"
+title = "MATERIAL CYCLES"
+short = "REUSE"
+domain = "economy"
+collections = ["materials", "homes", "clean_transition"]
+source = "archive"
+tier = "archive_deep"
+rank = 550
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat material reuse waste circular recovery recycling environment municipal resources europe"
+description = "Trace circular material use alongside municipal recycling with each denominator kept separate"
+
+[[channels]]
+key = "population_flows"
+rust_ident = "PopulationFlows"
+title = "POPULATION FLOWS"
+short = "FLOWS"
+domain = "economy"
+collections = ["cities", "people"]
+source = "archive"
+tier = "archive_deep"
+rank = 560
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi birth death migration remittances rates migrants population flows"
+description = "Compare crude birth and death rates, net migration and remittances by economy"
+
+[[channels]]
+key = "city_growth"
+rust_ident = "CityGrowth"
+title = "CITY GROWTH"
+short = "CITIES"
+domain = "economy"
+collections = ["cities", "people"]
+source = "archive"
+tier = "archive_deep"
+rank = 570
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi urbanization largest city metropolitan megacity million population rural urban agglomerations"
+description = "Track urban and rural growth and the share living in million-person agglomerations"
+
+[[channels]]
+key = "safe_water"
+rust_ident = "SafeWater"
+title = "SAFE WATER"
+short = "HYGIENE"
+domain = "economy"
+collections = ["homes", "food"]
+source = "archive"
+tier = "archive_deep"
+rank = 580
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi drinking water access sanitation hygiene handwashing urban rural safely managed households services JMP"
+description = "Compare safely managed water and sanitation in urban and rural communities"
+
+[[channels]]
+key = "nutrition"
+rust_ident = "Nutrition"
+title = "NUTRITION"
+short = "DIET"
+domain = "economy"
+collections = ["food"]
+source = "archive"
+tier = "archive_deep"
+rank = 590
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi food security malnutrition hunger stunting child underweight undernourishment FAO nutrition"
+description = "Compare food insecurity and nutrition indicators using their published population groups"
+
+[[channels]]
+key = "income_shares"
+rust_ident = "IncomeShares"
+title = "INCOME SHARES"
+short = "INEQUALITY"
+domain = "economy"
+collections = ["livelihoods"]
+source = "archive"
+tier = "archive_deep"
+rank = 600
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi income distribution inequality gini poverty quintile survey household consumption"
+description = "Explore survey income shares by fifth, the Gini index and the international poverty line"
+
+[[channels]]
+key = "bank_access"
+rust_ident = "BankAccess"
+title = "BANK ACCESS"
+short = "BANKING"
+domain = "economy"
+collections = ["livelihoods", "homes"]
+source = "archive"
+tier = "archive_deep"
+rank = 610
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi ATM bank mobile account inclusion ownership gender income access findex branch money"
+description = "Follow bank branch and ATM availability alongside survey measures of account ownership"
+
+[[channels]]
+key = "public_finance"
+rust_ident = "PublicFinance"
+title = "PUBLIC FINANCE"
+short = "BUDGET"
+domain = "economy"
+collections = ["commerce"]
+source = "archive"
+tier = "archive_deep"
+rank = 620
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi government budget spending debt expense revenue tax fiscal deficit surplus net lending"
+description = "Read central government finances as shares of output or revenue"
+
+[[channels]]
+key = "income_finance"
+rust_ident = "IncomeFinance"
+title = "INCOME & RESERVES"
+short = "RESERVES"
+domain = "economy"
+collections = ["livelihoods", "markets"]
+source = "archive"
+tier = "archive_deep"
+rank = 630
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi national income GNI reserve imports gold official development assistance aid external debt service"
+description = "Compare national income, reserve cover, external debt service and development assistance"
+
+[[channels]]
+key = "goods_trade"
+rust_ident = "GoodsTrade"
+title = "GOODS TRADE"
+short = "GOODS"
+domain = "economy"
+collections = ["trade", "materials"]
+source = "archive"
+tier = "archive_deep"
+rank = 640
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi trade imports exports manufactured merchandise comtrade food metals fuel goods"
+description = "Explore the composition of merchandise exports and imports by product group"
+
+[[channels]]
+key = "energy_balance"
+rust_ident = "EnergyBalance"
+title = "ENERGY BALANCE"
+short = "ENERGY USE"
+domain = "economy"
+collections = ["materials", "generation"]
+source = "archive"
+tier = "archive_deep"
+rank = 650
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi energy reliance dependency net imports fossil fuel per capita power grid losses natural gas oil"
+description = "Track energy dependence, energy use per person and power losses"
+
+[[channels]]
+key = "resource_rents"
+rust_ident = "ResourceRents"
+title = "RESOURCE RENTS"
+short = "RENTS"
+domain = "economy"
+collections = ["materials"]
+source = "archive"
+tier = "archive_deep"
+rank = 660
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi natural resources rents extraction GDP oil mineral mining coal forests gas"
+description = "Compare the estimated value of natural resources after production costs as shares of GDP"
+
+[[channels]]
+key = "farm_inputs"
+rust_ident = "FarmInputs"
+title = "FARM INPUTS"
+short = "FARMING"
+domain = "economy"
+collections = ["farming", "food"]
+source = "archive"
+tier = "archive_deep"
+rank = 670
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi agriculture farm inputs cereal fertilizer irrigation cropland water land production livestock"
+description = "Explore fertilizer use, irrigation, cereal area, harvests and livestock production"
+
+[[channels]]
+key = "digital_access"
+rust_ident = "DigitalAccess"
+title = "DIGITAL ACCESS"
+short = "DIGITAL"
+domain = "economy"
+collections = ["cities", "learning"]
+source = "archive"
+tier = "archive_deep"
+rank = 680
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi internet use gender mobile subscriptions fixed broadband telephone ICT communications connectivity"
+description = "Trace changes from fixed phones to mobile and broadband and compare internet use by sex"
+
+[[channels]]
+key = "consumer_prices"
+rust_ident = "ConsumerPrices"
+title = "CONSUMER PRICES"
+short = "INFLATION"
+domain = "economy"
+collections = ["livelihoods"]
+source = "archive"
+tier = "archive_deep"
+rank = 690
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat hicp inflation consumer price index cpi food energy services core monthly europe"
+description = "Monthly HICP annual inflation rates for headline, food, energy, services and core baskets"
+measurement_note = "Monthly HICP year-on-year rates (%) share one scale and are non-additive. Uses the completed 1997-2025 legacy ECOICOP v1 basket (excluding reclassified ECOICOP v2 and index levels); negative rates stay visible and breaks leave gaps."
+reference_period = "1997-01 to 2025-12 monthly YoY"
+source_edition = "Eurostat prc_hicp_manr (ECOICOP v1)"
+atlas_ids = ["eurostat:prc_hicp_manr"]
+
+[[channels]]
+key = "housing_space"
+rust_ident = "HousingSpace"
+title = "HOUSING SPACE"
+short = "HOUSING"
+domain = "economy"
+collections = ["homes"]
+source = "archive"
+tier = "archive_deep"
+rank = 700
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat eu silc housing overcrowding space poverty threshold income europe"
+description = "Overcrowding rates for the total population split at 60% of median equivalised income"
+measurement_note = "EU-SILC percentage of persons in eligible private households (not dwellings; institutions excluded). Income splits at 60% of national median equivalised income define relative groups, not poverty rates; break years including IE 2019-2020 stay blank."
+reference_period = "2003-2025 annual EU-SILC"
+source_edition = "Eurostat ilc_lvho05a"
+atlas_ids = ["eurostat:ilc_lvho05a"]
+
+[[channels]]
+key = "green_economy"
+rust_ident = "GreenEconomy"
+title = "GREEN ECONOMY"
+short = "GREEN ECON"
+domain = "economy"
+collections = ["materials", "clean_transition"]
+source = "archive"
+tier = "archive_deep"
+rank = 710
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat egss cofog gf05 green jobs environmental expenditure fte gdp europe"
+description = "Environmental goods and services employment alongside government protection spending"
+measurement_note = "Legacy CEPA/CReMA EGSS employment in domestic production units (FTE, 2000-2023; distinct from resident headcounts and newer CEP) and general-government COFOG GF05 expenditure (% GDP, S13; distinct from economy-wide EPEA) use separate scales; negative ESA 2010 net outlays are preserved."
+reference_period = "2000-2025 annual (EGSS 2000-2023)"
+source_edition = "Eurostat env_ac_egss1 & gov_10a_exp"
+atlas_ids = ["eurostat:env_ac_egss1", "eurostat:gov_10a_exp"]
+
+[[channels]]
+key = "cultural_work"
+rust_ident = "CulturalWork"
+title = "CULTURAL WORK"
+short = "CULTURE"
+domain = "economy"
+collections = ["learning"]
+source = "archive"
+tier = "archive_deep"
+rank = 720
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat culture cultural employment creative jobs workforce share gender female male europe"
+description = "Cultural employment headcounts and shares of total, female and male employment"
+measurement_note = "EU-LFS employed persons by main job (thousands, excluding secondary jobs and FTE conversion) on a separate scale from shares (%) of total, female and male employment (not shares of cultural work). Uses NACE Rev. 2 / ISCO-08; FR includes Mayotte from 2024."
+reference_period = "2011-2025 annual EU-LFS"
+source_edition = "Eurostat cult_emp_sex (2025 recalculation)"
+atlas_ids = ["eurostat:cult_emp_sex"]
+
+[[channels]]
+key = "price_levels"
+rust_ident = "PriceLevels"
+title = "PRICE LEVELS & PPP"
+short = "PPP PRICES"
+domain = "economy"
+collections = ["livelihoods"]
+source = "archive"
+tier = "archive_deep"
+rank = 730
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi ppp purchasing power parity price level index pli gdp gni deflator inflation"
+description = "Compare PPP price level indices, income per person and GDP deflator inflation by economy"
+measurement_note = "Price level indices compare PPP with market exchange rates (US=100; WLD absent and replaced by reporting-economy median). GDP and GNI per capita use constant 2021 international $; implicit GDP deflator measures annual local-currency price change, distinct from PPP levels and CPI."
+reference_period = "1990-2025 annual (constant 2021 PPP $)"
+source_edition = "World Bank WDI / ICP (Dec 2026)"
+atlas_ids = ["wdi:PA.NUS.GDP.PLI", "wdi:PA.NUS.PRVT.PLI", "wdi:NY.GDP.PCAP.PP.KD", "wdi:NY.GNP.PCAP.PP.KD", "wdi:NY.GDP.DEFL.KD.ZG"]
+
+[[channels]]
+key = "renewable_shares"
+rust_ident = "RenewableShares"
+title = "RENEWABLE ENERGY SHARES"
+short = "RENEWABLES"
+domain = "economy"
+collections = ["clean_transition", "generation"]
+source = "archive"
+tier = "archive_deep"
+rank = 740
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat renewable energy share electricity heating cooling transport red nrg_ind_ren europe"
+description = "European renewable energy shares overall and across electricity, heating and cooling, and transport"
+measurement_note = "Share of energy from renewable sources (%, 2004-2024 completed years) on a shared scale under Renewable Energy Directive accounting. Overall (REN) is not the sum of electricity (REN_ELC), heating and cooling (REN_HEAT_CL), and transport (REN_TRA), which each use their own sector denominator."
+reference_period = "2004-2024 annual (completed years)"
+source_edition = "Eurostat nrg_ind_ren (RED accounting)"
+atlas_ids = ["eurostat:nrg_ind_ren"]
+
+[[channels]]
+key = "municipal_waste"
+rust_ident = "MunicipalWaste"
+title = "MUNICIPAL WASTE"
+short = "WASTE"
+domain = "economy"
+collections = ["clean_transition"]
+source = "archive"
+tier = "archive_deep"
+rank = 750
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat municipal waste recycling composting incineration landfill kg per capita env_wasmun europe"
+description = "European municipal waste generated and treated by recycling, composting, incineration and landfill"
+measurement_note = "Municipal waste generated and treated by operation in kg per capita (1995-2024) on a shared scale. Treatment operations (material recycling, composting/digestion, incineration/energy recovery, landfill) need not sum to generated waste due to storage, exports, moisture loss and reporting differences."
+reference_period = "1995-2024 annual"
+source_edition = "Eurostat env_wasmun"
+atlas_ids = ["eurostat:env_wasmun"]
+
+[[channels]]
+key = "rd_intensity"
+rust_ident = "RdIntensity"
+title = "R&D INTENSITY"
+short = "R&D GDP"
+domain = "economy"
+collections = ["human_pulse", "learning"]
+source = "archive"
+tier = "archive_deep"
+rank = 760
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat gerd research development intensity gdp business government higher education rd_e_gerdtot europe"
+description = "European intramural R&D expenditure (GERD) as a share of GDP by performing sector"
+measurement_note = "Intramural R&D expenditure (GERD) by sector of performance as % of GDP (1995-2024) on a shared scale. All sectors (TOTAL) also includes private non-profit alongside business (BES), higher education (HES) and government (GOV); measures spending intensity, not research output or funding source."
+reference_period = "1995-2024 annual"
+source_edition = "Eurostat rd_e_gerdtot"
+atlas_ids = ["eurostat:rd_e_gerdtot"]
+
+[[channels]]
+key = "business_dynamics"
+rust_ident = "BusinessDynamics"
+title = "US BUSINESS DYNAMICS"
+short = "FIRM DYN"
+domain = "economy"
+collections = ["human_pulse"]
+source = "archive"
+tier = "archive_deep"
+rank = 770
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "us_census_bea_bts"
+aliases = "us census bds business dynamics firms establishments job creation destruction turnover reallocation"
+description = "US private-sector firm and establishment counts, entry and exit rates, and job reallocation since 1978"
+measurement_note = "US economy-wide private-sector business dynamics (1978-2023). Firms (enterprise ownership units) differ from establishments (physical locations). Counts use independent scales while entry, exit, job creation, job destruction, signed net job creation and reallocation rates share one % scale."
+reference_period = "1978-2023 annual"
+source_edition = "US Census Bureau BDS 2023"
+atlas_ids = ["census:bds2023"]
+
+[[channels]]
+key = "health_spending"
+rust_ident = "HealthSpending"
+title = "HEALTH SPENDING"
+short = "HEALTH $"
+domain = "economy"
+collections = ["human_pulse", "food"]
+source = "archive"
+tier = "archive_deep"
+rank = 780
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi who health expenditure per capita ppp out of pocket government private share"
+description = "Compare per-capita health spending in USD and PPP alongside government, private and out-of-pocket shares"
+measurement_note = "WHO GHED via WDI (1990-2025). Current US$ and current PPP international $ per capita are nominal and non-interchangeable. Government, out-of-pocket and domestic private shares of current health expenditure must not be summed because out-of-pocket is a subset of domestic private and external financing is omitted."
+reference_period = "1990-2025 annual (current USD / PPP)"
+source_edition = "World Bank WDI / WHO GHED (Dec 2026)"
+atlas_ids = ["wdi:SH.XPD.CHEX.PC.CD", "wdi:SH.XPD.CHEX.PP.CD", "wdi:SH.XPD.GHED.CH.ZS", "wdi:SH.XPD.OOPC.CH.ZS", "wdi:SH.XPD.PVTD.CH.ZS"]
+
+[[channels]]
+key = "age_dependency"
+rust_ident = "AgeDependency"
+title = "DEMOGRAPHIC TRANSITION"
+short = "AGE DEP"
+domain = "economy"
+collections = ["human_pulse", "cities"]
+source = "archive"
+tier = "archive_deep"
+rank = 790
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi un wpp age dependency ratio young old survival 65 adolescent fertility demographics"
+description = "Track young and old-age dependency ratios, survival to age 65 and adolescent fertility by economy"
+measurement_note = "UN WPP via WDI (1990-2025). Young (<15) and old-age (65+) dependency ratios are expressed per 100 working-age people (15-64), not as shares of total population. Survival to age 65 is a synthetic period life-table probability, and adolescent fertility measures births per 1,000 women ages 15-19."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / UN WPP (Dec 2026)"
+atlas_ids = ["wdi:SP.POP.DPND.YG", "wdi:SP.POP.DPND.OL", "wdi:SP.DYN.TO65.FE.ZS", "wdi:SP.DYN.TO65.MA.ZS", "wdi:SP.ADO.TFRT"]
+
+[[channels]]
+key = "energy_prices"
+rust_ident = "EnergyPrices"
+title = "RETAIL ENERGY PRICES"
+short = "NRG PRICE"
+domain = "economy"
+collections = ["clean_transition"]
+source = "archive"
+tier = "archive_deep"
+rank = 800
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat retail energy prices household electricity gas non-household taxes levies eur kwh nrg_pc_204 nrg_pc_202 nrg_pc_205"
+description = "Compare European household and non-household electricity and household gas retail price components"
+measurement_note = "Half-yearly nominal retail energy prices in EUR/kWh on a shared scale, comparing all taxes and levies included (I_TAX) with prices excluding taxes and levies (X_TAX). Household electricity uses consumption band DC (2,500-4,999 kWh/yr, nrg_pc_204), household natural gas uses band D2 (20-199 GJ/yr, nrg_pc_202), and non-household electricity uses band IC (500-1,999 MWh/yr, nrg_pc_205). Prices are not inflation-adjusted or PPP-converted, and selected bands represent consumer groups rather than economy-wide averages."
+reference_period = "1985-S1 to 2025-S2 half-yearly (completed semesters)"
+source_edition = "Eurostat nrg_pc_204, nrg_pc_202, nrg_pc_205 (CC BY 4.0)"
+atlas_ids = ["eurostat:nrg_pc_204", "eurostat:nrg_pc_202", "eurostat:nrg_pc_205"]
+
+[[channels]]
+key = "air_transport"
+rust_ident = "AirTransport"
+title = "AIR PASSENGER VOLUME"
+short = "AIR PAX"
+domain = "economy"
+collections = ["aviation"]
+source = "archive"
+tier = "archive_deep"
+rank = 810
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "eurostat"
+aliases = "eurostat air transport passengers carried aviation scheduled non-scheduled quarterly reporting country avia_paoc"
+description = "Quarterly commercial air passengers carried by reporting European country and service type"
+measurement_note = "Quarterly commercial air passengers carried in thousands (k pax) on a shared scale across total, scheduled and non-scheduled services for reporting countries and Eurostat aggregates. Counts are passenger movements at reporting-country airports rather than unique travelers; domestic flights can be counted at both ends, and scheduled plus non-scheduled need not equal total where schedule type is unknown."
+reference_period = "1993-Q1 to 2025-Q4 quarterly"
+source_edition = "Eurostat avia_paoc (CC BY 4.0)"
+atlas_ids = ["eurostat:avia_paoc"]
+
+[[channels]]
+key = "gender_parity"
+rust_ident = "GenderParity"
+title = "GENDER PARITY ATLAS"
+short = "GENDER"
+domain = "economy"
+collections = ["human_pulse"]
+source = "archive"
+tier = "archive_deep"
+rank = 820
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "world_bank_wdi"
+aliases = "world bank wdi gender parity labor force participation female male schooling enrollment gpi women parliament ipu"
+description = "Compare labor-force, schooling and parliamentary gender parity indicators by economy"
+measurement_note = "Annual gender parity indicators use independent scales and source methods. Female and male labor-force participation rates and their female-to-male ratio are modeled ILO estimates (% of population ages 15+), distinct from administrative and survey schooling records: primary and secondary enrollment is the UNESCO UIS Gender Parity Index (GPI=1.0 parity, below 1.0 favors boys, above 1.0 favors girls). Women in national parliaments is the IPU seat share in single or lower houses, reflecting legislative representation rather than executive or local office."
+reference_period = "1990-2025 annual"
+source_edition = "World Bank WDI / ILO / UNESCO UIS / IPU (Dec 2026)"
+atlas_ids = ["wdi:SL.TLF.CACT.FE.ZS", "wdi:SL.TLF.CACT.MA.ZS", "wdi:SL.TLF.CACT.FM.ZS", "wdi:SE.ENR.PRSC.FM.ZS", "wdi:SG.GEN.PARL.ZS"]

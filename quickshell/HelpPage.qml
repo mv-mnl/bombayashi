@@ -46,7 +46,7 @@ Column {
                 ["󰁝 / 󰁅 red", "Velocidad de subida / bajada en vivo. Clic abre el panel de Wi-Fi."],
                 ["󰕾 volumen", "Clic: panel de sonido · clic derecho: silenciar · rueda: subir/bajar."],
                 ["󰃠 brillo", "Solo en pantallas con control de brillo (laptop). Clic: panel · rueda: subir/bajar."],
-                ["CPU / GPU / RAM", "Uso en vivo (CPU con temperatura; se pone roja ≥ 85 °C). Clic: panel de Sistema · clic derecho en CPU o RAM: abre btop."],
+                ["CPU / GPU / RAM", "Oculto por defecto (ya está en el widget del escritorio); se activa en Ajustes → «Uso del sistema». Uso en vivo (CPU con temperatura; se pone roja ≥ 85 °C). Clic: panel de Sistema · clic derecho en CPU o RAM: abre btop."],
                 ["Batería", "Solo en laptop. Clic: panel de Sistema."],
                 ["󰂚 campana", "Cuántas notificaciones tienes; se sacude cuando llega una. Clic: centro de notificaciones · clic derecho: No molestar (campana tachada)."],
                 ["⏻", "Clic: menú de apagado · clic derecho: bloquear al instante."],
@@ -62,7 +62,7 @@ Column {
                 ["Sonido · SUPER + SHIFT + V", "Volumen general y mute, elegir la salida (monitor, parlantes, audífonos, EasyEffects) y un mezclador por aplicación con su slider y medidor de nivel en vivo."],
                 ["Brillo", "Slider y botones 10–100 %. Solo laptop."],
                 ["Portapapeles · SUPER + K", "Historial con búsqueda y miniaturas de imágenes. Escribe para filtrar · ↑/↓ moverte · Enter copiar · 1–9 copiar directo · clic derecho borrar una · 'Borrar todo'."],
-                ["Sistema · clic en CPU/RAM", "Medidores de CPU (°C), RAM, GPU y disco, gráfica de los últimos 2 min, perfil de energía (Ahorro / Equilibrado / Rendimiento), batería y los 5 procesos que más consumen. Botón para abrir btop."],
+                ["Sistema · clic en la batería o CPU/RAM", "Medidores de CPU (°C), RAM, GPU y disco, gráfica de los últimos 2 min, perfil de energía (Ahorro / Equilibrado / Rendimiento), batería y los 5 procesos que más consumen. Botón para abrir btop."],
                 ["Notificaciones · SUPER + N", "Ver la sección Notificaciones."],
             ]
         },

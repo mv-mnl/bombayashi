@@ -1,0 +1,73 @@
+# Cybercenter version 3. Empty dashboards start with Home and the full library.
+# Home references up to six channels. Each custom desk can have up to 256 slots.
+# Press p to choose a location. Inside Places, F3 marks sites for a new desk.
+# For example, a swot_water widget can set place = "titicaca". River gauges,
+# coastal gauges and buoys use river_station, coastal_station and wave_station.
+# See docs/places.md for the IDs and examples/water-atlas.toml for a full desk.
+# A wireframe widget accepts mesh = "trefoil", "torus", "mobius", "klein", "lorenz",
+# "harmonic_sphere", "tesseract", "double_helix", "dyson_core", "black_hole",
+# "hyperboloid", or "hopf_fibration".
+# Themes: "phosphor_mint", "amber_crt", "arctic_radar", "crimson_ops", "ultraviolet"
+# Dashboard layouts: "control_desk", "command_grid", "dual_scope", "cinema"
+version = 3
+dashboards = []
+fps = 30
+ascii = false
+animation = true
+reduced_color = false
+theme = "phosphor_mint"
+crt_scanlines = false
+fx_transitions = true
+audio_reactive = true
+ticker = true
+disabled_channels = []
+# Ordered channel keys shared across the Library and all desks.
+favorites = []
+
+# These values seed a new dashboard and preserve values from legacy configs.
+# Once dashboards are saved, feed lists and refresh values belong to each
+# widget instance and are edited in that widget's Settings section.
+symbols = ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA", "SPY"]
+cities = [
+  { name = "San Francisco", lat = 37.77, lon = -122.42 },
+  { name = "London", lat = 51.51, lon = -0.13 },
+  { name = "Tokyo", lat = 35.68, lon = 139.69 },
+]
+
+# Empty means all objects from the upstream Visual group. Entries may match a
+# NORAD catalog number or part of an object name.
+satellites = []
+
+# Automatic rotation switches complete dashboards, never individual widgets.
+[rotation]
+enabled = true
+seconds = 12
+
+# Seconds; provider minimums are enforced even if a shorter value is saved.
+[refresh]
+stocks = 30
+satellites = 21600
+flights = 120
+weather = 900
+threats = 900
+solar = 300
+seismology = 300
+radar = 600
+
+# Slim 1-2 row HOLOCORE top bar mounted flush at row 0 (zero top padding).
+# style: "auto" (1 row standard, 2 rows wide when ai_usage = true), "compact" (1 row),
+#        "dual" (always 2 rows when row2 has active modules), or "off" (hidden).
+# ai_usage: false by default — use ~ (Toggle usage HUD layout) or set true to enable.
+# Bring your own usage tracker via either:
+#   ai_source  = "/path/to/usage.json"     (or $CYBERCENTER_USAGE_SOURCE)
+#   ai_command = "my-tracker-script --json" (or $CYBERCENTER_USAGE_CMD)
+# Modules: "brand", "dashboard", "ticker", "vitality", "controls", "mode", "clock",
+#          "ai_lanes", "ai_quotas", "ai_activity", "ai_reviews", "spacer".
+[top_bar]
+style = "auto"
+ai_usage = false
+ai_refresh_secs = 5
+ai_source = ""
+ai_command = ""
+row1 = ["brand", "dashboard", "ticker", "spacer", "vitality", "mode", "clock"]
+row2 = ["ai_lanes", "ai_quotas", "spacer", "ai_activity", "ai_reviews"]

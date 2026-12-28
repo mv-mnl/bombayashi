@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyberfracture.com/schemas/worlddata/catalog.v1.schema.json",
+  "title": "WorldData Catalog Snapshot v1",
+  "type": "object",
+  "required": ["schema_version", "domains", "topics", "collections", "providers", "channels"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "domains": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "short", "order", "description"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "label": { "type": "string", "minLength": 1 },
+          "short": { "type": "string", "minLength": 1 },
+          "order": { "type": "integer", "minimum": 1 },
+          "description": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "rust_ident", "label", "domain", "order"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "rust_ident": { "type": "string", "pattern": "^[A-Z][A-Za-z0-9]*$" },
+          "label": { "type": "string", "minLength": 1 },
+          "domain": { "type": "string" },
+          "order": { "type": "integer", "minimum": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "collections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "rust_ident", "label", "parents", "lead", "order", "aliases"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "rust_ident": { "type": "string", "pattern": "^[A-Z][A-Za-z0-9]*$" },
+          "label": { "type": "string", "minLength": 1 },
+          "parents": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "lead": { "type": "string" },
+          "order": { "type": "integer", "minimum": 1 },
+          "aliases": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "providers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name", "url", "license", "attribution",
+          "commercial_ok", "commercial_tier", "commercial_note"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "url": { "type": "string" },
+          "license": { "type": "string", "minLength": 1 },
+          "attribution": { "type": "string", "minLength": 1 },
+          "commercial_ok": { "type": "boolean" },
+          "commercial_tier": { "enum": ["open", "commercial_api_plan", "non_commercial_free_api"] },
+          "commercial_note": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "key", "rust_ident", "title", "short", "domain", "collections",
+          "source", "tier", "rank", "cadence", "mapped", "requires_key",
+          "provider", "aliases", "description"
+        ],
+        "properties": {
+          "key": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "rust_ident": { "type": "string", "pattern": "^[A-Z][A-Za-z0-9]*$" },
+          "title": { "type": "string", "minLength": 1 },
+          "short": { "type": "string", "minLength": 1 },
+          "domain": { "type": "string" },
+          "collections": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "source": { "enum": ["feed", "hybrid", "local", "archive", "visual", "reference"] },
+          "tier": { "enum": ["flagship", "standard", "archive_deep", "utility"] },
+          "rank": { "type": "integer", "minimum": 1 },
+          "cadence": { "enum": ["realtime", "hourly", "daily", "periodic", "static_archive", "local_live"] },
+          "mapped": { "type": "boolean" },
+          "requires_key": { "type": "boolean" },
+          "provider": { "type": "string" },
+          "commercial_provider": { "type": "string" },
+          "aliases": { "type": "string" },
+          "description": { "type": "string", "minLength": 1 },
+          "measurement_note": { "type": "string" },
+          "reference_period": { "type": "string" },
+          "source_edition": { "type": "string" },
+          "atlas_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

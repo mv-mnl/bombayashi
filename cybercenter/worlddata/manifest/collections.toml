@@ -1,0 +1,631 @@
+# Canonical channel collections with parent topic paths and lead channels.
+
+[[collections]]
+id = "forecast"
+rust_ident = "Forecast"
+label = "Forecast & storms"
+parents = ["weather"]
+lead = "weather"
+order = 1
+aliases = "forecast storms hurricane cyclone meteorology"
+
+[[collections]]
+id = "stations"
+rust_ident = "Stations"
+label = "Weather stations"
+parents = ["weather"]
+lead = "weather_diary"
+order = 2
+aliases = "station temperature precipitation wind weather climate"
+
+[[collections]]
+id = "river_systems"
+rust_ident = "RiverSystems"
+label = "River networks"
+parents = ["waterways"]
+lead = "river_gauge"
+order = 3
+aliases = "river gauge discharge water flow stage watershed"
+
+[[collections]]
+id = "melt"
+rust_ident = "Melt"
+label = "Snow, soil & wells"
+parents = ["waterways"]
+lead = "canadian_snow"
+order = 4
+aliases = "snow depth runoff soil moisture snowpack"
+
+[[collections]]
+id = "great_lakes"
+rust_ident = "GreatLakes"
+label = "Lakes & channels"
+parents = ["waterways"]
+lead = "erie_replay"
+order = 5
+aliases = "great lakes ice lake monitoring waterway levels"
+
+[[collections]]
+id = "coast_history"
+rust_ident = "CoastHistory"
+label = "Coastal records"
+parents = ["waterways"]
+lead = "coastal_history"
+order = 6
+aliases = "datums water level shore coastline coastal tides sea level"
+
+[[collections]]
+id = "land_motion"
+rust_ident = "LandMotion"
+label = "Crust & field"
+parents = ["earth"]
+lead = "pacific_magnetics"
+order = 7
+aliases = "geomagnetic deformation motion field fault gps"
+
+[[collections]]
+id = "farming"
+rust_ident = "Farming"
+label = "Agriculture"
+parents = ["society", "energy"]
+lead = "crop_harvest"
+order = 8
+aliases = "farming growing crop land food harvest agriculture"
+
+[[collections]]
+id = "marine_sensors"
+rust_ident = "MarineSensors"
+label = "Ocean instruments"
+parents = ["waterways"]
+lead = "ocean_sections"
+order = 9
+aliases = "marine oceanography seabed section profile sea observatory"
+
+[[collections]]
+id = "waves"
+rust_ident = "Waves"
+label = "Wave observations"
+parents = ["waterways"]
+lead = "wave_compass"
+order = 10
+aliases = "ocean waves direction sea tsunamis surface swell tide"
+
+[[collections]]
+id = "generation"
+rust_ident = "Generation"
+label = "Grid operations"
+parents = ["energy"]
+lead = "grid_week"
+order = 11
+aliases = "power generation electric grid electricity regional mix energy storage"
+
+[[collections]]
+id = "air_quality"
+rust_ident = "AirQuality"
+label = "Air quality"
+parents = ["weather"]
+lead = "air_quality"
+order = 12
+aliases = "air airborne aerosols"
+
+[[collections]]
+id = "water_ice"
+rust_ident = "WaterIce"
+label = "Water & ice"
+parents = ["weather"]
+lead = "river_gauge"
+order = 13
+aliases = "snowpack water hydrology cryosphere"
+
+[[collections]]
+id = "climate"
+rust_ident = "Climate"
+label = "Climate records"
+parents = ["weather"]
+lead = "carbon_helix"
+order = 14
+aliases = "climate records atmosphere history"
+
+[[collections]]
+id = "long_records"
+rust_ident = "LongRecords"
+label = "Heat & sea level"
+parents = ["weather", "planet"]
+lead = "temperature_record"
+order = 15
+aliases = "climate history warming sea level temperature records"
+
+[[collections]]
+id = "shipping"
+rust_ident = "Shipping"
+label = "Shipping"
+parents = ["ocean", "logistics"]
+lead = "ocean_cargo"
+order = 16
+aliases = "ship ships vessel vessels cargo boat boats tanker port maritime nautical ais freight sea transport"
+
+[[collections]]
+id = "ports"
+rust_ident = "Ports"
+label = "Ports & canals"
+parents = ["ocean", "logistics"]
+lead = "gatun_replay"
+order = 17
+aliases = "nautical port container canal maritime cargo port traffic trade"
+
+[[collections]]
+id = "tides"
+rust_ident = "Tides"
+label = "Tides & waves"
+parents = ["ocean"]
+lead = "coastal"
+order = 18
+aliases = "tide wave surf swell buoy coastal"
+
+[[collections]]
+id = "currents"
+rust_ident = "Currents"
+label = "Currents & ice"
+parents = ["ocean"]
+lead = "ocean_drifters"
+order = 19
+aliases = "current drift ice oceanography"
+
+[[collections]]
+id = "ocean_climate"
+rust_ident = "OceanClimate"
+label = "Ocean climate & life"
+parents = ["ocean"]
+lead = "coral_thermal_memory"
+order = 20
+aliases = "reefs ocean heat coral climate fish water warming sst sea surface temperature"
+
+[[collections]]
+id = "seafloor"
+rust_ident = "Seafloor"
+label = "Seafloor & hazards"
+parents = ["ocean"]
+lead = "canyon_relief"
+order = 21
+aliases = "subsea tsunami ocean floor"
+
+[[collections]]
+id = "geohazards"
+rust_ident = "Geohazards"
+label = "Geohazards"
+parents = ["earth"]
+lead = "seismology"
+order = 22
+aliases = "earthquake quakes tectonics volcano volcanic"
+
+[[collections]]
+id = "earth_observation"
+rust_ident = "EarthObservation"
+label = "Earth observation"
+parents = ["earth"]
+lead = "earth_contact_sheet"
+order = 23
+aliases = "geophysics planet earth earth science"
+
+[[collections]]
+id = "terrain"
+rust_ident = "Terrain"
+label = "Terrain & water"
+parents = ["earth"]
+lead = "river_gauge"
+order = 24
+aliases = "land geology bathymetry"
+
+[[collections]]
+id = "hydrology"
+rust_ident = "Hydrology"
+label = "Rivers & basins"
+parents = ["earth"]
+lead = "gravis"
+order = 25
+aliases = "water river rivers lake lakes reservoirs hydrology storage basin soil"
+
+[[collections]]
+id = "particles"
+rust_ident = "Particles"
+label = "Particles & radiation"
+parents = ["earth"]
+lead = "collision"
+order = 26
+aliases = "particles detector radiation physics laboratory"
+
+[[collections]]
+id = "orbit"
+rust_ident = "Orbit"
+label = "Orbit & missions"
+parents = ["space"]
+lead = "satellites"
+order = 27
+aliases = "satellite satellites mission spacecraft spaceflight"
+
+[[collections]]
+id = "sun"
+rust_ident = "Sun"
+label = "Sun & eclipses"
+parents = ["space"]
+lead = "solar"
+order = 28
+aliases = "solar sun eclipse eclipses"
+
+[[collections]]
+id = "space_weather"
+rust_ident = "SpaceWeather"
+label = "Space weather"
+parents = ["space"]
+lead = "auroral_oval"
+order = 29
+aliases = "solar wind magnetosphere aurora"
+
+[[collections]]
+id = "solar_system"
+rust_ident = "SolarSystem"
+label = "Solar system"
+parents = ["space"]
+lead = "moon"
+order = 30
+aliases = "planet planets moons asteroid meteor bolide lunar"
+
+[[collections]]
+id = "exoplanets"
+rust_ident = "Exoplanets"
+label = "Exoplanets"
+parents = ["space"]
+lead = "exoplanet_atlas"
+order = 31
+aliases = "exoplanet extrasolar planetary transit"
+
+[[collections]]
+id = "deep_space"
+rust_ident = "DeepSpace"
+label = "Deep space"
+parents = ["space"]
+lead = "supernova"
+order = 32
+aliases = "stars galaxy astronomy astrophysics black hole"
+
+[[collections]]
+id = "aviation"
+rust_ident = "Aviation"
+label = "Aviation"
+parents = ["logistics"]
+lead = "flights"
+order = 33
+aliases = "plane planes flight flights aircraft air traffic transport"
+
+[[collections]]
+id = "land"
+rust_ident = "Land"
+label = "Land & rail"
+parents = ["logistics"]
+lead = "rail_replay"
+order = 34
+aliases = "rail road train transport crossings"
+
+[[collections]]
+id = "supply"
+rust_ident = "Supply"
+label = "Freight & supply"
+parents = ["logistics"]
+lead = "port_flow"
+order = 35
+aliases = "freight cargo supply goods fuel"
+
+[[collections]]
+id = "trade"
+rust_ident = "Trade"
+label = "Trade & traffic"
+parents = ["society", "logistics"]
+lead = "port_partners"
+order = 36
+aliases = "trade container freight commerce transport international import export"
+
+[[collections]]
+id = "power"
+rust_ident = "Power"
+label = "Power grid"
+parents = ["energy"]
+lead = "grid_pulse"
+order = 37
+aliases = "power electricity generation grid"
+
+[[collections]]
+id = "output"
+rust_ident = "Output"
+label = "Production & GDP"
+parents = ["energy"]
+lead = "real_gdp_expenditure"
+order = 38
+aliases = "economic activity economy output production GDP energy fuels"
+
+[[collections]]
+id = "markets"
+rust_ident = "Markets"
+label = "Markets"
+parents = ["energy"]
+lead = "stocks"
+order = 39
+aliases = "market finance financial bonds investing"
+
+[[collections]]
+id = "people"
+rust_ident = "People"
+label = "People & services"
+parents = ["society"]
+lead = "population_atlas"
+order = 40
+aliases = "country international world indicators population living conditions"
+
+[[collections]]
+id = "resources"
+rust_ident = "Resources"
+label = "Land & resources"
+parents = ["society"]
+lead = "land_use"
+order = 41
+aliases = "country resources sustainability agriculture water energy"
+
+[[collections]]
+id = "learning"
+rust_ident = "Learning"
+label = "Work & education"
+parents = ["society"]
+lead = "employment"
+order = 42
+aliases = "jobs work labor workforce schools learning research universities"
+
+[[collections]]
+id = "commerce"
+rust_ident = "Commerce"
+label = "Economy & transport"
+parents = ["society"]
+lead = "national_accounts"
+order = 43
+aliases = "country national economy indicators trade transportation"
+
+[[collections]]
+id = "materials"
+rust_ident = "Materials"
+label = "Materials & fuel"
+parents = ["energy"]
+lead = "energy_balance"
+order = 44
+aliases = "commodity mineral fuel resource inputs supply raw materials recycle"
+
+[[collections]]
+id = "day_sky"
+rust_ident = "DaySky"
+label = "Sky & daylight"
+parents = ["daily"]
+lead = "daylight"
+order = 45
+aliases = "today local sky forecast outdoors twilight"
+
+[[collections]]
+id = "cities"
+rust_ident = "Cities"
+label = "Cities & growth"
+parents = ["daily"]
+lead = "city_growth"
+order = 46
+aliases = "places residents demographics development urban growth digital"
+
+[[collections]]
+id = "homes"
+rust_ident = "Homes"
+label = "Homes & utilities"
+parents = ["daily"]
+lead = "home_heating"
+order = 47
+aliases = "home utilities public services sanitation household access"
+
+[[collections]]
+id = "livelihoods"
+rust_ident = "Livelihoods"
+label = "Income & banking"
+parents = ["daily"]
+lead = "income_shares"
+order = 48
+aliases = "household income economy jobs bank money"
+
+[[collections]]
+id = "food"
+rust_ident = "Food"
+label = "Food & health"
+parents = ["daily"]
+lead = "nutrition"
+order = 49
+aliases = "food diet health harvest nutrition"
+
+[[collections]]
+id = "journeys"
+rust_ident = "Journeys"
+label = "Travel & stays"
+parents = ["daily"]
+lead = "guest_nights"
+order = 50
+aliases = "mobility travel accommodation visits tourism holiday"
+
+[[collections]]
+id = "local_network"
+rust_ident = "LocalNetwork"
+label = "Local networks"
+parents = ["network"]
+lead = "lan_reef"
+order = 51
+aliases = "lan sockets subnet local network"
+
+[[collections]]
+id = "internet"
+rust_ident = "Internet"
+label = "Internet infrastructure"
+parents = ["network"]
+lead = "bgp_storm"
+order = 52
+aliases = "internet backbone routes routing ntp"
+
+[[collections]]
+id = "domains"
+rust_ident = "Domains"
+label = "Domains & trust"
+parents = ["network"]
+lead = "whodis"
+order = 53
+aliases = "domains certificates certificate dns"
+
+[[collections]]
+id = "threats"
+rust_ident = "Threats"
+label = "Threats"
+parents = ["network"]
+lead = "threats"
+order = 54
+aliases = "security threat attacks"
+
+[[collections]]
+id = "host"
+rust_ident = "Host"
+label = "Host"
+parents = ["systems"]
+lead = "system"
+order = 55
+aliases = "computer hardware machine operating system"
+
+[[collections]]
+id = "fleet"
+rust_ident = "Fleet"
+label = "Fleet & containers"
+parents = ["systems"]
+lead = "fleet_rack"
+order = 56
+aliases = "servers containers docker fleet"
+
+[[collections]]
+id = "logs"
+rust_ident = "Logs"
+label = "Logs & tracing"
+parents = ["systems"]
+lead = "logs"
+order = 57
+aliases = "log logs traces tracing"
+
+[[collections]]
+id = "services"
+rust_ident = "Services"
+label = "Services & releases"
+parents = ["systems"]
+lead = "status_deck"
+order = 58
+aliases = "services status release software versions"
+
+[[collections]]
+id = "probes"
+rust_ident = "Probes"
+label = "Probes & alerts"
+parents = ["systems"]
+lead = "pulse_log"
+order = 59
+aliases = "monitoring probe alerts time"
+
+[[collections]]
+id = "audio"
+rust_ident = "Audio"
+label = "Audio"
+parents = ["signals"]
+lead = "scope"
+order = 60
+aliases = "audio sound spectrum frequency"
+
+[[collections]]
+id = "radio"
+rust_ident = "Radio"
+label = "Radio"
+parents = ["signals"]
+lead = "rf_foundry"
+order = 61
+aliases = "radio rf frequencies antenna"
+
+[[collections]]
+id = "visualizers"
+rust_ident = "Visualizers"
+label = "Visualizers"
+parents = ["visuals"]
+lead = "starfield"
+order = 62
+aliases = "visualizers visual effects animation"
+
+[[collections]]
+id = "streams"
+rust_ident = "Streams"
+label = "Code & streams"
+parents = ["visuals"]
+lead = "code"
+order = 63
+aliases = "code bytes streams hacker"
+
+[[collections]]
+id = "text_art"
+rust_ident = "TextArt"
+label = "Text art"
+parents = ["visuals"]
+lead = "randomart"
+order = 64
+aliases = "ascii text typography art"
+
+[[collections]]
+id = "terminal"
+rust_ident = "Terminal"
+label = "Terminal tools"
+parents = ["visuals"]
+lead = "manuals"
+order = 65
+aliases = "terminal tools console"
+
+[[collections]]
+id = "heat_budget"
+rust_ident = "HeatBudget"
+label = "Ocean heat & ice"
+parents = ["planet"]
+lead = "ocean_heat"
+order = 66
+aliases = "ocean heat salinity glacier mass balance snow cover sea ice cryosphere"
+
+[[collections]]
+id = "deep_time"
+rust_ident = "DeepTime"
+label = "Deep time"
+parents = ["planet"]
+lead = "common_era"
+order = 67
+aliases = "paleoclimate common era pages2k deep time cenozoic benthic sea level ice core"
+
+[[collections]]
+id = "planetary_pulse"
+rust_ident = "PlanetaryPulse"
+label = "Planetary benchmarks"
+parents = ["planet"]
+lead = "temp_benchmarks"
+order = 68
+aliases = "global temperature hadcrut gistemp noaa globaltemp greenhouse radiative forcing aggi sea ice nsidc ocean ph acidification aloha"
+
+[[collections]]
+id = "clean_transition"
+rust_ident = "CleanTransition"
+label = "Energy & circularity"
+parents = ["transition"]
+lead = "renewable_shares"
+order = 69
+aliases = "renewables clean energy solar wind waste recycling circular green economy eurostat"
+
+[[collections]]
+id = "human_pulse"
+rust_ident = "HumanPulse"
+label = "Health, firms & R&D"
+parents = ["transition"]
+lead = "health_spending"
+order = 70
+aliases = "health spending out of pocket dependency ratio aging demography fertility r&d innovation startups business dynamics"

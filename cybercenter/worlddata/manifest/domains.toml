@@ -1,0 +1,50 @@
+# Canonical logical UI domains in editorial order.
+
+[[domains]]
+id = "operations"
+label = "Live Operations"
+short = "OPS"
+order = 1
+description = "Real-time global situational awareness and flagship multi-feed monitors"
+
+[[domains]]
+id = "earth"
+label = "Earth & Environment"
+short = "EARTH"
+order = 2
+description = "Live weather, radar, ocean, hydrology, seismology and planetary climate archives"
+
+[[domains]]
+id = "space"
+label = "Space & Astronomy"
+short = "SPACE"
+order = 3
+description = "Solar activity, orbital tracks, lunar/planetary missions, exoplanets and deep space"
+
+[[domains]]
+id = "economy"
+label = "Economy & Society"
+short = "ECON"
+order = 4
+description = "Markets, treasury curves, power grids, shipping, freight, trade and global indicators"
+
+[[domains]]
+id = "networks"
+label = "Networks & Security"
+short = "NET"
+order = 5
+description = "Domain intel, global cyber threats, BGP routing, certificate transparency and censorship"
+
+[[domains]]
+id = "systems"
+label = "Systems & Signals"
+short = "SYS"
+order = 6
+description = "Local host telemetry, containers, logs, probes, audio spectrum and radio instruments"
+
+[[domains]]
+id = "visuals"
+label = "Visuals & Demos"
+short = "VIS"
+order = 7
+description = "Procedural visualizers, terminal streams, text art and built-in references"

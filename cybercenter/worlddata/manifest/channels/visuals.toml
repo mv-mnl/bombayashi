@@ -1,0 +1,205 @@
+# WorldData channels for domain: visuals
+
+[[channels]]
+key = "wireframe"
+rust_ident = "Wireframe"
+title = "WIREFRAME"
+short = "WIREFRAME"
+domain = "visuals"
+collections = ["visualizers"]
+source = "visual"
+tier = "utility"
+rank = 210
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "mesh geometry polyhedron"
+description = "Parametric mesh"
+
+[[channels]]
+key = "matrix"
+rust_ident = "Matrix"
+title = "MATRIX"
+short = "MATRIX"
+domain = "visuals"
+collections = ["visualizers"]
+source = "visual"
+tier = "utility"
+rank = 220
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "digital rain glyphs"
+description = "Falling glyphs"
+
+[[channels]]
+key = "starfield"
+rust_ident = "Starfield"
+title = "STARFIELD"
+short = "STARFIELD"
+domain = "visuals"
+collections = ["visualizers"]
+source = "visual"
+tier = "utility"
+rank = 230
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "stars warp"
+description = "Depth projection"
+
+[[channels]]
+key = "plasma"
+rust_ident = "Plasma"
+title = "PLASMA"
+short = "PLASMA"
+domain = "visuals"
+collections = ["visualizers"]
+source = "visual"
+tier = "utility"
+rank = 240
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "waves interference"
+description = "Interference field"
+
+[[channels]]
+key = "opsec"
+rust_ident = "Opsec"
+title = "OPSEC MAINFRAME"
+short = "OPSEC"
+domain = "visuals"
+collections = ["visualizers"]
+source = "visual"
+tier = "utility"
+rank = 250
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "pipes maze mainframe"
+description = "Mainframe breach: 3D maze, 4D pipes, glitch term, 0-day, onion"
+
+[[channels]]
+key = "code"
+rust_ident = "Code"
+title = "CODE RAIN"
+short = "CODE RAIN"
+domain = "visuals"
+collections = ["streams"]
+source = "visual"
+tier = "utility"
+rank = 260
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "program source"
+description = "Source listing"
+
+[[channels]]
+key = "hex"
+rust_ident = "Hex"
+title = "HEX DUMP"
+short = "HEX DUMP"
+domain = "visuals"
+collections = ["streams"]
+source = "visual"
+tier = "utility"
+rank = 270
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "hexadecimal bytes"
+description = "Hexadecimal byte stream"
+
+[[channels]]
+key = "passwords"
+rust_ident = "Passwords"
+title = "CIPHER STREAM"
+short = "CIPHER"
+domain = "visuals"
+collections = ["streams"]
+source = "visual"
+tier = "utility"
+rank = 280
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "passwords generated characters"
+description = "Character stream"
+
+[[channels]]
+key = "randomart"
+rust_ident = "Randomart"
+title = "RANDOMART"
+short = "RANDOMART"
+domain = "visuals"
+collections = ["text_art"]
+source = "visual"
+tier = "utility"
+rank = 290
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "fingerprint"
+description = "Fingerprint pattern"
+
+[[channels]]
+key = "banners"
+rust_ident = "Banners"
+title = "BANNERS"
+short = "BANNERS"
+domain = "visuals"
+collections = ["text_art"]
+source = "visual"
+tier = "utility"
+rank = 300
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "letters font"
+description = "Block lettering"
+
+[[channels]]
+key = "manuals"
+rust_ident = "Manuals"
+title = "MANUAL"
+short = "MANUAL"
+domain = "visuals"
+collections = ["terminal"]
+source = "reference"
+tier = "utility"
+rank = 310
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "manuals keys keyboard help"
+description = "Keyboard reference"
+
+[[channels]]
+key = "ascii"
+rust_ident = "Ascii"
+title = "ASCII ART"
+short = "ASCII ART"
+domain = "visuals"
+collections = ["text_art"]
+source = "visual"
+tier = "utility"
+rank = 320
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "builtin_visual"
+aliases = "spacecraft art"
+description = "Animated spacecraft"

@@ -1,0 +1,26 @@
+┌ REPLACE ON HOME ───────────────────────────────────────────────── CHANNEL 01 ┐
+│                                                                              │
+│  / s▏                                                                        │
+│                                                                              │
+│   SOLAR ACTIVITY          ┌ PREVIEW ───────────────────────── DEMO PREVIEW ┐ │
+│   MARKET TAPE             │ Earthquakes, active & subsea volcanoes, tecton │ │
+│ ▸ SEISMOLOGY              │                                                │ │
+│   ORBITAL OBJECTS         │  ALL   QUAKES   VOLCANO   SUBSEA   PLATES      │ │
+│   SYSTEM TELEMETRY   [2]  │                                                │ │
+│   AUDIO ANALYZER          │          ⢀⣠⠄⠄⢲⠐⣶⣦⢤⣀            TSUNAMI! TRACK  │ │
+│   RADIOSONDE              │        ⣠⡀⠉⠉⣠⢶⠚⠋⣀⠶⣀⡈⠑⠄⡀        ⢀⡀⢀⢀ ⣀⢀⣠ ⢀⣀⢀⢀⢀⡀⡀ │ │
+│   STATUS DECK             │      ⢸⠤⡧⠒⢺⠒⢸⠎⠔⠈⢦⢔⣯⣥⠴⣆⡘⣄       ⠉⠉⠉⠉⠉⠈⠉⢁⠉⠁⠈⠉⠁⠉⠈⠈ │ │
+│   SOCKET MATRIX           │      ⡞⠈⡎⠉⡆⢀⠘⣆⡸⢀⣐⡶⠏⠯⠵⠈⢇⠈⡀      ⠉⠉⠉⠉⠉⠙⠉⠉⡊⡉⠉⠉⠉⠉⠉⠉ │ │
+│   SEAFLOOR CANYON ATLAS   │     ⢀⢀⢢⣀⣀⠤⡀⡶⠬⢠⠤⢄⣀⠫⡁ ⠙⠢⣷⢹      ⠒⠉⠙⠛⠙⠊⠚⠳⠑⠛⠊⠋⠒⠛⠙⠊ │ │
+│   SNOWPACK REPLAY         │     ⠈⠂⠈⠧⠂⠈⠎⠘⠐⠣⣈⡸⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠂Alaska P… M6.9  │ │
+│   GREAT LAKES ICE         │     ⠈⣇⣄⡇⠓⠤⣀⢠⠃  ⢸ ⢀⡠⠁⠙⠓⠁⠃       D:33km · NA/P…  │ │
+│   SOIL PULSE              │      ⠘⢦⡀⡀  ⢹⠉⠓⠒⡀⡏⠁  ⢣⢀⠞        TSUNAMI WARNI…  │ │
+│   SWOT WATER LEVELS       │       ⠈⠂⠆⠆⣀⣇   ⠁⣇⣀⠤⢀⡰⠊                         │ │
+│   SOLAR ECLIPSE           │          ⠙⠂⡞⠄⡆⣀⣀⡠⠤⠚⠁                           │ │
+│   SOLAR BUTTERFLY         │            ⠉⠉⠁                                 │ │
+│   SATURN RINGS            └────────────────────────────────────────────────┘ │
+│                                                                              │
+│ ↑↓ Select   Enter Replace   Esc Back                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Styled buffer FNV: 8c1a33a924b9a0cc

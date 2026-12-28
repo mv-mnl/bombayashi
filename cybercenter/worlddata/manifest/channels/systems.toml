@@ -1,0 +1,188 @@
+# WorldData channels for domain: systems
+
+[[channels]]
+key = "status_deck"
+rust_ident = "StatusDeck"
+title = "STATUS DECK"
+short = "STATUS DECK"
+domain = "systems"
+collections = ["services"]
+source = "feed"
+tier = "standard"
+rank = 210
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "status_releases"
+aliases = "outages uptime incidents"
+description = "Official GitHub, Cloudflare, and npm service status"
+
+[[channels]]
+key = "release_radar"
+rust_ident = "ReleaseRadar"
+title = "RELEASE RADAR"
+short = "RELEASES"
+domain = "systems"
+collections = ["services"]
+source = "feed"
+tier = "standard"
+rank = 220
+cadence = "daily"
+mapped = false
+requires_key = false
+provider = "status_releases"
+aliases = "npm pypi github tags"
+description = "Public GitHub stable releases, npm latest tags and recent PyPI uploads"
+
+[[channels]]
+key = "pod_forge"
+rust_ident = "PodForge"
+title = "POD FORGE"
+short = "POD FORGE"
+domain = "systems"
+collections = ["fleet"]
+source = "local"
+tier = "standard"
+rank = 230
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "docker containers cgroups"
+description = "Concentric hex-cell container honeycomb, Linux cgroup v2 PSI scope & port topology"
+
+[[channels]]
+key = "trace_lab"
+rust_ident = "TraceLab"
+title = "TRACE LAB"
+short = "TRACE LAB"
+domain = "systems"
+collections = ["logs"]
+source = "local"
+tier = "standard"
+rank = 240
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "telemetry spans otlp"
+description = "OTLP critical-path span engine, interactive latency wind tunnel & kernel lockbreaker"
+
+[[channels]]
+key = "log_radar"
+rust_ident = "LogRadar"
+title = "LOG RADAR"
+short = "LOG RADAR"
+domain = "systems"
+collections = ["logs"]
+source = "local"
+tier = "standard"
+rank = 250
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "anomaly logs redaction"
+description = "Split-horizon 4-lane log burst spectrogram, EWMA+MAD Z-score radar & redacted stream"
+
+[[channels]]
+key = "fleet_rack"
+rust_ident = "FleetRack"
+title = "FLEET 42U RACK"
+short = "FLEET"
+domain = "systems"
+collections = ["fleet"]
+source = "local"
+tier = "standard"
+rank = 260
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "machines datacenter servers"
+description = "Agentless 42U datacenter 3D chassis elevation, NDJSON fleet forge & ToR fabric"
+
+[[channels]]
+key = "rf_foundry"
+rust_ident = "RfFoundry"
+title = "RF FOUNDRY"
+short = "RF FOUNDRY"
+domain = "systems"
+collections = ["radio"]
+source = "local"
+tier = "standard"
+rank = 270
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "sdr tuner rf spectrum"
+description = "SDR rtl_tcp / wideband I/Q 3D resonant-cavity RF mesa, I/Q constellation & waterfall"
+
+[[channels]]
+key = "logs"
+rust_ident = "Logs"
+title = "EVENT STREAM"
+short = "EVENTS"
+domain = "systems"
+collections = ["logs", "terminal"]
+source = "local"
+tier = "standard"
+rank = 280
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "events live logs journal"
+description = "Generated event log"
+
+[[channels]]
+key = "trees"
+rust_ident = "Trees"
+title = "PROCESS TREE"
+short = "PROCESSES"
+domain = "systems"
+collections = ["host", "terminal"]
+source = "local"
+tier = "standard"
+rank = 290
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "trees tasks top pid processes"
+description = "Process hierarchy"
+
+[[channels]]
+key = "files"
+rust_ident = "Files"
+title = "FILE INDEX"
+short = "FILE INDEX"
+domain = "systems"
+collections = ["host", "terminal"]
+source = "local"
+tier = "standard"
+rank = 300
+cadence = "local_live"
+mapped = false
+requires_key = false
+provider = "local_system"
+aliases = "directory folders filesystem"
+description = "File listing"
+
+[[channels]]
+key = "probe"
+rust_ident = "Probe"
+title = "CUSTOM PROBE"
+short = "PROBE"
+domain = "systems"
+collections = ["probes"]
+source = "feed"
+tier = "standard"
+rank = 310
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "user_probe"
+aliases = "json http endpoint monitor"
+description = "Declarative HTTP/JSON metric"

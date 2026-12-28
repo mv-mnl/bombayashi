@@ -1,0 +1,26 @@
+┌ [Tab] COMMANDS | CONFIGURATIONS ───────────────────────────────── 13 matches ┐
+│                                                                              │
+│  ~ channel▏                                                                  │
+│                                                                              │
+│   Channel library                                                         /  │
+│   Favorite channel                                                        *  │
+│   Add all missing channels to desk                                           │
+│ ▸ Inspect channel source                                                  X  │
+│   Next channel page                                                    PgDn  │
+│   Previous channel page                                                PgUp  │
+│   Lakes & channels                                               Collection  │
+│   WATERWAY LEVELS                                                   Channel  │
+│   GREAT LAKES STORM REPLAY                                          Channel  │
+│   GREAT LAKES ICE                                                   Channel  │
+│   SWOT WATER LEVELS                                                 Channel  │
+│   LAKE SEASONS                                                      Channel  │
+│   SOLAR RADIO REPLAY                                                Channel  │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│ ↑↓ Select   Enter Run   Tab Configurations   Esc Close                       │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Styled buffer FNV: 0958d8569485f7f9

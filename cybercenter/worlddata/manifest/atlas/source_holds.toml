@@ -1,0 +1,42 @@
+# Active upstream publisher holds, temporary access pauses, and scheduled retirements.
+# Validated by tools/validate_catalog.py and surfaced in DATA_NOTICE.md.
+
+[[holds]]
+id = "faroe_statbank"
+publisher = "Statistics Faroe Islands (Hagstova Foroya / StatBank)"
+status = "temporary_hold"
+effective_date = "2026-12-23"
+reason = "Temporary upstream API access hold announced by Statistics Faroe Islands; defer automated StatBank ingestion until service resumes"
+affected_domains = ["economy"]
+url = "https://statbank.hagstova.fo/"
+endpoint_hosts = ["statbank.hagstova.fo", "px.hagstova.fo"]
+
+[[holds]]
+id = "lithuania_osp"
+publisher = "State Data Agency Lithuania (OSP Open Data Portal)"
+status = "scheduled_retirement"
+effective_date = "2027-01-01"
+reason = "Legacy OSP open-data portal closure scheduled for 2027-01-01; migrate candidate series to Eurostat or successor SDMX endpoints before ingestion"
+affected_domains = ["economy"]
+url = "https://osp.stat.gov.lt/"
+endpoint_hosts = ["osp.stat.gov.lt"]
+
+[[holds]]
+id = "uis_legacy_sdmx"
+publisher = "UNESCO Institute for Statistics (UIS Legacy SDMX API)"
+status = "eol"
+effective_date = "2025-12-31"
+reason = "Legacy UIS SDMX API reached end-of-life; education indicators continue via World Bank WDI bulk releases until the UIS v2 bulk API stabilizes"
+affected_domains = ["economy"]
+url = "https://apiportal.uis.unesco.org/"
+endpoint_hosts = ["apiportal.uis.unesco.org", "sdmx.uis.unesco.org", "api.uis.unesco.org"]
+
+[[holds]]
+id = "soilgrids_beta_rest"
+publisher = "ISRIC SoilGrids v2.0 Beta REST API"
+status = "paused"
+effective_date = "2026-06-01"
+reason = "SoilGrids beta REST endpoint paused and rate-throttled upstream; prefer archived WCS/GeoTIFF snapshots over live REST queries"
+affected_domains = ["earth"]
+url = "https://rest.isric.org/"
+endpoint_hosts = ["rest.isric.org"]

@@ -202,6 +202,15 @@ run_link() {
     bash "$DOTS/link.sh"
 }
 
+# ── Cybercenter ───────────────────────────────────────────────────────────────
+# Se compila desde cybercenter/ (todo el código está en este repo). Si falla,
+# el resto de la instalación sigue siendo válida.
+install_cybercenter() {
+    info "Compilando Cybercenter (tarda unos minutos la primera vez)..."
+    bash "$DOTS/cybercenter/install.sh" \
+        || warn "Cybercenter no se instaló. Reintenta con: bash $DOTS/cybercenter/install.sh"
+}
+
 # ── Main ──────────────────────────────────────────────────────────────────────
 echo ""
 echo "  bombayashi — instalación"
@@ -215,6 +224,7 @@ set_zsh
 create_dirs
 run_link
 check_commands
+install_cybercenter
 
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

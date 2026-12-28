@@ -1,0 +1,52 @@
+▌≡ CYBERCENTER ┃ Home ┃ » [INFO · THREAT] NetAPI feed: 33,849 compromised IPs across 14 regions                             ▂▃▃▅ 42%  ┃  ◆ DEMO  ┃ 00:00:01 UTC▐
+ ┌ DIRECTORY ───────── \ ┐ ┏━━ ▸ [1] GLOBAL TRACKING ──────────────────────────────────────────────────────── [DEMO] ━━┓ ┌ [2] SYSTEM TELEMETRY ──────── DEMO ┐
+ │                       │ ┃⢰⠒⠂▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀⢀⣀⣀⡀▖▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀▀▀▘▀▀▀⠐⠒⡆┃ │ CPU                          31.3% │
+ │▸Home                H │ │⠈▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀⠒▀⠉⠉⠉⣉⣉▀⣒⣦⣄⣀⡀▄▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀⠁│ │ 100 ⠁ ⠁ ⠁⠁⠁ ⠁ ⠁ ⠁ ⠁⠁⠁ ⠁⠈⠁ ⠁ ⠉ ⠁ ⠁⠈ │
+ │ Favorites      ┌ [Tab] COMMANDS | CONFIGURATIONS ───────────────────────────────────────────────────────────────────────────── 13 matches ┐⠁   ⠈    ⠈    ⠈ │
+ │ All channels   │                                                                                                                          │⠁   ⠈    ⠈    ⠈ │
+ │ Search library │  ~ channel▏                                                                                                              │⠁⠄ ⠄⠈⡠⠤⠒⠒⠤⢄⠄⢀⠄⠈ │
+ │ Saved desks    │                                                                                                                          │⣀⣀⣀⡠⠔⠁⠅⠅ ⠅⢐⠉⠁⠙⢆ │
+ │                │   Channel library                                                                                                     /  │⠅⢕⢐⢐⠈⠅⠅⠅ ⠅⢐⢕ ⢕⢕ │
+ │ EARTH ─────────│   Favorite channel                                                                                                    *  │⠔⠒⠒⠒⠉⠉⠉⠑⠒⠒⠢⠔⠒⠒⠒ │
+ │ Weather & Clima│   Add all missing channels to desk                                                                                       │······    43.3% │
+ │ Ocean          │ ▸ Inspect channel source                                                                                              X  │···  39%  V:50% │
+ │ Rivers, Lakes &│   Next channel page                                                                                                PgDn  │↓1.5M/s ↑425K/s │
+ │ Earth & Physics│   Previous channel page                                                                                            PgUp  │ R31M/s W5.7M/s │
+ │ Planet Records │   Lakes & channels                                                                                           Collection  │      Load 2.82 │
+ │                │   WATERWAY LEVELS                                                                                               Channel  │────────────────┘
+ │ SPACE ─────────│   GREAT LAKES STORM REPLAY                                                                                      Channel  │
+ │ Space          │   GREAT LAKES ICE                                                                                               Channel  │────────── DEMO ┐
+ │                │   SWOT WATER LEVELS                                                                                             Channel  │E           6/6 │
+ │ ECON ──────────│   LAKE SEASONS                                                                                                  Channel  │t   Ortho 3D    │
+ │ Logistics      │   SOLAR RADIO REPLAY                                                                                            Channel  │⠊⢉⣙⡣            │
+ │ Energy & Market│                                                                                                                          │⠞⠛⠁             │
+ │ World & Society│                                                                                                                          │  ⠁             │
+ │ Cities & Daily │                                                                                                                          │⠅⠄⠁             │
+ │ Transition & Pe│                                                                                                                          │⠅⠁⠁             │
+ │                │                                                                                                                          │⠤⠔⠊             │
+ │ NET ───────────│                                                                                                                          │⠁ ⠁             │
+ │ Network & Secur│                                                                                                                          │ C4        ⠄    │
+ │                │                                                                                                                          │  ⠁ ⠰  ⠄⠄⠄⠄⠅⠅⠅⠅⠄│
+ │ SYS ───────────│                                                                                                                          │⠅ ⠅⠅⠅⠅⠑⠒⢢⠅⠅⠅⠅⠅⠅⠅│
+ │ Systems & Ops  │                                                                                                                          │5KT · 944MB     │
+ │ Audio & Radio  │                                                                                                                          │────────────────┘
+ │                │                                                                                                                          │
+ │ VIS ───────────│                                                                                                                          │────────── DEMO ┐
+ │ Visuals & Termi│                                                                                                                          │Waterfall       │
+ │                │                                                                                                                          │  PK -3.5 dBFS  │
+ │ IN FOCUS ──────│                                                                                                                          │▀▝▀▗⣄▀▀▘▘▀▗▖▀⠉⢹ │
+ │ GLOBAL TRACKING│                                                                                                                          │▄⢀⣠⡞⠹⢤▄▄⢀⢀▟⠙▙⣦▄ │
+ │ Orbital, air an│                                                                                                                          │▄⠾▀⠁▀⠈▐⣄⡞▀⠁▀⠉▝⣦ │
+ │ network overlay│                                                                                                                          │⠋▝▀▀▀▀▀⠈⠁▀▀▀▀⣀▝ │
+ │                │                                                                                                                          │  RMS -9.8 dBFS │
+ │ FEED           │                                                                                                                          │  PK -4.8 dBFS  │
+ │ Orbit & mission│                                                                                                                          │⣀⢀⡀▙▀▀▀▘▘▀▀▘⢀⡀⣀ │
+ │ Aviation       │                                                                                                                          │⠻⠟▚▜▄▖▄▄▙⢀⣀▄▟⠻⠏ │
+ │ Composite Globa│ ↑↓ Select   Enter Run   Tab Configurations   Esc Close                                                                   │▀▝▀⠈⠉▜▛▄⢶▞▀▘⠁▀▀ │
+ │ Feeds (CelesTra└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘▀▝▀▀▀▀▀⠉⠈⠁▀▀▀⣀⣸ │
+ │ ADS-B, NetAPI,        │ │0  ▇████▅▄▃▃▃▃▃▅▇███▇▆▄▃▃▃▃▃▄▆████▇▄▃▃▃▃▃│ │   77.23 ⣇▄▄▌▟⠆▀▙⣦▐▄▄▄▌⠇▙▄⣴▄⠸⠸▄▄▌▄▖▙▟▐▝⣸ │ │ ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰·|··  RMS -10.3 dBFS │
+ └───────────────────────┘ └─────────────────────────────────────────┘ └─────────────────────────────────────────┘ └──────────────────────────────────────────┘
+ 6 channels ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ WASD Move  E Full  / Library  p Places  \ Directory  * Favorite  H Home  R Replace  G Config  V Layout  C Theme  ~ Cmds  Z Help  QQ Quit                 ▸ RUN
+
+Styled buffer FNV: e88a38396c8de5b1

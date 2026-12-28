@@ -1,0 +1,430 @@
+# WorldData channels for domain: space
+
+[[channels]]
+key = "radio_absorption"
+rust_ident = "RadioAbsorption"
+title = "HF ABSORPTION"
+short = "HF RADIO"
+domain = "space"
+collections = ["space_weather", "radio"]
+source = "feed"
+tier = "standard"
+rank = 210
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "noaa_swpc"
+aliases = "drap shortwave ionosphere"
+description = "NOAA SWPC D-RAP global HF radio absorption 3D globe, 2D terminator map & band rail"
+
+[[channels]]
+key = "fireball_archive"
+rust_ident = "FireballArchive"
+title = "CNEOS BOLIDES"
+short = "BOLIDES"
+domain = "space"
+collections = ["solar_system"]
+source = "feed"
+tier = "standard"
+rank = 220
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "meteors fireballs bolides"
+description = "NASA/JPL CNEOS bolide archive: 3D airburst globe, UTC timeline & atmospheric profile"
+
+[[channels]]
+key = "exoplanet_atlas"
+rust_ident = "ExoplanetAtlas"
+title = "EXOPLANET ATLAS"
+short = "EXOPLANETS"
+domain = "space"
+collections = ["exoplanets"]
+source = "feed"
+tier = "standard"
+rank = 230
+cadence = "daily"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "stars habitable zone"
+description = "NASA Exoplanet Archive nearby systems (<=15 pc): 2.5D HZ orbits, 3D star map & comparator"
+
+[[channels]]
+key = "flyby_desk"
+rust_ident = "FlybyDesk"
+title = "ASTEROID FLYBY"
+short = "FLYBY"
+domain = "space"
+collections = ["solar_system"]
+source = "feed"
+tier = "standard"
+rank = 240
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "near earth objects neo asteroids"
+description = "NASA/JPL CAD close approaches: 3D Earth-Moon NEO corridor, TDB range & hazard matrix"
+
+[[channels]]
+key = "magnetometer"
+rust_ident = "Magnetometer"
+title = "MAGNETOMETERS"
+short = "MAGNETIC"
+domain = "space"
+collections = ["space_weather", "earth_observation"]
+source = "feed"
+tier = "standard"
+rank = 250
+cadence = "realtime"
+mapped = true
+requires_key = false
+provider = "usgs_smithsonian"
+aliases = "geomagnetic storms magnetic fields"
+description = "One-minute USGS magnetic field observations in groups of three, with vector paths and changes in nT/min"
+
+[[channels]]
+key = "mars_relief"
+rust_ident = "MarsRelief"
+title = "MARS MOLA 3D"
+short = "MARS MOLA"
+domain = "space"
+collections = ["solar_system"]
+source = "archive"
+tier = "standard"
+rank = 260
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "mars terrain olympus mons"
+description = "NASA MGS MOLA 16-ppd Mars 3D terrain relief (Olympus Mons & Hebes Chasma) + transects"
+
+[[channels]]
+key = "eclipse_shadow"
+rust_ident = "EclipseShadow"
+title = "SOLAR ECLIPSE"
+short = "ECLIPSE"
+domain = "space"
+collections = ["sun", "day_sky"]
+source = "archive"
+tier = "standard"
+rank = 270
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "umbra sun corona"
+description = "NASA/GSFC 3D solar eclipse umbra globe, corona/ring optics & 2027/2024 ground tracks"
+
+[[channels]]
+key = "solar_butterfly"
+rust_ident = "SolarButterfly"
+title = "SOLAR BUTTERFLY"
+short = "BUTTERFLY"
+domain = "space"
+collections = ["sun"]
+source = "archive"
+tier = "standard"
+rank = 280
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "noaa_swpc"
+aliases = "sunspot history cycles"
+description = "NASA Marshall 140-year sunspot butterfly spectrogram, 3D solar magnetic dynamo & cycle lab"
+
+[[channels]]
+key = "saturn_occultation"
+rust_ident = "SaturnOccultation"
+title = "SATURN RINGS"
+short = "SATURN"
+domain = "space"
+collections = ["solar_system"]
+source = "archive"
+tier = "standard"
+rank = 290
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "cassini rings"
+description = "Cassini UVIS 3D Saturn ring system optical depth, EUV occultation laser & gap optics"
+
+[[channels]]
+key = "subsurface_lab"
+rust_ident = "SubsurfaceLab"
+title = "SUBSURFACE LAB"
+short = "SUBSURFACE"
+domain = "space"
+collections = ["solar_system"]
+source = "archive"
+tier = "standard"
+rank = 300
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "mars moon apollo ground radar"
+description = "Perseverance RIMFAX Jezero 3D GPR trench & Apollo 15/17 lunar borehole thermal lab"
+
+[[channels]]
+key = "eht_array"
+rust_ident = "EhtArray"
+title = "EHT VLBI ARRAY"
+short = "VLBI"
+domain = "space"
+collections = ["deep_space", "radio"]
+source = "archive"
+tier = "standard"
+rank = 310
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "scientific_archives"
+aliases = "black hole radio telescope m87"
+description = "Event Horizon Telescope 2017 M87* (u,v) aperture, live PSF synthesis & 3D baselines"
+
+[[channels]]
+key = "cosmic_impact"
+rust_ident = "CosmicImpact"
+title = "COSMIC IMPACT"
+short = "COSMIC"
+domain = "space"
+collections = ["deep_space", "particles"]
+source = "hybrid"
+tier = "standard"
+rank = 320
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "scientific_archives"
+aliases = "cosmic rays neutrons"
+description = "NMDB neutron monitors & 3D Pierre Auger 25ns Cherenkov air-shower tank cascade"
+
+[[channels]]
+key = "dsn_now"
+rust_ident = "DsnNow"
+title = "NASA DSN NOW"
+short = "NASA DSN NOW"
+domain = "space"
+collections = ["orbit", "radio"]
+source = "feed"
+tier = "standard"
+rank = 330
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "nasa deep space network dish antennas"
+description = "NASA JPL Deep Space Network 3D parabolic Cassegrain dish gantries & -170dBm rack"
+
+[[channels]]
+key = "transit_lab"
+rust_ident = "TransitLab"
+title = "KEPLER TRANSIT LAB"
+short = "KEPLER"
+domain = "space"
+collections = ["exoplanets"]
+source = "archive"
+tier = "standard"
+rank = 340
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "kepler photometry light curve"
+description = "NASA Kepler Q2 photometry, per-passage waterfall and phase-folded transit light curves"
+
+[[channels]]
+key = "solar_radio"
+rust_ident = "SolarRadio"
+title = "SOLAR RADIO REPLAY"
+short = "SOLAR RF"
+domain = "space"
+collections = ["space_weather", "radio"]
+source = "archive"
+tier = "standard"
+rank = 350
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "sun radio bursts"
+description = "NASA Wind/WAVES RAD2 3D volumetric RF spectrogram terrain, spectrum & channel history"
+
+[[channels]]
+key = "grid_eclipse"
+rust_ident = "GridEclipse"
+title = "ECLIPSE GRID REPLAY"
+short = "GRID ECL."
+domain = "space"
+collections = ["sun", "power"]
+source = "archive"
+tier = "standard"
+rank = 360
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "neso_eia_grid"
+aliases = "electricity energy production"
+description = "EIA 2024 solar eclipse 3D generation-mix prism bank, signed storage wells & hourly curves"
+
+[[channels]]
+key = "wasp39"
+rust_ident = "Wasp39"
+title = "WASP-39B TRANSMISSION"
+short = "WASP-39B"
+domain = "space"
+collections = ["exoplanets"]
+source = "archive"
+tier = "standard"
+rank = 370
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "transmission spectroscopy exoplanet atmosphere"
+description = "JWST NIRISS & Hubble WFC3 3D WASP-39b native transmission rails, error crosses & magnifier"
+
+[[channels]]
+key = "supernova"
+rust_ident = "Supernova"
+title = "SUPERNOVA COLOR REPLAY"
+short = "SUPERNOVA"
+domain = "space"
+collections = ["deep_space"]
+source = "archive"
+tier = "standard"
+rank = 380
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "scientific_archives"
+aliases = "stars exploding stellar light curve"
+description = "ZTF Type Ia DR1 3D signed g/r/i supernova photometry chamber, negative baselines & S/N"
+
+[[channels]]
+key = "moon"
+rust_ident = "Moon"
+title = "LUNAR PHASE"
+short = "LUNAR PHASE"
+domain = "space"
+collections = ["solar_system", "day_sky"]
+source = "feed"
+tier = "standard"
+rank = 390
+cadence = "realtime"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "moon lunar phases"
+description = "Phase and illumination"
+
+[[channels]]
+key = "mars_impact"
+rust_ident = "MarsImpact"
+title = "MARS IMPACT REPLAY"
+short = "MARS IMPACT"
+domain = "space"
+collections = ["orbit"]
+source = "archive"
+tier = "standard"
+rank = 400
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "mars insight mro hirise impact crater seismic earthquake marsquake planetary seismology"
+description = "HiRISE crater terrain and three InSight seismic components from the December 2021 Mars impact"
+
+[[channels]]
+key = "mars_weather"
+rust_ident = "MarsWeather"
+title = "JEZERO WEATHER"
+short = "JEZERO"
+domain = "space"
+collections = ["orbit"]
+source = "archive"
+tier = "standard"
+rank = 410
+cadence = "static_archive"
+mapped = false
+requires_key = false
+provider = "nasa_jpl_gsfc"
+aliases = "mars weather meda perseverance temperature pressure atmospheric jezero rover planet sols"
+description = "Perseverance MEDA pressure and air temperatures by local solar time on four Mars sols"
+
+[[channels]]
+key = "stellar_spectra"
+rust_ident = "StellarSpectra"
+title = "STELLAR SPECTRA"
+short = "SPECTRA"
+domain = "space"
+collections = ["deep_space"]
+source = "archive"
+tier = "archive_deep"
+rank = 420
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "gwosc_nist_spitzer"
+aliases = "spitzer stellar spectra stars infrared spectrum irsa ips sass spectroscopy flux wavelength wolf rayet brown dwarfs"
+description = "Inspect Spitzer infrared spectra, measured flux and uncertainty for 159 stellar targets"
+measurement_note = "Spitzer IRS observed flux densities (Jy) and formal uncertainties on native infrared wavelength grids (um); spectra are not dereddened for interstellar extinction or normalized to a shared continuum."
+reference_period = "Spitzer IRS cryogenic mission"
+source_edition = "IRSA Spitzer IRS Stellar Atlas (IPS / SASS)"
+atlas_ids = ["spitzer:irs_stellar_atlas"]
+
+[[channels]]
+key = "stellar_standards"
+rust_ident = "StellarStandards"
+title = "STELLAR STANDARDS"
+short = "CALSPEC"
+domain = "space"
+collections = ["deep_space", "particles"]
+source = "archive"
+tier = "archive_deep"
+rank = 430
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "gwosc_nist_spitzer"
+aliases = "spectra flux optical infrared vega sirius sun stars calspec calibration wavelength spectrum stis hubble"
+description = "Read CALSPEC reference spectra and uncertainties on their original wavelength grids"
+
+[[channels]]
+key = "sunspot_cycle"
+rust_ident = "SunspotCycle"
+title = "SUNSPOT CYCLE"
+short = "SUNSPOTS"
+domain = "space"
+collections = ["sun", "space_weather"]
+source = "archive"
+tier = "archive_deep"
+rank = 440
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "noaa_swpc"
+aliases = "noaa swpc sunspot number solar activity monthly cycle smoothed"
+description = "Compare monthly and smoothed NOAA sunspot numbers through successive solar cycles since 1997"
+
+[[channels]]
+key = "merger_waves"
+rust_ident = "MergerWaves"
+title = "MERGER WAVES"
+short = "MERGERS"
+domain = "space"
+collections = ["deep_space", "particles"]
+source = "archive"
+tier = "archive_deep"
+rank = 450
+cadence = "static_archive"
+mapped = true
+requires_key = false
+provider = "gwosc_nist_spitzer"
+aliases = "LIGO Virgo gravity wave gravitational waves strain chirp black holes binary merger gwosc spacetime spectrogram GW150914 hanford livingston"
+description = "Compare the frequency sweep in two detectors during ten binary black hole mergers"

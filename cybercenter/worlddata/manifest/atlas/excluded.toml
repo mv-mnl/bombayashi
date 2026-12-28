@@ -1,0 +1,83 @@
+# Excluded Global Data Atlas candidates across Horizon (Wave 3) and Planetary Pulse (Wave 4).
+# Documented transparently so triage and audits do not repeatedly re-probe rejected sources.
+
+# --- Wave 3 (Atlas Horizons) Exclusions (7) ---
+
+[[excluded]]
+id = "horizon_climate_model_runs"
+name = "CMIP6 / Climate Model Projections (Deep Time & Common Era)"
+wave = "horizon"
+category = "methodology_scope"
+reason = "Excluded from observation and proxy-only archives so model simulations are never mixed with instrumental or proxy measurements"
+
+[[excluded]]
+id = "horizon_wgms_mmsle"
+name = "WGMS Derived Sea-Level Equivalent (mmsle)"
+wave = "horizon"
+category = "derived_redundancy"
+reason = "Excluded from Global Glacier Mass; retain primary mass change (Gt) and specific balance (m w.e.) rather than derived sea-level equivalents"
+
+[[excluded]]
+id = "horizon_eurostat_ecoicop_v2"
+name = "Eurostat HICP Reclassified ECOICOP v2 Series"
+wave = "horizon"
+category = "classification_break"
+reason = "Excluded due to incomplete historical transition; Consumer Prices uses the completed 1997-2025 legacy ECOICOP v1 basket"
+
+[[excluded]]
+id = "horizon_eurostat_cep_accounts"
+name = "Eurostat Newer CEP Environmental Accounts"
+wave = "horizon"
+category = "classification_break"
+reason = "Excluded in favor of the completed legacy CEPA/CReMA EGSS series (2000-2023) to avoid mixing incompatible environmental classifications"
+
+[[excluded]]
+id = "horizon_noaa_snow_no_greenland"
+name = "NOAA Monthly Snow Extent Tables Excluding Greenland"
+wave = "horizon"
+category = "scope_mismatch"
+reason = "Excluded to avoid geographic-scope ambiguity; Snow Cover uses weekly CDR v01r01 grids covering Northern Hemisphere and North America including Greenland"
+
+[[excluded]]
+id = "horizon_wdi_restricted_license"
+name = "Non-CC-BY-4.0 WDI Third-Party Licensed Indicators (e.g., IEA Energy)"
+wave = "horizon"
+category = "licensing"
+reason = "Excluded by commercial-safe CC BY 4.0 filter; WDI series carrying third-party redistribution restrictions cannot be bundled"
+
+[[excluded]]
+id = "horizon_common_era_instrumental_splice"
+name = "Instrumental Thermometer Splices onto PAGES2k Paleoclimate"
+wave = "horizon"
+category = "methodology_scope"
+reason = "Excluded so annual proxy ensemble medians and percentile bounds are never spliced onto modern thermometer anomalies"
+
+# --- Wave 4 (Planetary Pulse) Live-Probe Exclusions (4) ---
+
+[[excluded]]
+id = "nasa_ozonewatch"
+name = "NASA Ozone Watch Daily / Seasonal Polar Ozone Tables"
+wave = "pulse"
+category = "network_unreachable"
+reason = "Live probe failed with network-unreachable errors during Wave 4 build verification; deferred until a reliable bulk mirror is confirmed"
+
+[[excluded]]
+id = "ceda_ar6_water"
+name = "NERC EDS CEDA IPCC AR6 Water Cycle Data Package"
+wave = "pulse"
+category = "upstream_503_timeout"
+reason = "Live probe returned HTTP 503 and gateway timeout errors on CEDA download endpoints during Wave 4 ingestion"
+
+[[excluded]]
+id = "noaa_gml_webdata"
+name = "NOAA GML Legacy webdata Bulk Mirror Endpoints"
+wave = "pulse"
+category = "tls_reset"
+reason = "Live probe encountered TLS connection resets on legacy gml.noaa.gov/webdata paths; AGGI ingestion succeeded via primary gml.noaa.gov/aggi/AGGI_Table.csv"
+
+[[excluded]]
+id = "oecd_time_use"
+name = "OECD Time Use Survey Cross-Section"
+wave = "pulse"
+category = "no_time_axis"
+reason = "Published as a single-year cross-section without a multi-year time axis, incompatible with WorldData longitudinal time-series archives"

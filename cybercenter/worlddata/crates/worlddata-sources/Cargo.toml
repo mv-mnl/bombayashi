@@ -1,0 +1,31 @@
+[package]
+name = "worlddata-sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+homepage.workspace = true
+description = "Application-independent live feeds, local host/network sensors, probes, and archive pack loaders for WorldData"
+
+[dependencies]
+worlddata-assets = { path = "../worlddata-assets" }
+worlddata-catalog = { path = "../worlddata-catalog" }
+worlddata-model = { path = "../worlddata-model" }
+serde.workspace = true
+serde_json.workspace = true
+flate2.workspace = true
+ureq.workspace = true
+roxmltree.workspace = true
+sgp4.workspace = true
+jpeg-decoder.workspace = true
+chrono-tz.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "=1.1.5", features = ["param", "fs", "mm"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-sys = { version = "0.61", features = ["Wdk_System_SystemInformation", "Win32_Foundation", "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_System_Console", "Win32_System_Diagnostics_ToolHelp", "Win32_System_IO", "Win32_System_Ioctl", "Win32_System_Power", "Win32_System_ProcessStatus", "Win32_System_Registry", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_System_WindowsProgramming"] }
