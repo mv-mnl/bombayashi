@@ -45,6 +45,7 @@ Rectangle {
         clipboard:  Panels.sizes.clipboard,
         system:     Panels.sizes.system,
         notifications: Panels.sizes.notifications,
+        calendar:   Panels.sizes.calendar,
     })
 
     implicitWidth: sizes[mode][0]
@@ -423,6 +424,7 @@ Rectangle {
     PanelFace { name: "clipboard";  panel: Component { ClipboardPanel {} } }
     PanelFace { name: "system";     panel: Component { SystemPanel {} } }
     PanelFace { name: "notifications"; panel: Component { NotificationsPanel {} } }
+    PanelFace { name: "calendar";   panel: Component { CalendarPanel {} } }
 
     // --- expanded ----------------------------------------------------------------
     Face {
@@ -600,6 +602,7 @@ Rectangle {
                 spacing: 10
                 Quick { icon: "󰤨"; cmd: "qs ipc call panel toggle wifi" }
                 Quick { icon: "󰂯"; cmd: "qs ipc call panel toggle bluetooth" }
+                Quick { icon: "󰃭"; cmd: "qs ipc call panel toggle calendar" }
                 Quick { icon: "󰅍"; cmd: "qs ipc call panel toggle clipboard" }
                 Quick { icon: "󰌾"; cmd: "hyprlock" }
                 Quick { icon: "󰒓"; cmd: "qs ipc call settings toggle" }

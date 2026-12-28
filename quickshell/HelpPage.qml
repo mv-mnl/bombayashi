@@ -32,7 +32,7 @@ Column {
                 ["Volumen / brillo", "Al usar las teclas multimedia, la rueda o los sliders aparece una barra de nivel durante ~2 s."],
                 ["Notificación", "Llega como aviso 5 s (urgentes 10 s, con borde rojo). Clic en el aviso: lo quita y abre la isla."],
                 ["Clic en la isla / SUPER + A", "La expande: reloj grande, tarjeta de música con anterior/pausa/siguiente y progreso, slider de volumen (y brillo en laptop) y accesos rápidos."],
-                ["Accesos rápidos", "󰤨 Wi-Fi · 󰂯 Bluetooth · 󰅍 Portapapeles · 󰌾 Bloquear · 󰒓 Ajustes · ⏻ Apagar."],
+                ["Accesos rápidos", "󰤨 Wi-Fi · 󰂯 Bluetooth · 󰃭 Calendario · 󰅍 Portapapeles · 󰌾 Bloquear · 󰒓 Ajustes · ⏻ Apagar."],
                 ["Contador 󰂚 (expandida)", "Clic abre el centro de notificaciones; clic derecho activa/desactiva No molestar."],
                 ["Rueda sobre la isla", "Con la isla compacta sube/baja el volumen. Con un panel abierto la rueda solo hace scroll."],
                 ["Cerrar la expandida", "Saca el mouse de encima, haz clic afuera o pulsa Esc."],
@@ -63,6 +63,7 @@ Column {
                 ["Brillo", "Slider y botones 10–100 %. Solo laptop."],
                 ["Portapapeles · SUPER + K", "Historial con búsqueda y miniaturas de imágenes. Escribe para filtrar · ↑/↓ moverte · Enter copiar · 1–9 copiar directo · clic derecho borrar una · 'Borrar todo'."],
                 ["Sistema · clic en la batería o CPU/RAM", "Medidores de CPU (°C), RAM, GPU y disco, gráfica de los últimos 2 min, perfil de energía (Ahorro / Equilibrado / Rendimiento), batería y los 5 procesos que más consumen. Botones para abrir Cybercenter y btop."],
+                ["Calendario · SUPER + D", "Tu calendario (la misma cuenta que en la web): mes con un punto por evento y la lista del día. Clic en un día lo elige, doble clic o N crea un evento, clic en un evento lo edita o borra. Flechas = día · Re Pág / Av Pág o rueda = mes · Inicio = hoy. Abajo, clic en un calendario lo muestra u oculta. Se conecta por Tailscale y, si no está, por la red de casa; las direcciones están en quickshell/scripts/calendar.sh."],
                 ["Notificaciones · SUPER + N", "Ver la sección Notificaciones."],
             ]
         },
@@ -128,6 +129,7 @@ Column {
                 ["SUPER + A / S / W / N", "Isla expandida / Ajustes / Fondos / Notificaciones."],
                 ["SUPER + SHIFT + N / B / V", "Paneles de Wi-Fi / Bluetooth / Sonido."],
                 ["SUPER + K", "Portapapeles."],
+                ["SUPER + D", "Calendario."],
                 ["SUPER + X", "Menú de apagado."],
                 ["SUPER + SPACE", "Cambiar teclado entre inglés (US) y español."],
             ]

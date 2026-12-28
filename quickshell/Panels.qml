@@ -7,7 +7,7 @@ import QtQuick
 // ==============================================================================
 // PANELES DE LA ISLA (reemplazan los menús de rofi)
 // La isla se transforma en el panel pedido. Desde fuera:
-//   qs ipc call panel toggle wifi|bluetooth|audio|brightness|clipboard|system
+//   qs ipc call panel toggle wifi|bluetooth|audio|brightness|clipboard|system|calendar
 //   qs ipc call panel toggle power      (menú de apagado a pantalla completa)
 // ==============================================================================
 Singleton {
@@ -25,6 +25,7 @@ Singleton {
         clipboard:  [540, 520],
         system:     [560, 560],
         notifications: [520, 580],
+        calendar:   [760, 560],
     })
 
     function toggle(name) {

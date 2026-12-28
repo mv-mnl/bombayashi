@@ -15,6 +15,7 @@ hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("qs ipc call panel toggle wif
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("qs ipc call panel toggle bluetooth"))
 hl.bind(mainMod .. " + K",         hl.dsp.exec_cmd("qs ipc call panel toggle clipboard"))
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.exec_cmd(rofi .. "bitwarden.sh"))
+hl.bind(mainMod .. " + D",         hl.dsp.exec_cmd("qs ipc call panel toggle calendar"))
 hl.bind(mainMod .. " + X",         hl.dsp.exec_cmd("qs ipc call panel toggle power"))
 hl.bind(mainMod .. " + H",         hl.dsp.exec_cmd(rofi .. "ssh.sh"))
 hl.bind(mainMod .. " + G",         hl.dsp.exec_cmd(rofi .. "workspace.sh"))
