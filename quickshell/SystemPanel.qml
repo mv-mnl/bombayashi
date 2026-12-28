@@ -60,6 +60,13 @@ Item {
                 title: "Sistema"
                 subtitle: [root.host, root.uptime].filter(x => x).join("  ·  ")
                 Button {
+                    text: "\u{F01E7}  cybercenter"
+                    onClicked: {
+                        Panels.close();
+                        Quickshell.execDetached(["sh", "-c", "~/.config/hypr/scripts/cybercenter.sh"]);
+                    }
+                }
+                Button {
                     text: "󰄨  btop"
                     onClicked: {
                         Panels.close();

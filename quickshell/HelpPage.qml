@@ -62,7 +62,7 @@ Column {
                 ["Sonido · SUPER + SHIFT + V", "Volumen general y mute, elegir la salida (monitor, parlantes, audífonos, EasyEffects) y un mezclador por aplicación con su slider y medidor de nivel en vivo."],
                 ["Brillo", "Slider y botones 10–100 %. Solo laptop."],
                 ["Portapapeles · SUPER + K", "Historial con búsqueda y miniaturas de imágenes. Escribe para filtrar · ↑/↓ moverte · Enter copiar · 1–9 copiar directo · clic derecho borrar una · 'Borrar todo'."],
-                ["Sistema · clic en la batería o CPU/RAM", "Medidores de CPU (°C), RAM, GPU y disco, gráfica de los últimos 2 min, perfil de energía (Ahorro / Equilibrado / Rendimiento), batería y los 5 procesos que más consumen. Botón para abrir btop."],
+                ["Sistema · clic en la batería o CPU/RAM", "Medidores de CPU (°C), RAM, GPU y disco, gráfica de los últimos 2 min, perfil de energía (Ahorro / Equilibrado / Rendimiento), batería y los 5 procesos que más consumen. Botones para abrir Cybercenter y btop."],
                 ["Notificaciones · SUPER + N", "Ver la sección Notificaciones."],
             ]
         },
@@ -192,6 +192,7 @@ Column {
             items: [
                 ["kitty", "Colores y los 16 colores de la terminal según la paleta. Las ventanas abiertas cambian al momento."],
                 ["btop", "Clic derecho en CPU o RAM (o el botón del panel de Sistema): se abre flotante y centrado con tus colores. Otra vez lo cierra."],
+                ["Cybercenter", "Botón del panel de Sistema: se abre flotante. Otra vez lo cierra. H inicio, / buscar, Q dos veces para salir."],
                 ["rofi", "Ventana con blur, bordes redondeados y tus colores."],
             ]
         },

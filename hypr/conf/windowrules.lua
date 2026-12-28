@@ -42,6 +42,15 @@ hl.window_rule({
     center = true,
 })
 
+-- Cybercenter (hypr/scripts/cybercenter.sh): flotante y centrado
+hl.window_rule({
+    name  = "cybercenter-float",
+    match = { class = "^(cybercenter-float)$" },
+    float  = true,
+    size   = "1500 900",
+    center = true,
+})
+
 -- Ignorar cuando una app pide abrirse maximizada (kitty lo hace): así se
 -- acomoda en el layout junto a las demás ventanas en vez de tapar todo.
 -- SUPER + F (pantalla completa) sigue funcionando igual.
