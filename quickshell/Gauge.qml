@@ -6,6 +6,8 @@ Item {
     property real value: 0          // 0..100
     property string label
     property string icon
+    property real crit: 90          // a partir de aquí se pinta en rojo
+    property string text: Math.round(shown) + "%"
     property real shown: value
     Behavior on shown { NumberAnimation { duration: 700; easing.type: Easing.OutCubic } }
     onShownChanged: canvas.requestPaint()
@@ -28,7 +30,7 @@ Item {
             if (v > 0) {
                 const grad = ctx.createLinearGradient(0, height, width, 0);
                 grad.addColorStop(0, Theme.fgDim);
-                grad.addColorStop(1, g.shown >= 90 ? Theme.urgent : Theme.accent);
+                grad.addColorStop(1, g.shown >= g.crit ? Theme.urgent : Theme.accent);
                 ctx.strokeStyle = grad;
                 ctx.beginPath(); ctx.arc(c, c, r, start, start + span * v); ctx.stroke();
             }
@@ -37,12 +39,13 @@ Item {
             target: Theme
             function onAccentChanged() { canvas.requestPaint() }
             function onTrackChanged() { canvas.requestPaint() }
+            function onFgDimChanged() { canvas.requestPaint() }
         }
 
         Column {
             anchors.centerIn: parent
             Txt { anchors.horizontalCenter: parent.horizontalCenter; text: g.icon; color: Theme.fgDim; font.pixelSize: 14 }
-            Txt { anchors.horizontalCenter: parent.horizontalCenter; text: Math.round(g.shown) + "%"; font.pixelSize: 19; font.bold: true }
+            Txt { anchors.horizontalCenter: parent.horizontalCenter; text: g.text; font.pixelSize: 19; font.bold: true }
         }
     }
     Txt {

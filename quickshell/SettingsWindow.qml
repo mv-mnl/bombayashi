@@ -679,8 +679,8 @@ PanelWindow {
 
                 Section { text: "SISTEMA" }
                 Toggle {
-                    label: "Barras de sistema"
-                    hint: "CPU, RAM, GPU, temperatura y disco como barras de vida"
+                    label: "Métricas del sistema"
+                    hint: "CPU, RAM, GPU, temperatura y disco en anillos"
                     checked: Settings.opts.statsWidget
                     onToggled: Settings.opts.statsWidget = !Settings.opts.statsWidget
                 }

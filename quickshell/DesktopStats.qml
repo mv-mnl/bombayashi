@@ -1,7 +1,7 @@
 import Quickshell.Wayland
 import QtQuick
 
-// Sistema como barras de vida de videojuego
+// Métricas del sistema en el escritorio
 DesktopWidget {
     pos: Settings.opts.statsPos
     visible: Settings.opts.statsWidget
