@@ -42,4 +42,7 @@ echo "  linked: $CONFIG/zsh -> $DOTS/zsh"
 ln -s "$DOTS/zsh/zshrc" "$HOME/.zshrc"
 echo "  linked: $HOME/.zshrc -> $DOTS/zsh/zshrc"
 
+# Firefox: estilo de la interfaz (enlaza firefox/ al perfil por defecto)
+bash "$DOTS/firefox/apply.sh" || echo "  Firefox sin estilo; reintenta con: bash $DOTS/firefox/apply.sh"
+
 echo "done."

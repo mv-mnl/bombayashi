@@ -1,0 +1,61 @@
+/* bombayashi — interfaz de Firefox (pestañas, barra de direcciones, menús).
+ * Los cambios se ven al reiniciar Firefox.
+ *
+ * Los colores los genera quickshell (SUPER + S) en
+ * ~/.local/state/bombayashi/firefox-colors.css; si falta, se usan los de aquí.
+ * Los nombres de variables son los de Firefox 162: si una actualización rompe
+ * algo, búscalos con la Caja de herramientas del navegador (Ctrl+Alt+Shift+I). */
+@import "bombayashi-colors.css";
+
+:root {
+    --b-bg:     var(--bombayashi-bg, #0d0d0d);
+    --b-bg-alt: var(--bombayashi-bg-alt, #1c1c1c);
+    --b-track:  var(--bombayashi-track, #303030);
+    --b-fg:     var(--bombayashi-fg, #e6e6e6);
+    --b-fg-dim: var(--bombayashi-fg-dim, #808080);
+    --b-accent: var(--bombayashi-accent, #ffffff);
+    --b-border: color-mix(in srgb, var(--b-accent) 20%, transparent);
+
+    --color-accent-primary: var(--b-accent) !important;
+
+    /* Marco y pestañas */
+    --toolbox-background-color: var(--b-bg) !important;
+    --toolbox-background-color-inactive: var(--b-bg) !important;
+    --toolbox-background-gradient: image(transparent) !important; /* degradado morado del diseño nuevo */
+    --toolbox-text-color: var(--b-fg) !important;
+    --toolbox-text-color-inactive: var(--b-fg-dim) !important;
+    --tab-background-color-selected: var(--b-track) !important;
+    --tab-background-color-hover: var(--b-bg-alt) !important;
+    --tab-text-color-selected: var(--b-fg) !important;
+    --tab-border-radius: 8px !important;
+
+    /* Barra de herramientas y de direcciones */
+    --toolbar-background-color: var(--b-bg) !important;
+    --toolbar-text-color: var(--b-fg) !important;
+    --toolbar-field-background-color: var(--b-bg-alt) !important;
+    --toolbar-field-background-color-focus: var(--b-bg-alt) !important;
+    --toolbar-field-text-color: var(--b-fg) !important;
+    --toolbar-field-text-color-focus: var(--b-fg) !important;
+    --toolbar-field-border-color-focus: var(--b-border) !important;
+    --urlbar-border-radius: 10px !important;
+    --urlbarview-background-color-selected: var(--b-track) !important;
+    --urlbarview-text-color-selected: var(--b-fg) !important;
+    --chrome-content-separator-color: var(--b-border) !important;
+
+    /* Panel lateral */
+    --sidebar-background-color: var(--b-bg) !important;
+    --sidebar-text-color: var(--b-fg) !important;
+    --sidebar-border-color: var(--b-border) !important;
+}
+
+/* Menús y paneles: definen sus propias variables, hay que dárselas ahí */
+:root, panel, menupopup {
+    --panel-background-color: var(--b-bg) !important;
+    --panel-text-color: var(--b-fg) !important;
+    --panel-border-color: var(--b-border) !important;
+}
+
+/* Misma fuente que la barra y rofi */
+#navigator-toolbox, #urlbar-input, menupopup, panel {
+    font-family: "JetBrainsMono Nerd Font", monospace !important;
+}

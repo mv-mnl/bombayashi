@@ -160,6 +160,24 @@ Singleton {
 
     FileView { id: rofiFile; path: root.dir + "/rofi-colors.rasi" }
 
+    // Colores para Firefox (los importan firefox/userChrome.css y userContent.css).
+    // Firefox solo los lee al arrancar.
+    function writeFirefox() {
+        const h = c => "#" + _hex(c);
+        firefoxFile.setText(`/* Generado por quickshell (pantalla de ajustes). No editar a mano. */
+:root {
+    --bombayashi-bg:     ${h(Theme.base)};
+    --bombayashi-bg-alt: ${h(Theme.bgAlt)};
+    --bombayashi-track:  ${h(Theme.track)};
+    --bombayashi-fg:     ${h(Theme.fg)};
+    --bombayashi-fg-dim: ${h(Theme.fgDim)};
+    --bombayashi-accent: ${h(Theme.accent)};
+}
+`);
+    }
+
+    FileView { id: firefoxFile; path: root.dir + "/firefox-colors.css" }
+
     // Tema de btop con la misma paleta (btop/btop.conf usa color_theme = "bombayashi")
     function writeBtop() {
         const h = c => "#" + _hex(c);
@@ -262,7 +280,7 @@ tab_bar_background      ${h(Theme.base)}
         }
     }
 
-    Timer { id: applyTimer; interval: 150; onTriggered: { root.applyHyprland(); root.writeRofi(); root.writeBtop(); root.writeKitty(); } }
+    Timer { id: applyTimer; interval: 150; onTriggered: { root.applyHyprland(); root.writeRofi(); root.writeFirefox(); root.writeBtop(); root.writeKitty(); } }
     Timer { id: saveTimer; interval: 300; onTriggered: file.writeAdapter() }
     Timer { id: firstWrite; interval: 400; onTriggered: file.writeAdapter() }
 

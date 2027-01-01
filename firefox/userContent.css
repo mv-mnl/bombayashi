@@ -1,0 +1,52 @@
+/* bombayashi — páginas internas de Firefox (inicio y pestaña nueva).
+ * Qué secciones salen (clima, widgets...) se elige en user.js.
+ * Para otros sitios, añade bloques @-moz-document domain("ejemplo.com").
+ * Los colores los importa el userContent.css que crea firefox/apply.sh. */
+
+@-moz-document url("about:home"), url("about:newtab"), url("about:privatebrowsing") {
+    :root, body {
+        --b-bg:     var(--bombayashi-bg, #0d0d0d);
+        --b-bg-alt: var(--bombayashi-bg-alt, #1c1c1c);
+        --b-track:  var(--bombayashi-track, #303030);
+        --b-fg:     var(--bombayashi-fg, #e6e6e6);
+        --b-fg-dim: var(--bombayashi-fg-dim, #808080);
+        --b-accent: var(--bombayashi-accent, #ffffff);
+        --b-border: color-mix(in srgb, var(--b-accent) 20%, transparent);
+
+        --newtab-background-color: var(--b-bg) !important;
+        --newtab-background-color-secondary: var(--b-bg-alt) !important;
+        --newtab-text-primary-color: var(--b-fg) !important;
+        --newtab-text-secondary-color: var(--b-fg-dim) !important;
+        --color-accent-primary: var(--b-accent) !important;
+    }
+    body { background-color: var(--b-bg) !important; }
+}
+
+@-moz-document url("about:home"), url("about:newtab") {
+    body, .title-label {
+        font-family: "JetBrainsMono Nerd Font", monospace !important;
+    }
+
+    /* Sin logo; buscador y accesos algo por encima del centro */
+    .logo-and-wordmark-wrapper { display: none !important; }
+    .nova-outer-wrapper .content { padding-top: 9vh !important; }
+
+    /* Accesos directos */
+    .top-site-outer .tile {
+        background-color: var(--b-bg-alt) !important;
+        border: 1px solid transparent !important;
+        border-radius: 14px !important;
+        box-shadow: none !important;
+        transition: background-color 120ms, border-color 120ms;
+    }
+    .top-site-outer:is(:hover, :focus-within) .tile {
+        background-color: var(--b-track) !important;
+        border-color: var(--b-border) !important;
+    }
+    .top-site-outer .title-label { color: var(--b-fg-dim) !important; font-size: 12px !important; }
+    .top-site-outer:is(:hover, :focus-within) .title-label { color: var(--b-fg) !important; }
+    .top-site-outer .icon-pin-small { display: none !important; }
+
+    /* Botón de personalizar: discreto hasta pasar el ratón */
+    .open-customization-button:not(:hover, :focus-within) { opacity: 0.25 !important; }
+}

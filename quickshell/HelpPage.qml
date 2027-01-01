@@ -222,7 +222,8 @@ Column {
                 ["quickshell/", "Barra, isla, paneles, ajustes, carrusel, menú de apagado (archivos .qml)."],
                 ["hypr/conf/", "Config de Hyprland en Lua: general.lua, windowrules.lua, keybinds/*.lua."],
                 ["rofi/, kitty/, btop/", "Configs de cada programa."],
-                ["~/.local/state/bombayashi/", "Lo que generan los ajustes: settings.json, colores de rofi y kitty. El tema de btop va en ~/.config/btop/themes/."],
+                ["firefox/", "Estilo de Firefox (userChrome.css). firefox/apply.sh lo enlaza a tu perfil; los cambios se ven al reiniciarlo."],
+                ["~/.local/state/bombayashi/", "Lo que generan los ajustes: settings.json, colores de rofi, kitty y Firefox. El tema de btop va en ~/.config/btop/themes/."],
                 ["~/Imágenes/Wallpapers", "Tus fondos (y los que descargas de internet)."],
             ]
         },
