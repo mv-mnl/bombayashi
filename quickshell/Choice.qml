@@ -16,7 +16,7 @@ Rectangle {
     color: checked ? Theme.alpha(Theme.accent, 0.18) : area.containsMouse ? Theme.track : Theme.bgAlt
     border.width: checked ? 1 : 0
     border.color: Theme.alpha(Theme.accent, 0.6)
-    Behavior on color { ColorAnimation { duration: 150 } }
+    Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 150 } }
 
     Rectangle {
         visible: choice.hasDot

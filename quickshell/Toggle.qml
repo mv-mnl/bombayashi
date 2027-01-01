@@ -21,13 +21,13 @@ Item {
         anchors.verticalCenter: parent.verticalCenter
         width: 46; height: 26; radius: 13
         color: tg.checked ? Theme.accent : Theme.track
-        Behavior on color { ColorAnimation { duration: 200 } }
+        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
         Rectangle {
             width: 20; height: 20; radius: 10
             anchors.verticalCenter: parent.verticalCenter
             x: tg.checked ? parent.width - width - 3 : 3
             color: tg.checked ? Theme.base : Theme.fg
-            Behavior on x { NumberAnimation { duration: 260; easing.type: Easing.OutBack } }
+            Behavior on x { enabled: Settings.opts.animations; NumberAnimation { duration: 260; easing.type: Easing.OutBack } }
         }
     }
     MouseArea {

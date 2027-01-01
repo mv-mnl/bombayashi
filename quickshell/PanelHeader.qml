@@ -17,7 +17,7 @@ Item {
         width: 44; height: 44; radius: 15
         anchors.verticalCenter: parent.verticalCenter
         color: head.active ? Theme.accent : Theme.track
-        Behavior on color { ColorAnimation { duration: 250 } }
+        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 250 } }
         Txt {
             anchors.centerIn: parent
             text: head.icon

@@ -59,11 +59,11 @@ Rectangle {
     clip: true
 
     // Resorte con rebote: es lo que le da el "efecto isla"
-    Behavior on implicitWidth  { SpringAnimation { spring: 3.6; damping: 0.28; epsilon: 0.4 } }
-    Behavior on implicitHeight { SpringAnimation { spring: 3.6; damping: 0.30; epsilon: 0.4 } }
-    Behavior on color { ColorAnimation { duration: 300 } }
-    Behavior on radius { NumberAnimation { duration: 250; easing.type: Easing.OutCubic } }
-    Behavior on border.color { ColorAnimation { duration: 300 } }
+    Behavior on implicitWidth  { enabled: Settings.opts.animations; SpringAnimation { spring: 3.6; damping: 0.28; epsilon: 0.4 } }
+    Behavior on implicitHeight { enabled: Settings.opts.animations; SpringAnimation { spring: 3.6; damping: 0.30; epsilon: 0.4 } }
+    Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 300 } }
+    Behavior on radius { enabled: Settings.opts.animations; NumberAnimation { duration: 250; easing.type: Easing.OutCubic } }
+    Behavior on border.color { enabled: Settings.opts.animations; ColorAnimation { duration: 300 } }
 
     // Brillo sutil que respira mientras suena música
     Rectangle {
@@ -155,8 +155,8 @@ Rectangle {
         opacity: current ? 1 : 0
         scale: current ? 1 : 0.9
         visible: opacity > 0.01
-        Behavior on opacity { NumberAnimation { duration: current ? 260 : 120 } }
-        Behavior on scale { NumberAnimation { duration: 320; easing.type: Easing.OutBack } }
+        Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: current ? 260 : 120 } }
+        Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 320; easing.type: Easing.OutBack } }
     }
 
     component Label: Text {
@@ -188,7 +188,7 @@ Rectangle {
             font.pixelSize: artBox.height * 0.5
         }
         RotationAnimation on rotation {
-            running: artBox.spin && Media.playing
+            running: artBox.spin && Media.playing && Settings.opts.animations
             from: 0; to: 360; duration: 8000
             loops: Animation.Infinite
         }
@@ -211,7 +211,7 @@ Rectangle {
                 height: Math.max(viz.barWidth, v * viz.maxHeight)
                 radius: width / 2
                 color: Theme.alpha(Theme.accent, 0.45 + v * 0.55)
-                Behavior on height { NumberAnimation { duration: 70 } }
+                Behavior on height { enabled: Settings.opts.animations; NumberAnimation { duration: 70 } }
             }
         }
     }
@@ -250,8 +250,8 @@ Rectangle {
         width: 48; height: 30; radius: 15
         color: qa.containsMouse ? Theme.track : Theme.bgAlt
         scale: qa.pressed ? 0.9 : 1
-        Behavior on color { ColorAnimation { duration: 150 } }
-        Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
+        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 150 } }
+        Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
         Label { anchors.centerIn: parent; text: q.icon; font.pixelSize: 15 }
         MouseArea {
             id: qa
@@ -266,7 +266,7 @@ Rectangle {
     }
 
     // --- idle --------------------------------------------------------------------
-    SystemClock { id: clock; precision: SystemClock.Seconds }
+    SystemClock { id: clock; precision: SystemClock.Minutes }
 
     Face {
         name: "idle"
@@ -284,8 +284,8 @@ Rectangle {
                 width: 5; height: 5; radius: 2.5
                 color: Notifs.count > 0 ? Theme.accent : Theme.fgDim
                 SequentialAnimation on opacity {
-                    // con batería queda fijo: animarlo redibuja toda la pantalla sin parar
-                    running: Notifs.count > 0 && !UPower.onBattery
+                    // animarlo redibuja toda la pantalla sin parar
+                    running: Notifs.count > 0 && !UPower.onBattery && Settings.opts.animations
                     onRunningChanged: if (!running) dot.opacity = 1
                     loops: Animation.Infinite
                     NumberAnimation { to: 0.2; duration: 700 }

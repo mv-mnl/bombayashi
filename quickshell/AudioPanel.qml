@@ -148,7 +148,7 @@ Item {
                             height: 2
                             radius: 1
                             color: Theme.alpha(Theme.accent, 0.6)
-                            Behavior on width { NumberAnimation { duration: 60 } }
+                            Behavior on width { enabled: Settings.opts.animations; NumberAnimation { duration: 60 } }
                         }
                     }
                     Txt {

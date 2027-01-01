@@ -12,7 +12,7 @@ if [ ! -x "$BIN" ]; then
     exit 1
 fi
 
-STATE="$HOME/.local/state/bombayashi/settings.json"
+STATE="$HOME/.local/state/bombayashi/settings-ahorro.json"
 BG="#0d0d0d"; FG="#e6e6e6"; OPACITY="0.88"
 if [ -f "$STATE" ]; then
     BG=$(jq -r '.bg // "#0d0d0d"' "$STATE")

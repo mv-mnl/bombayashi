@@ -19,7 +19,7 @@ Item {
         radius: height / 2
         color: Theme.accent
         opacity: area.containsMouse ? 0.1 : 0
-        Behavior on opacity { NumberAnimation { duration: 150 } }
+        Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 150 } }
     }
 
     Text {
@@ -29,8 +29,8 @@ Item {
         font.family: Theme.font
         font.pixelSize: chip.size
         scale: area.pressed ? 0.88 : area.containsMouse ? 1.06 : 1
-        Behavior on scale { NumberAnimation { duration: 160; easing.type: Easing.OutBack } }
-        Behavior on color { ColorAnimation { duration: 200 } }
+        Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 160; easing.type: Easing.OutBack } }
+        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
     }
 
     MouseArea {

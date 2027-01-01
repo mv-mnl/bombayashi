@@ -13,7 +13,7 @@ PanelWindow {
     id: win
 
     property real t: Settings.open ? 1 : 0
-    Behavior on t { NumberAnimation { duration: 340; easing.type: Easing.OutCubic } }
+    Behavior on t { enabled: Settings.opts.animations; NumberAnimation { duration: 340; easing.type: Easing.OutCubic } }
 
     visible: Settings.open || t > 0.001
     screen: Quickshell.screens.find(s => s.name === Hyprland.focusedMonitor?.name) ?? Quickshell.screens[0]
@@ -65,10 +65,10 @@ PanelWindow {
         boundsBehavior: Flickable.StopAtBounds
         visible: opacity > 0.01
         opacity: current ? 1 : 0
-        Behavior on opacity { NumberAnimation { duration: 220 } }
+        Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 220 } }
         transform: Translate {
             y: page.current ? 0 : 24
-            Behavior on y { NumberAnimation { duration: 320; easing.type: Easing.OutCubic } }
+            Behavior on y { enabled: Settings.opts.animations; NumberAnimation { duration: 320; easing.type: Easing.OutCubic } }
         }
         Column {
             id: col
@@ -92,7 +92,7 @@ PanelWindow {
         border.width: 1
         focus: true
         Keys.onEscapePressed: Settings.open = false
-        Behavior on color { ColorAnimation { duration: 300 } }
+        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 300 } }
 
         // Tragar clics para que no cierren la pantalla
         MouseArea { anchors.fill: parent }
@@ -131,7 +131,7 @@ PanelWindow {
                 height: 44
                 radius: 14
                 color: Theme.alpha(Theme.accent, 0.14)
-                Behavior on y { SpringAnimation { spring: 4; damping: 0.35; epsilon: 0.3 } }
+                Behavior on y { enabled: Settings.opts.animations; SpringAnimation { spring: 4; damping: 0.35; epsilon: 0.3 } }
                 Rectangle {
                     width: 4; height: 20; radius: 2
                     anchors.left: parent.left
@@ -158,7 +158,7 @@ PanelWindow {
                             text: modelData.icon
                             font.pixelSize: 17
                             color: Settings.tab === index ? Theme.accent : Theme.fgDim
-                            Behavior on color { ColorAnimation { duration: 200 } }
+                            Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
                         }
                         Label {
                             text: modelData.name
@@ -224,7 +224,7 @@ PanelWindow {
                             border.width: selected ? 2 : 1
                             border.color: selected ? modelData.accent : Theme.track
                             scale: pa.containsMouse ? 1.04 : 1
-                            Behavior on scale { NumberAnimation { duration: 180; easing.type: Easing.OutBack } }
+                            Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 180; easing.type: Easing.OutBack } }
                             Label {
                                 x: 14; y: 12
                                 text: preset.modelData.name
@@ -254,7 +254,7 @@ PanelWindow {
                                 color: preset.modelData.accent
                                 font.pixelSize: 16
                                 opacity: preset.selected ? 1 : 0
-                                Behavior on opacity { NumberAnimation { duration: 150 } }
+                                Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 150 } }
                             }
                             MouseArea {
                                 id: pa
@@ -285,7 +285,7 @@ PanelWindow {
                                 width: sw.selected ? 20 : swa.containsMouse ? 26 : 24
                                 height: width; radius: width / 2
                                 color: sw.modelData
-                                Behavior on width { NumberAnimation { duration: 180; easing.type: Easing.OutBack } }
+                                Behavior on width { enabled: Settings.opts.animations; NumberAnimation { duration: 180; easing.type: Easing.OutBack } }
                             }
                             MouseArea {
                                 id: swa
@@ -443,7 +443,7 @@ PanelWindow {
                             color: Theme.bgAlt
                             scale: ta.containsMouse ? 1.05 : 1
                             z: ta.containsMouse ? 2 : 0
-                            Behavior on scale { NumberAnimation { duration: 200; easing.type: Easing.OutBack } }
+                            Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 200; easing.type: Easing.OutBack } }
                             Image {
                                 anchors.fill: parent
                                 source: thumb.modelData
@@ -451,7 +451,7 @@ PanelWindow {
                                 asynchronous: true
                                 sourceSize.width: 360
                                 opacity: status === Image.Ready ? 1 : 0
-                                Behavior on opacity { NumberAnimation { duration: 300 } }
+                                Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 300 } }
                             }
                             Rectangle {
                                 anchors.fill: parent

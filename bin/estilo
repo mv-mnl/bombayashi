@@ -4,6 +4,7 @@
 #
 #   estilo              menú (rofi) para elegir
 #   estilo larpeo       isla dinámica (quickshell)
+#   estilo ahorro       máxima batería
 #   estilo main         clásico (waybar + swaync)
 #   estilo actual       muestra la rama actual
 #
@@ -18,6 +19,7 @@ REPO="$HOME/bombayashi"
 declare -A DESC=(
     [larpeo]="Isla dinámica (quickshell)"
     [main]="Clásico (waybar)"
+    [ahorro]="Máxima batería (sin efectos)"
 )
 
 notify() { notify-send -a "Estilo" "$1" "$2" 2>/dev/null; }
@@ -42,19 +44,19 @@ fi
 # Sin argumento: elegir con rofi
 if [ -z "$target" ]; then
     choice=$(
-        for b in larpeo main; do
+        for b in larpeo ahorro main; do
             mark=""; [ "$b" = "$current" ] && mark="   (actual)"
             printf "%s  ·  %s%s\n" "$b" "${DESC[$b]}" "$mark"
         done | rofi -dmenu -i -p "󰏘  Estilo" \
-            -theme-str 'window {width: 540px;} listview {lines: 2;} entry {placeholder: "elige un estilo";}'
+            -theme-str 'window {width: 540px;} listview {lines: 3;} entry {placeholder: "elige un estilo";}'
     )
     [ -z "$choice" ] && exit 0
     target="${choice%%  *}"
 fi
 
 case "$target" in
-    larpeo|main) ;;
-    *) echo "uso: estilo [larpeo|main|actual]"; exit 1 ;;
+    larpeo|main|ahorro) ;;
+    *) echo "uso: estilo [larpeo|ahorro|main|actual]"; exit 1 ;;
 esac
 
 if [ -n "$(git status --porcelain)" ]; then

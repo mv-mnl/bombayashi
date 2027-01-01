@@ -7,6 +7,10 @@ import QtQuick
 Singleton {
     id: root
 
+    // Solo se mide cuando algo en pantalla lo muestra
+    readonly property bool gauges: Panels.current === "system" || Settings.opts.statsWidget || Settings.opts.showStats
+    readonly property bool watching: gauges || Settings.opts.showNet
+
     property int cpu: 0
     property int temp: -1
     property int mem: 0
@@ -113,15 +117,15 @@ Singleton {
     }
 
     Timer {
-        interval: 2000; running: true; repeat: true; triggeredOnStart: true
+        interval: 3000; running: root.watching; repeat: true; triggeredOnStart: true
         onTriggered: statsProc.running = true
     }
     Timer {
-        interval: 4000; running: true; repeat: true; triggeredOnStart: true
+        interval: 6000; running: root.gauges; repeat: true; triggeredOnStart: true
         onTriggered: gpuProc.running = true
     }
     Timer {
-        interval: 5000; running: true; repeat: true; triggeredOnStart: true
+        interval: 60000; running: true; repeat: true; triggeredOnStart: true
         onTriggered: levelsProc.running = true
     }
 }

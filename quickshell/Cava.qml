@@ -10,7 +10,7 @@ Singleton {
     property var bars: new Array(24).fill(0)
 
     Process {
-        running: Media.playing
+        running: Media.playing && Settings.opts.visualizer
         command: ["cava", "-p", Quickshell.shellPath("cava.conf")]
         onRunningChanged: if (!running) root.bars = new Array(24).fill(0)
         stdout: SplitParser {

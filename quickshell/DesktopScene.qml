@@ -15,7 +15,7 @@ DesktopWidget {
     PixelScene {
         id: scene
         px: Math.max(1, Settings.opts.scenePx)
-        animate: win.visible && win.uncovered && !UPower.onBattery   // con batería queda quieta
+        animate: win.visible && win.uncovered && !UPower.onBattery && Settings.opts.animations   // con batería queda quieta
     }
 
     Item {

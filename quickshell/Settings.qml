@@ -6,7 +6,7 @@ import QtQuick
 
 // ==============================================================================
 // AJUSTES PERSISTENTES
-// Se guardan en ~/.local/state/bombayashi/settings.json (fuera del repo, así
+// Se guardan en ~/.local/state/bombayashi/settings-ahorro.json (fuera del repo, así
 // cada máquina tiene los suyos). Los cambios de ventanas/bordes se aplican en
 // vivo a Hyprland con `hyprctl eval` y se re-aplican si Hyprland recarga config.
 // Abrir la pantalla:  qs ipc call settings toggle   (SUPER + S)
@@ -84,7 +84,8 @@ Singleton {
 
     function setWallpaper(path) {
         opts.wallpaper = path;
-        Quickshell.execDetached(["hyprctl", "hyprpaper", "wallpaper", "," + path]);
+        // hyprpaper no corre salvo que haya un fondo elegido; el script lo arranca
+        Quickshell.execDetached(["sh", "-c", "sleep 0.8; ~/.config/hypr/scripts/wallpaper.sh"]);
         if (opts.autoColors) colorsFromWallpaper();
     }
 
@@ -107,8 +108,8 @@ Singleton {
     }
 
     function resetWindows() {
-        opts.gapsIn = 5; opts.gapsOut = 0; opts.border = 2; opts.rounding = 10;
-        opts.blur = true; opts.blurSize = 8; opts.shadow = true; opts.animations = true;
+        opts.gapsIn = 5; opts.gapsOut = 0; opts.border = 2; opts.rounding = 0;
+        opts.blur = false; opts.blurSize = 8; opts.shadow = false; opts.animations = false;
     }
 
     function _hex(c, alpha) {
@@ -305,7 +306,7 @@ tab_bar_background      ${h(Theme.base)}
 
     FileView {
         id: file
-        path: root.dir + "/settings.json"
+        path: root.dir + "/settings-ahorro.json"   // propio de esta rama: larpeo conserva el suyo
         // Guardar con debounce: escribir dentro de este handler pisa cambios seguidos
         onAdapterUpdated: { saveTimer.restart(); applyTimer.restart(); }
         onLoaded: applyTimer.restart()
@@ -320,11 +321,11 @@ tab_bar_background      ${h(Theme.base)}
 
             // Colores
             property string palette: "Monocromo"
-            property string bg: "#0d0d0d"
+            property string bg: "#000000"   // OLED: negro puro = píxel apagado
             property string fg: "#e6e6e6"
             property string fgDim: "#808080"
             property string accent: "#ffffff"
-            property real barOpacity: 0.88
+            property real barOpacity: 1
             property real barScale: 1.3
             property bool autoColors: false
             property string matugenScheme: "scheme-tonal-spot"
@@ -333,21 +334,21 @@ tab_bar_background      ${h(Theme.base)}
             property string wallpaper: ""
 
             // Barra / isla
-            property bool showNet: true
+            property bool showNet: false
             property bool showStats: false   // ya salen en el widget del escritorio
-            property bool islandGlow: true
-            property bool visualizer: true
+            property bool islandGlow: false
+            property bool visualizer: false
             property bool dnd: false
 
             // Escena pixel art del escritorio
-            property bool scene: true
+            property bool scene: false
             property string sceneCity: ""          // vacío = ubicación por IP
             property string scenePos: "br"         // tl tr bl br center
             property int scenePx: 4
             property bool sceneCaption: true
 
             // Otros widgets del escritorio
-            property bool statsWidget: true
+            property bool statsWidget: false
             property string statsPos: "bl"
             property bool notesWidget: true
             property string notesPos: "tl"
@@ -356,11 +357,11 @@ tab_bar_background      ${h(Theme.base)}
             property int gapsIn: 5
             property int gapsOut: 0
             property int border: 2
-            property int rounding: 10
-            property bool blur: true
+            property int rounding: 0
+            property bool blur: false
             property int blurSize: 8
-            property bool shadow: true
-            property bool animations: true
+            property bool shadow: false
+            property bool animations: false
         }
     }
 }

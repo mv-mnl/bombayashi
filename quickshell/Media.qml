@@ -27,7 +27,7 @@ Singleton {
 
     // MPRIS no notifica la posición mientras avanza: hay que pedirla
     Timer {
-        running: root.playing; interval: 1000; repeat: true
+        running: root.playing; interval: 5000; repeat: true
         onTriggered: root.player.positionChanged()
     }
 }

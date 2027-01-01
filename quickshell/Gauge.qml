@@ -9,7 +9,7 @@ Item {
     property real crit: 90          // a partir de aquí se pinta en rojo
     property string text: Math.round(shown) + "%"
     property real shown: value
-    Behavior on shown { NumberAnimation { duration: 700; easing.type: Easing.OutCubic } }
+    Behavior on shown { enabled: Settings.opts.animations; NumberAnimation { duration: 700; easing.type: Easing.OutCubic } }
     onShownChanged: canvas.requestPaint()
 
     implicitWidth: 104

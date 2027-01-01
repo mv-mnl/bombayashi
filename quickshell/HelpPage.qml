@@ -80,7 +80,7 @@ Column {
         },
         {
             icon: "󰒓", title: "Esta pantalla (SUPER + S)",
-            intro: "Todo lo que cambies aquí se guarda solo en ~/.local/state/bombayashi/settings.json (fuera del repo: cada PC tiene los suyos) y se aplica en vivo.",
+            intro: "Todo lo que cambies aquí se guarda solo en ~/.local/state/bombayashi/settings-ahorro.json (fuera del repo: cada PC tiene los suyos) y se aplica en vivo.",
             items: [
                 ["Colores › Paletas", "8 paletas: Monocromo, Dracula, Catppuccin, Tokyo Night, Nord, Gruvbox, Rosé Pine, Everforest. Cambian barra, isla, paneles, bordes de ventanas, rofi, kitty (incluidos sus 16 colores) y btop."],
                 ["Colores › Acento", "10 colores o escribe tu hex (#rrggbb) y Enter."],
@@ -223,7 +223,7 @@ Column {
                 ["hypr/conf/", "Config de Hyprland en Lua: general.lua, windowrules.lua, keybinds/*.lua."],
                 ["rofi/, kitty/, btop/", "Configs de cada programa."],
                 ["firefox/", "Estilo de Firefox (userChrome.css). firefox/apply.sh lo enlaza a tu perfil; los cambios se ven al reiniciarlo."],
-                ["~/.local/state/bombayashi/", "Lo que generan los ajustes: settings.json, colores de rofi, kitty y Firefox. El tema de btop va en ~/.config/btop/themes/."],
+                ["~/.local/state/bombayashi/", "Lo que generan los ajustes: settings-ahorro.json, colores de rofi, kitty y Firefox. El tema de btop va en ~/.config/btop/themes/."],
                 ["~/Imágenes/Wallpapers", "Tus fondos (y los que descargas de internet)."],
             ]
         },
@@ -236,7 +236,7 @@ Column {
                 ["Volver a waybar", "qs kill && waybar & swaync &"],
                 ["No me salen notificaciones", "Revisa que No molestar esté apagado (campana sin tachar)."],
                 ["kitty no cambió de color", "Las nuevas ventanas siempre toman la paleta; si una abierta no cambió, ciérrala y ábrela."],
-                ["Quiero empezar de cero", "Borra ~/.local/state/bombayashi/settings.json y reinicia quickshell."],
+                ["Quiero empezar de cero", "Borra ~/.local/state/bombayashi/settings-ahorro.json y reinicia quickshell."],
                 ["No hay brillo", "Es normal en PC de escritorio: los monitores externos no tienen control de brillo."],
             ]
         },

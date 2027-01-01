@@ -17,10 +17,16 @@ fi
 IMG="${IMAGES[0]}"
 
 # Si se eligió un fondo desde la pantalla de ajustes (SUPER + S), usar ese
-STATE="$HOME/.local/state/bombayashi/settings.json"
+STATE="$HOME/.local/state/bombayashi/settings-ahorro.json"
 if [ -f "$STATE" ]; then
     SAVED=$(jq -r '.wallpaper // empty' "$STATE" 2>/dev/null)
     [ -n "$SAVED" ] && [ -f "$SAVED" ] && IMG="$SAVED"
+fi
+
+# Rama ahorro: sin un fondo elegido a mano, negro puro y sin hyprpaper
+if [ -z "${SAVED:-}" ]; then
+    pkill -x hyprpaper || true
+    exit 0
 fi
 
 if ! pgrep -x hyprpaper >/dev/null; then

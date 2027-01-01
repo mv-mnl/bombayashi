@@ -10,3 +10,14 @@ user_pref("browser.newtabpage.activity-stream.showWeather", false);
 user_pref("browser.newtabpage.activity-stream.widgets.enabled", false);
 user_pref("browser.newtabpage.activity-stream.feeds.section.topstories", false);
 user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false);
+
+// --- Rama ahorro ---------------------------------------------------------------
+// OJO: Firefox guarda estos valores en el perfil. Al volver a otra rama siguen
+// puestos hasta restablecerlos en about:config.
+user_pref("media.autoplay.default", 5);              // nada se reproduce solo
+user_pref("image.animation_mode", "once");           // los GIF dan una sola vuelta
+user_pref("ui.prefersReducedMotion", 1);             // pide a las webs menos animación
+user_pref("general.smoothScroll", false);
+user_pref("browser.tabs.unloadOnLowMemory", true);
+user_pref("browser.sessionstore.interval", 60000);   // guardar la sesión cada 60 s, no 15
+user_pref("network.prefetch-next", false);

@@ -32,7 +32,7 @@ Item {
             height: 54
             radius: 16
             color: Notifs.dnd ? Theme.alpha(Theme.accent, 0.14) : Theme.bgAlt
-            Behavior on color { ColorAnimation { duration: 200 } }
+            Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
             Toggle {
                 x: 16
                 width: parent.width - 32
@@ -74,8 +74,8 @@ Item {
                         color: hover.containsMouse ? Theme.track : Theme.bgAlt
                         border.width: critical ? 1 : 0
                         border.color: Theme.urgent
-                        Behavior on color { ColorAnimation { duration: 150 } }
-                        Behavior on height { NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
+                        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 150 } }
+                        Behavior on height { enabled: Settings.opts.animations; NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
 
                         // Entrada escalonada
                         opacity: 0
@@ -175,7 +175,7 @@ Item {
                                 width: 26; height: 26; radius: 13
                                 color: xa.containsMouse ? Theme.urgent : "transparent"
                                 opacity: hover.containsMouse || xa.containsMouse ? 1 : 0.35
-                                Behavior on opacity { NumberAnimation { duration: 150 } }
+                                Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 150 } }
                                 Txt { anchors.centerIn: parent; text: "󰅖"; font.pixelSize: 13; color: xa.containsMouse ? Theme.base : Theme.fg }
                                 MouseArea {
                                     id: xa

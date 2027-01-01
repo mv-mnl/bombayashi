@@ -10,8 +10,8 @@ Rectangle {
     radius: 18
     color: primary ? Theme.accent : (ba.containsMouse ? Theme.track : Theme.bgAlt)
     scale: ba.pressed ? 0.94 : 1
-    Behavior on color { ColorAnimation { duration: 150 } }
-    Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
+    Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 150 } }
+    Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
     Txt {
         id: btnLabel
         anchors.centerIn: parent

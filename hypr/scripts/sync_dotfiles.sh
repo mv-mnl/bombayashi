@@ -15,7 +15,7 @@
 set -uo pipefail
 
 REPO_DIR="$HOME/bombayashi"
-BRANCHES=(main larpeo)
+BRANCHES=(main larpeo ahorro)
 
 notify() {
     command -v notify-send >/dev/null 2>&1 && notify-send -a "dotfiles" "$1" "$2"

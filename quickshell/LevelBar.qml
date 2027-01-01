@@ -26,7 +26,7 @@ Item {
             GradientStop { position: 0; color: Theme.fgDim }
             GradientStop { position: 1; color: bar.fill }
         }
-        Behavior on width { NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
+        Behavior on width { enabled: Settings.opts.animations; NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
     }
 
     MouseArea {

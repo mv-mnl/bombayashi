@@ -89,7 +89,7 @@ Item {
             radius: 20
             color: Theme.base
             border.color: search.activeFocus ? Theme.accent : Theme.track
-            Behavior on border.color { ColorAnimation { duration: 200 } }
+            Behavior on border.color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
             Txt { x: 16; anchors.verticalCenter: parent.verticalCenter; text: "󰍉"; color: Theme.fgDim; font.pixelSize: 15 }
             TextInput {
                 id: search

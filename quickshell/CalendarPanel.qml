@@ -169,7 +169,7 @@ Item {
                         color: cell.isSelected ? Theme.alpha(Theme.accent, 0.16) : cellArea.containsMouse ? Theme.bgAlt : "transparent"
                         border.width: cell.isSelected ? 1 : 0
                         border.color: Theme.alpha(Theme.accent, 0.5)
-                        Behavior on color { ColorAnimation { duration: 120 } }
+                        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 120 } }
 
                         Rectangle {
                             id: num
@@ -301,7 +301,7 @@ Item {
                     height: info.implicitHeight + 20
                     radius: 14
                     color: cardArea.containsMouse ? Theme.track : Theme.bgAlt
-                    Behavior on color { ColorAnimation { duration: 120 } }
+                    Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 120 } }
 
                     // Hora vista desde este día: un evento largo empieza o termina en otro
                     readonly property string when: {

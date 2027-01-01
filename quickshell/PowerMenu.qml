@@ -15,7 +15,7 @@ PanelWindow {
     property int armed: -1        // acción que espera confirmación
     property string uptime: ""
     property real t: Panels.power ? 1 : 0
-    Behavior on t { NumberAnimation { duration: 380; easing.type: Easing.OutCubic } }
+    Behavior on t { enabled: Settings.opts.animations; NumberAnimation { duration: 380; easing.type: Easing.OutCubic } }
 
     readonly property var actions: [
         { icon: "󰌾", name: "Bloquear",       cmd: "loginctl lock-session",      confirm: false },
@@ -138,9 +138,9 @@ PanelWindow {
                         border.width: 1
                         border.color: act.sel ? "transparent" : Theme.border
                         scale: ma.pressed ? 0.92 : act.sel ? 1.08 : 1
-                        Behavior on radius { NumberAnimation { duration: 280; easing.type: Easing.OutCubic } }
-                        Behavior on color { ColorAnimation { duration: 200 } }
-                        Behavior on scale { NumberAnimation { duration: 260; easing.type: Easing.OutBack } }
+                        Behavior on radius { enabled: Settings.opts.animations; NumberAnimation { duration: 280; easing.type: Easing.OutCubic } }
+                        Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
+                        Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 260; easing.type: Easing.OutBack } }
 
                         // Halo
                         Rectangle {
@@ -151,7 +151,7 @@ PanelWindow {
                             border.width: 2
                             border.color: act.danger ? Theme.urgent : Theme.accent
                             opacity: act.sel ? 0.35 : 0
-                            Behavior on opacity { NumberAnimation { duration: 200 } }
+                            Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 200 } }
                         }
 
                         Txt {
@@ -159,7 +159,7 @@ PanelWindow {
                             text: act.modelData.icon
                             font.pixelSize: 42
                             color: act.sel || act.danger ? Theme.base : Theme.fg
-                            Behavior on color { ColorAnimation { duration: 200 } }
+                            Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
                         }
                         MouseArea {
                             id: ma

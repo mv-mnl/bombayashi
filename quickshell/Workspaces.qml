@@ -43,8 +43,8 @@ Row {
                 height: Theme.s(9)
                 radius: height / 2
                 color: cell.active ? Theme.accent : cell.used ? Theme.fgDim : Theme.track
-                Behavior on width { SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.25 } }
-                Behavior on color { ColorAnimation { duration: 250 } }
+                Behavior on width { enabled: Settings.opts.animations; SpringAnimation { spring: 5; damping: 0.35; epsilon: 0.25 } }
+                Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 250 } }
             }
 
             MouseArea {

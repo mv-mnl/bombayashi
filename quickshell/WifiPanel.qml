@@ -204,7 +204,7 @@ Item {
                             width: parent.width
                             height: root.expanded === netRow.modelData.ssid ? 46 : 0
                             clip: true
-                            Behavior on height { NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
+                            Behavior on height { enabled: Settings.opts.animations; NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
                             Rectangle {
                                 id: pwBox
                                 y: 2

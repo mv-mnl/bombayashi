@@ -6,7 +6,7 @@ if pkill -f "kitty --class btop-float" 2>/dev/null; then
     exit 0
 fi
 
-STATE="$HOME/.local/state/bombayashi/settings.json"
+STATE="$HOME/.local/state/bombayashi/settings-ahorro.json"
 BG="#0d0d0d"; FG="#e6e6e6"; ACCENT="#ffffff"; OPACITY="0.88"
 if [ -f "$STATE" ]; then
     BG=$(jq -r '.bg // "#0d0d0d"' "$STATE")

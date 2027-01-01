@@ -12,8 +12,8 @@ Rectangle {
     border.color: Theme.border
     border.width: 1
 
-    Behavior on color { ColorAnimation { duration: 300 } }
-    Behavior on implicitWidth { NumberAnimation { duration: 250; easing.type: Easing.OutCubic } }
+    Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 300 } }
+    Behavior on implicitWidth { enabled: Settings.opts.animations; NumberAnimation { duration: 250; easing.type: Easing.OutCubic } }
 
     Row {
         id: row

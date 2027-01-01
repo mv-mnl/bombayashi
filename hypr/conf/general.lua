@@ -6,7 +6,7 @@ hl.config({
         gaps_in  = 5,
         -- pegado a la barra (quickshell), izquierda y derecha
         gaps_out = { top = 0, right = 0, bottom = 10, left = 0 },
-        border_size = 2,
+        border_size = 1,
 
         -- Colores de bordes (escala de grises)
         col = {
@@ -36,5 +36,14 @@ hl.config({
     misc = {
         disable_hyprland_logo    = true,
         disable_splash_rendering = true,
+        background_color         = "rgb(000000)", -- OLED: negro = píxel apagado
     },
+
+    -- Rama ahorro: nada que obligue a la GPU a trabajar de más
+    decoration = {
+        rounding = 0,
+        blur     = { enabled = false },
+        shadow   = { enabled = false },
+    },
+    animations = { enabled = false },
 })

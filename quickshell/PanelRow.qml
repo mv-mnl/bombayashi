@@ -19,8 +19,8 @@ Rectangle {
     height: 50 + extraCol.implicitHeight
     radius: 15
     color: active ? Theme.alpha(Theme.accent, 0.14) : ma.containsMouse ? Theme.bgAlt : "transparent"
-    Behavior on color { ColorAnimation { duration: 150 } }
-    Behavior on height { NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
+    Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 150 } }
+    Behavior on height { enabled: Settings.opts.animations; NumberAnimation { duration: 220; easing.type: Easing.OutCubic } }
 
     // Entrada escalonada
     opacity: 0

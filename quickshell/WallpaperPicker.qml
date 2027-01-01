@@ -19,7 +19,7 @@ PanelWindow {
 
     property bool online: false
     property real t: Settings.picker ? 1 : 0
-    Behavior on t { NumberAnimation { duration: 380; easing.type: Easing.OutCubic } }
+    Behavior on t { enabled: Settings.opts.animations; NumberAnimation { duration: 380; easing.type: Easing.OutCubic } }
 
     // ---------------------------------------------------------------- datos
     readonly property var localItems: {
@@ -199,9 +199,9 @@ PanelWindow {
         property string src: win.selected ? win.selected.src : ""
         onSrcChanged: { flip = !flip; (flip ? bgA : bgB).source = src; }
         Image { id: bgA; anchors.fill: parent; fillMode: Image.PreserveAspectCrop; asynchronous: true; sourceSize.width: 960
-                opacity: parent.flip ? 1 : 0; Behavior on opacity { NumberAnimation { duration: 450 } } }
+                opacity: parent.flip ? 1 : 0; Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 450 } } }
         Image { id: bgB; anchors.fill: parent; fillMode: Image.PreserveAspectCrop; asynchronous: true; sourceSize.width: 960
-                opacity: parent.flip ? 0 : 1; Behavior on opacity { NumberAnimation { duration: 450 } } }
+                opacity: parent.flip ? 0 : 1; Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 450 } } }
     }
 
     MouseArea { anchors.fill: parent; onClicked: Settings.picker = false }
@@ -223,7 +223,7 @@ PanelWindow {
                 x: win.online ? parent.width / 2 : 4
                 width: parent.width / 2 - 4; height: 32; radius: 16
                 color: Theme.accent
-                Behavior on x { SpringAnimation { spring: 4; damping: 0.35; epsilon: 0.3 } }
+                Behavior on x { enabled: Settings.opts.animations; SpringAnimation { spring: 4; damping: 0.35; epsilon: 0.3 } }
             }
             Row {
                 anchors.fill: parent
@@ -237,7 +237,7 @@ PanelWindow {
                             text: `${modelData.icon}  ${modelData.name}`
                             font.bold: win.online === modelData.online
                             color: win.online === modelData.online ? Theme.base : Theme.fgDim
-                            Behavior on color { ColorAnimation { duration: 200 } }
+                            Behavior on color { enabled: Settings.opts.animations; ColorAnimation { duration: 200 } }
                         }
                         MouseArea { anchors.fill: parent; cursorShape: Qt.PointingHandCursor; onClicked: win.setMode(modelData.online) }
                     }
@@ -376,7 +376,7 @@ PanelWindow {
                     axis { x: 0; y: 1; z: 0 }
                     angle: card.angle
                 }
-                Behavior on scale { NumberAnimation { duration: 180 } }
+                Behavior on scale { enabled: Settings.opts.animations; NumberAnimation { duration: 180 } }
 
                 ClippingRectangle {
                     anchors.fill: parent
@@ -389,7 +389,7 @@ PanelWindow {
                         asynchronous: true
                         sourceSize.width: 640
                         opacity: status === Image.Ready ? 1 : 0
-                        Behavior on opacity { NumberAnimation { duration: 300 } }
+                        Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 300 } }
                     }
                     // Alta resolución para el del centro cuando viene de internet
                     Image {
@@ -399,7 +399,7 @@ PanelWindow {
                         asynchronous: true
                         sourceSize.width: 1280
                         opacity: status === Image.Ready ? 1 : 0
-                        Behavior on opacity { NumberAnimation { duration: 400 } }
+                        Behavior on opacity { enabled: Settings.opts.animations; NumberAnimation { duration: 400 } }
                     }
                     // Barra de descarga
                     Rectangle {

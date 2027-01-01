@@ -3,7 +3,7 @@
 -- ------------------------------------------------------------------------------
 hl.on("hyprland.start", function()
     -- Barra + isla dinámica + notificaciones: quickshell (config en ~/.config/quickshell)
-    hl.exec_cmd("qs & hyprpaper")
+    hl.exec_cmd("qs -n")
     hl.exec_cmd("~/.config/hypr/scripts/wallpaper.sh")
     hl.exec_cmd("wl-paste --type text --watch cliphist store")
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
@@ -14,6 +14,6 @@ hl.on("hyprland.start", function()
     -- Gestor de autenticación (Necesario para apps que piden contraseña de root)
     hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1")
 
-    -- Lanzar en el arranque directamente al espacio oculto
-    hl.exec_cmd("bash -c 'sleep 5 && easyeffects'")
+    -- Rama ahorro: easyeffects no arranca solo (procesa audio todo el tiempo).
+    -- Para usarlo, ábrelo desde rofi.
 end)
