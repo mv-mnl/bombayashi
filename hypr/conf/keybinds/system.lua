@@ -9,6 +9,10 @@ hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("shutdown now"))
 hl.bind(mainMod .. " + SPACE",     hl.dsp.exec_cmd("~/.config/hypr/scripts/cambioTeclado.sh"))
 hl.bind(mainMod .. " + L",         hl.dsp.exec_cmd("hyprlock"))
 
+-- Pantalla externa: menú ampliar / duplicar / apagar / agrandar / achicar
+hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("~/.config/hypr/scripts/pantalla.sh"))
+hl.bind("XF86Display",             hl.dsp.exec_cmd("~/.config/hypr/scripts/pantalla.sh"))
+
 -- Tapa: al cerrarla solo se apaga la pantalla, todo sigue corriendo.
 -- (Requiere HandleLidSwitch=ignore en /etc/systemd/logind.conf.d/ para que
 -- systemd no suspenda.) Al abrirla vuelve la pantalla.

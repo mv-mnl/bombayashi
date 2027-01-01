@@ -33,6 +33,15 @@ else
     SCALE="$NORMAL_SCALE"
 fi
 
+# En laptops, las pantallas externas (HDMI/DP) van en modo espejo de la integrada
+INTERNAL=$(hyprctl monitors all -j 2>/dev/null | jq -r '[.[].name | select(startswith("eDP"))][0] // empty' || true)
+if [ -n "$INTERNAL" ]; then
+    RULES="hl.monitor({ output = \"$INTERNAL\", mode = \"preferred\", position = \"0x0\", scale = $SCALE })
+hl.monitor({ output = \"\", mode = \"preferred\", position = \"auto\", scale = 1, mirror = \"$INTERNAL\" })"
+else
+    RULES="hl.monitor({ output = \"\", mode = \"preferred\", position = \"auto\", scale = $SCALE })"
+fi
+
 cat > "$TARGET_FILE" <<EOF
 -- ------------------------------------------------------------------------------
 -- 1. MONITORES
@@ -41,7 +50,7 @@ cat > "$TARGET_FILE" <<EOF
 -- el $(date '+%Y-%m-%d %H:%M:%S') (ancho detectado: ${WIDTH:-desconocido}px).
 -- No editar a mano: este archivo está ignorado por git (conf/.gitignore).
 
-hl.monitor({ output = "", mode = "preferred", position = "auto", scale = $SCALE })
+$RULES
 EOF
 
 # Aplicar sin reiniciar Hyprland

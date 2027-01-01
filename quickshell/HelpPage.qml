@@ -173,6 +173,7 @@ Column {
                 ["Teclas de brillo", "Suben/bajan el brillo (laptop) y lo muestran en la isla."],
                 ["SUPER + V, luego 1–5", "Volumen fijo: 0 %, 25 %, 50 %, 75 %, 100 %. Esc cancela."],
                 ["SUPER + SHIFT + S", "Captura de una región: se guarda en ~/Imágenes/Capturas y se copia al portapapeles."],
+                ["SUPER + SHIFT + P", "Pantalla externa: ampliar, duplicar, apagar, agrandar o achicar. Elige sola la mejor resolución y escala, y recuerda el modo al reconectar."],
                 ["SUPER + CTRL + R", "Recargar la config de Hyprland."],
                 ["SUPER + SHIFT + M", "Salir de Hyprland."],
             ]

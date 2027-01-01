@@ -11,6 +11,7 @@ if not pcall(require, "conf.monitors") then
     hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1 })
 end
 
+require("conf.pantallas")
 require("conf.autostart")
 require("conf.environment")
 require("conf.input")
