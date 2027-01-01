@@ -2,6 +2,7 @@ import Quickshell
 import Quickshell.Hyprland
 import Quickshell.Widgets
 import Quickshell.Services.Notifications
+import Quickshell.Services.UPower
 import QtQuick
 
 // ==============================================================================
@@ -278,11 +279,14 @@ Rectangle {
                 font.bold: true
             }
             Rectangle {
+                id: dot
                 anchors.verticalCenter: parent.verticalCenter
                 width: 5; height: 5; radius: 2.5
                 color: Notifs.count > 0 ? Theme.accent : Theme.fgDim
                 SequentialAnimation on opacity {
-                    running: Notifs.count > 0
+                    // con batería queda fijo: animarlo redibuja toda la pantalla sin parar
+                    running: Notifs.count > 0 && !UPower.onBattery
+                    onRunningChanged: if (!running) dot.opacity = 1
                     loops: Animation.Infinite
                     NumberAnimation { to: 0.2; duration: 700 }
                     NumberAnimation { to: 1; duration: 700 }

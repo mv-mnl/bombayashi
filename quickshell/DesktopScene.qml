@@ -1,4 +1,5 @@
 import Quickshell.Wayland
+import Quickshell.Services.UPower
 import QtQuick
 
 // Escena pixel art (clima, hora y lugar)
@@ -14,7 +15,7 @@ DesktopWidget {
     PixelScene {
         id: scene
         px: Math.max(1, Settings.opts.scenePx)
-        animate: win.visible && win.uncovered
+        animate: win.visible && win.uncovered && !UPower.onBattery   // con batería queda quieta
     }
 
     Item {
